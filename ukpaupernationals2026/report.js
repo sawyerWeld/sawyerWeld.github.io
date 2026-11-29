@@ -22,21 +22,6 @@ const colors = new Map([
   ["Azorius Familiars", "#6b9c9a"],
   ["Unreported", "#cdd6dc"],
 ]);
-const top8Mana = {
-  "Mono-Green Elves": "G",
-  "Esper Affinity": "WUB",
-  "Gruul Ruby Storm": "RG",
-  "Dimir Control": "UB",
-  "Naya Gates": "WRG",
-  "Grixis Affinity": "UBR",
-  "Temur Skred": "URG",
-};
-function manaPips(group) {
-  const images = [...top8Mana[group]]
-    .map((symbol) => `<img src="/paupergenesis2026/survivorship/mana/${symbol}.svg" alt="">`)
-    .join("");
-  return `<span class="deck-pips" aria-hidden="true">${images}</span>`;
-}
 const color = (name) => colors.get(name);
 const swatch = (name) => `<i class="swatch" aria-hidden="true" style="--swatch:${color(name)}"></i>`;
 const stageName = (n) => (n ? `After round ${n}` : "Starting field");
@@ -314,31 +299,6 @@ async function init() {
     if (seedButton) showPlayer(Number(seedButton.dataset.seed), seedButton.hasAttribute("data-history"));
     else if (groupButton) showCohort(groupButton.dataset.cohort);
   });
-
-  // Trace the elimination tree from the final so each connector follows an actual winner.
-  const final = rounds[10][0];
-  const previous = (match, round) =>
-    match.seeds.map((seed) => rounds[round].find((m) => m.seeds.includes(seed)));
-  const semis = previous(final, 9),
-    quarters = semis.flatMap((match) => previous(match, 8));
-  $("#bracket-grid").innerHTML = [quarters, semis, [final]]
-    .map((matches, col) => {
-      const span = 2 ** (col + 1);
-      const html = matches
-        .map((m, row) => {
-          const champ = col === 2 ? " fchamp" : "";
-          return `<div class="match${champ}" style="grid-row:${2 + span * row}/span ${span};--reach:${26 * span}px">${m.seeds
-            .map((seed, i) => {
-              const p = bySeed.get(seed),
-                winner = m.games[i] > m.games[1 - i];
-              return `<button type="button" class="player ${winner ? "winner" : ""}" data-seed="${seed}" aria-label="Swiss seed ${seed}, ${esc(p.name)}, ${esc(p.group)}, ${m.games[i]} games${winner ? ", winner" : ""}. View player"><span class="seed" title="Swiss seed">#${seed}</span><span><span class="name">${esc(p.name)}</span><small>${manaPips(p.group)}${esc(p.group)}</small></span><span class="games" title="Games won">${m.games[i]}</span></button>`;
-            })
-            .join("")}</div>`;
-        })
-        .join("");
-      return `<div class="bracket-col"><h3>${["Quarterfinals", "Semifinals", "Final"][col]}</h3>${html}</div>`;
-    })
-    .join("");
 
   const archetype = $("#archetype"),
     deck = $("#deck");

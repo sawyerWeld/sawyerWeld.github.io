@@ -265,117 +265,9 @@ select {
   font-weight: 650;
 }
 .cohort-btn:hover,
-.player:hover,
 .roster button:hover {
   background: #eaf2f6;
   color: var(--blue);
-}
-#bracket-grid {
-  --gap: 34px;
-  --half-gap: 17px;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--gap);
-  padding: 0;
-}
-.bracket-col {
-  min-width: 0;
-  display: grid;
-  grid-template-rows: auto repeat(8, 52px);
-  position: relative;
-}
-.bracket-col h3 {
-  color: var(--muted);
-  font-size: 0.85rem;
-  font-weight: 650;
-  margin: 0 0 14px;
-}
-.match {
-  position: relative;
-  align-self: center;
-  border: 1px solid #cbd6dc;
-  border-radius: 4px;
-  background: white;
-}
-.match::before,
-.match::after {
-  content: "";
-  position: absolute;
-  pointer-events: none;
-}
-.bracket-col:not(:last-child) .match::after {
-  left: 100%;
-  top: 50%;
-  width: var(--half-gap);
-  height: var(--reach);
-  border: solid #adbcc6;
-  border-width: 1px 1px 0 0;
-}
-.bracket-col:not(:last-child) .match:nth-of-type(even)::after {
-  top: auto;
-  bottom: 50%;
-  border-width: 0 1px 1px 0;
-}
-.bracket-col:not(:first-child) .match::before {
-  width: var(--half-gap);
-  right: 100%;
-  top: 50%;
-  border-top: 1px solid #adbcc6;
-}
-.player {
-  width: 100%;
-  border: 0;
-  background: transparent;
-  padding: 6px 9px;
-  display: grid;
-  grid-template-columns: 17px minmax(0, 1fr) 14px;
-  gap: 5px;
-  align-items: center;
-  text-align: left;
-  font-size: 0.78rem;
-  line-height: 1.15;
-}
-.player + .player {
-  border-top: 1px solid var(--line);
-}
-.player .seed,
-.player small {
-  font-size: 0.73rem;
-  color: var(--muted);
-}
-.player small,
-.player .name {
-  display: block;
-}
-.player .name {
-  font-size: 0.88rem;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  overflow: hidden;
-}
-.player.winner {
-  background: #edf4f2;
-}
-.player.winner .name,
-.player.winner .games {
-  font-weight: 730;
-}
-.deck-pips {
-  display: inline-flex;
-  align-items: center;
-  vertical-align: -2px;
-  gap: 2px;
-  margin-right: 5px;
-}
-.deck-pips img {
-  width: 12px;
-  height: 12px;
-}
-.fchamp {
-  outline: 1px solid #658e78;
-}
-.games {
-  text-align: right;
 }
 .controls {
   display: flex;
@@ -647,37 +539,6 @@ body:has(dialog[open]) {
   }
   .cohort-head {
     margin-top: 10px;
-  }
-  #bracket-grid {
-    display: block;
-    padding: 0;
-  }
-  .bracket-col {
-    display: block;
-  }
-  .bracket-col + .bracket-col {
-    margin-top: 22px;
-  }
-  .bracket-col h3 {
-    margin-bottom: 8px;
-  }
-  .match + .match {
-    margin-top: 8px;
-  }
-  .match::after,
-  .match::before {
-    display: none;
-  }
-  .player {
-    min-height: 44px;
-    grid-template-columns: 22px minmax(0, 1fr) 15px;
-  }
-  .player .name,
-  .player small {
-    display: inline;
-  }
-  .player small {
-    margin-left: 8px;
   }
   .controls {
     flex-wrap: wrap;
