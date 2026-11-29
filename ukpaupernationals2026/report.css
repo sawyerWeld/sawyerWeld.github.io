@@ -86,17 +86,6 @@ h1 {
   letter-spacing: -0.045em;
   margin: 3px 0 7px;
 }
-.report-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 3px 18px;
-  margin-top: 10px;
-}
-.report-links a {
-  font-size: 0.875rem;
-  font-weight: 650;
-}
 .section {
   padding: 18px 20px;
   border: 1px solid var(--line);
@@ -492,15 +481,6 @@ body:has(dialog[open]) {
   }
   .report-header {
     margin: 0 4px 12px;
-  }
-  .report-links {
-    gap: 0 12px;
-    margin-top: 3px;
-  }
-  .report-links a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
   }
   .section {
     padding: 14px 12px;
