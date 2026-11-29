@@ -84,7 +84,7 @@ function deckBoards(players, consensus) {
   );
 }
 
-function openingLabels(bands, left, top, bottom) {
+function edgeLabels(bands, edgeX, round, top, bottom) {
   // Thin bands still need a full line of type. Keep leaders in the same order as the stack.
   const gap = 18;
   bands.sort((a, b) => a.middle - b.middle);
@@ -98,11 +98,13 @@ function openingLabels(bands, left, top, bottom) {
     band.labelY = Math.min(band.labelY, last);
     last = band.labelY - gap;
   }
+  const direction = round === 0 ? -1 : 1;
+  const lineEnd = edgeX + (round === 0 ? -26 : 36);
   return bands
     .map(
       ({ name, middle, labelY }) =>
-        `<g data-opening="${esc(name)}"><path d="M${left - 26} ${labelY} L${left - 5} ${middle} H${left}" fill="none" stroke="${color(name)}"/>
-     <text class="band-label" text-anchor="end" x="${left - 30}" y="${labelY + 4}">${esc(name)}</text></g>`,
+        `<g data-edge-band="${esc(name)}" data-round="${round}"><path d="M${edgeX} ${middle} h${5 * direction} L${lineEnd} ${labelY}" fill="none" stroke="${color(name)}"/>
+     <text class="band-label" text-anchor="${round === 0 ? "end" : "start"}" x="${lineEnd + 4 * direction}" y="${labelY + 4}">${esc(name)}</text></g>`,
     )
     .join("");
 }
@@ -123,7 +125,8 @@ async function init() {
   series.forEach((name, i) => {
     if (!colors.has(name)) colors.set(name, `hsl(${Math.round(i * 137.508) % 360} 32% ${47 + (i % 3) * 7}%)`);
   });
-  const finalists = stages[stages.length - 1];
+  const finalRound = stages.length - 1;
+  const finalists = stages[finalRound];
   // Only the printed labels are thinned; every field entry gets its own band.
   const printed = new Set(
     series.filter((name) => field.get(name).length >= 3 || finalists.has(name) || name === "Unreported"),
@@ -138,14 +141,15 @@ async function init() {
     const labelBands = width >= 680;
     const height = small ? 250 : labelBands ? Math.max(370, printed.size * 18 + 72) : 305;
     const left = labelBands ? 157 : small ? 32 : 40,
-      right = labelBands ? 43 : 15,
+      right = labelBands ? 158 : 15,
       top = 30,
       bottom = height - 25;
-    const x = (i) => left + ((width - left - right) * i) / 8;
+    const x = (i) => left + ((width - left - right) * i) / finalRound;
     const max = mode === "share" ? 100 : Math.ceil(players.length / 20) * 20;
     const y = (v) => top + ((bottom - top) * v) / max;
     const baseline = stages.map(() => 0);
     const starts = [];
+    const finishes = [];
     const curves = series
       .map((name) => {
         const upper = baseline.map((v, i) => [x(i), y(v)]);
@@ -154,9 +158,12 @@ async function init() {
           baseline[i] = v + (mode === "share" ? (100 * n) / cohorts[i].length : n);
           return [x(i), y(baseline[i])];
         });
-        const middle = (upper[0][1] + lower[0][1]) / 2;
-        if (printed.has(name))
-          starts.push({ name, middle: mode === "share" ? middle : top + bottom - middle });
+        const centerAt = (round) => {
+          const middle = (upper[round][1] + lower[round][1]) / 2;
+          return mode === "share" ? middle : top + bottom - middle;
+        };
+        if (printed.has(name)) starts.push({ name, middle: centerAt(0) });
+        if (finalists.has(name)) finishes.push({ name, middle: centerAt(finalRound) });
         const path = [...upper, ...lower.reverse()]
           .map(([px, py]) => px.toFixed(1) + "," + py.toFixed(1))
           .join(" L");
@@ -169,7 +176,7 @@ async function init() {
     const grid = ticks
       .map((v) => {
         const py = mode === "share" ? y(100 - v) : y(max - v);
-        return `<path d="M${left} ${py}H${width - right}" stroke="#344452" stroke-opacity=".16" stroke-width=".8" stroke-dasharray="2 4"/><text class="chart-text" x="${labelBands ? width - right + 6 : left - 6}" y="${py + 4}" text-anchor="${labelBands ? "start" : "end"}">${v}${mode === "share" ? "%" : ""}</text>`;
+        return `<path d="M${left} ${py}H${width - right}" stroke="#344452" stroke-opacity=".16" stroke-width=".8" stroke-dasharray="2 4"/><text class="chart-text" x="${labelBands ? left + 5 : left - 6}" y="${py + 4}" text-anchor="${labelBands ? "start" : "end"}" ${labelBands ? 'paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round"' : ""}>${v}${mode === "share" ? "%" : ""}</text>`;
       })
       .join("");
     const step = x(1) - x(0);
@@ -181,16 +188,18 @@ async function init() {
         <rect class="round-hit" data-stage="${i}" x="${Math.max(left, px - step / 2)}" y="0" width="${i === 0 || i === 8 ? step / 2 : step}" height="${height}" fill="transparent"><title>${cohorts[i].length} players ${i ? "after round " + i : "in the starting field"}</title></rect>`;
       })
       .join("");
-    const bandLabels = labelBands ? openingLabels(starts, left, top, bottom) : "";
+    const bandLabels = labelBands
+      ? edgeLabels(starts, left, 0, top, bottom) + edgeLabels(finishes, x(finalRound), finalRound, top, bottom)
+      : "";
     $("#chart").innerHTML =
       `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Archetype ${mode === "share" ? "share" : "counts"} through eight Swiss rounds. Counts above each round show the qualifying players. Use the round selector for exact values.">
       ${labels}<g transform="${transform}">${curves}</g><g pointer-events="none">${grid}<path d="M${x(stage)} ${top - 3}V${bottom + 3}" stroke="#253848" stroke-width="1.3" stroke-dasharray="3 3"/></g>${bandLabels}</svg>`;
     const svg = $("#chart svg");
     svg.addEventListener("click", (event) => {
-      const opening = event.target.closest("[data-opening]");
-      if (opening) {
-        selectStage(0);
-        showCohort(opening.dataset.opening);
+      const label = event.target.closest("[data-edge-band]");
+      if (label) {
+        selectStage(Number(label.dataset.round));
+        showCohort(label.dataset.edgeBand);
         return;
       }
       const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(svg.getScreenCTM().inverse());
@@ -216,8 +225,8 @@ async function init() {
   }
   const chartPanel = $(".chart-panel");
   function highlight(target) {
-    const key = target?.closest?.("[data-band], [data-cohort], [data-opening]")?.dataset;
-    const name = key?.band ?? key?.cohort ?? key?.opening;
+    const key = target?.closest?.("[data-band], [data-cohort], [data-edge-band]")?.dataset;
+    const name = key?.band ?? key?.cohort ?? key?.edgeBand;
     const svg = $("#chart svg");
     svg.querySelector(".band.active")?.classList.remove("active");
     svg.classList.toggle("highlighted", name !== undefined);
