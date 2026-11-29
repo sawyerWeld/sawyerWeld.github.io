@@ -144,7 +144,7 @@ async function init() {
     const labelBands = width >= 680;
     $(".plot-area").classList.toggle("labeled", labelBands);
     const height = small ? 235 : labelBands ? 370 : 305;
-    const left = labelBands ? 147 : small ? 32 : 40,
+    const left = labelBands ? 157 : small ? 32 : 40,
       right = labelBands ? 43 : 15,
       top = 30,
       bottom = height - 25;
