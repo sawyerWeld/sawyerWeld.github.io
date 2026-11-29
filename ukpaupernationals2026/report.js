@@ -15,6 +15,12 @@ const colors = new Map([
   ["Mono-Blue Terror", "#648eb7"],
   ["Mono-Red Madness", "#c87b78"],
   ["Golgari Spy", "#899a64"],
+  ["White Weenie", "#cfbb78"],
+  ["Dimir Faeries", "#786e9b"],
+  ["Mono-Red Rally", "#b05b4f"],
+  ["Mono-Blue Faeries", "#729db4"],
+  ["Azorius Familiars", "#6b9c9a"],
+  ["Unreported", "#cdd6dc"],
 ]);
 const top8Mana = {
   "Mono-Green Elves": "G",
@@ -31,8 +37,7 @@ function manaPips(group) {
     .join("");
   return `<span class="deck-pips" aria-hidden="true">${images}</span>`;
 }
-const other = "Other archetypes";
-const color = (name) => colors.get(name) || "#cdd6dc";
+const color = (name) => colors.get(name);
 const swatch = (name) => `<i class="swatch" aria-hidden="true" style="--swatch:${color(name)}"></i>`;
 const stageName = (n) => (n ? `After round ${n}` : "Starting field");
 const compareCards = (a, b) => b.copies - a.copies || b.lists - a.lists || a.name.localeCompare(b.name);
@@ -111,8 +116,8 @@ function openingLabels(bands, left, top, bottom) {
   return bands
     .map(
       ({ name, middle, labelY }) =>
-        `<path d="M${left - 26} ${labelY} L${left - 5} ${middle} H${left}" fill="none" stroke="${color(name)}"/>
-     <text class="band-label" text-anchor="end" x="${left - 30}" y="${labelY + 4}">${esc(name)}</text>`,
+        `<g data-opening="${esc(name)}"><path d="M${left - 26} ${labelY} L${left - 5} ${middle} H${left}" fill="none" stroke="${color(name)}"/>
+     <text class="band-label" text-anchor="end" x="${left - 30}" y="${labelY + 4}">${esc(name)}</text></g>`,
     )
     .join("");
 }
@@ -128,22 +133,25 @@ async function init() {
   const groups = new Map(countGroups(listed));
   const cohorts = contenders.map((seeds) => seeds.map((seed) => bySeed.get(seed)));
   const stages = cohorts.map((cohort) => new Map(countGroups(cohort)));
-  const series = [...colors.keys(), other];
-  const bandCounts = stages.map((groups, i) => {
-    const counts = [...colors.keys()].map((name) => groups.get(name)?.length || 0);
-    return [...counts, cohorts[i].length - counts.reduce((a, b) => a + b, 0)];
+  const field = stages[0];
+  const series = [...field.keys()];
+  series.forEach((name, i) => {
+    if (!colors.has(name)) colors.set(name, `hsl(${Math.round(i * 137.508) % 360} 32% ${47 + (i % 3) * 7}%)`);
   });
-  let stage = 8;
+  const finalists = stages[stages.length - 1];
+  // Only the printed labels are thinned; every field entry gets its own band.
+  const printed = new Set(
+    series.filter((name) => field.get(name).length >= 3 || finalists.has(name) || name === "Unreported"),
+  );
+  let stage = 0;
   let mode = "share";
   const roundSelect = $("#round");
   roundSelect.innerHTML = stages.map((_, i) => `<option value="${i}">${stageName(i)}</option>`).join("");
-  $("#legend").innerHTML = series.map((name) => `<span>${swatch(name)}${esc(name)}</span>`).join("");
   function drawChart() {
     const width = Math.max(300, $("#chart").clientWidth);
     const small = width < 520;
     const labelBands = width >= 680;
-    $(".plot-area").classList.toggle("labeled", labelBands);
-    const height = small ? 235 : labelBands ? 370 : 305;
+    const height = small ? 250 : labelBands ? Math.max(370, printed.size * 18 + 72) : 305;
     const left = labelBands ? 157 : small ? 32 : 40,
       right = labelBands ? 43 : 15,
       top = 30,
@@ -154,19 +162,20 @@ async function init() {
     const baseline = stages.map(() => 0);
     const starts = [];
     const curves = series
-      .map((name, idx) => {
+      .map((name) => {
         const upper = baseline.map((v, i) => [x(i), y(v)]);
         const lower = baseline.map((v, i) => {
-          const n = bandCounts[i][idx];
+          const n = stages[i].get(name)?.length || 0;
           baseline[i] = v + (mode === "share" ? (100 * n) / cohorts[i].length : n);
           return [x(i), y(baseline[i])];
         });
         const middle = (upper[0][1] + lower[0][1]) / 2;
-        starts.push({ name, middle: mode === "share" ? middle : top + bottom - middle });
+        if (printed.has(name))
+          starts.push({ name, middle: mode === "share" ? middle : top + bottom - middle });
         const path = [...upper, ...lower.reverse()]
           .map(([px, py]) => px.toFixed(1) + "," + py.toFixed(1))
           .join(" L");
-        return `<path d="M${path} Z" fill="${color(name)}" stroke="white" stroke-width=".7" stroke-linejoin="round"/>`;
+        return `<path class="band" data-band="${esc(name)}" d="M${path} Z" fill="${color(name)}"><title>${esc(name)}</title></path>`;
       })
       .join("");
     // Bands are stacked from the top in share mode. In count mode, anchor the shrinking field to zero.
@@ -190,7 +199,22 @@ async function init() {
     const bandLabels = labelBands ? openingLabels(starts, left, top, bottom) : "";
     $("#chart").innerHTML =
       `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Archetype ${mode === "share" ? "share" : "counts"} through eight Swiss rounds. Counts above each round show the qualifying players. Use the round selector for exact values.">
-      <g transform="${transform}">${curves}</g>${grid}${bandLabels}<path d="M${x(stage)} ${top - 3}V${bottom + 3}" stroke="#253848" stroke-width="1.3" stroke-dasharray="3 3"/>${labels}</svg>`;
+      ${labels}<g transform="${transform}">${curves}</g><g pointer-events="none">${grid}<path d="M${x(stage)} ${top - 3}V${bottom + 3}" stroke="#253848" stroke-width="1.3" stroke-dasharray="3 3"/></g>${bandLabels}</svg>`;
+    const svg = $("#chart svg");
+    svg.addEventListener("click", (event) => {
+      const opening = event.target.closest("[data-opening]");
+      if (opening) {
+        selectStage(0);
+        showCohort(opening.dataset.opening);
+        return;
+      }
+      const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+      const nearest = Math.max(0, Math.min(stages.length - 1, Math.round((point.x - left) / step)));
+      const hit = event.target.closest("[data-band], [data-stage]");
+      if (!hit) return;
+      selectStage(nearest);
+      if (hit.hasAttribute("data-band")) showCohort(hit.dataset.band);
+    });
   }
   function selectStage(value) {
     stage = value;
@@ -205,10 +229,19 @@ async function init() {
         .join("")}</div>`;
     drawChart();
   }
-  $("#chart").addEventListener("click", (event) => {
-    const hit = event.target.closest("[data-stage]");
-    if (hit) selectStage(Number(hit.dataset.stage));
-  });
+  const chartPanel = $(".chart-panel");
+  function highlight(target) {
+    const key = target?.closest?.("[data-band], [data-cohort], [data-opening]")?.dataset;
+    const name = key?.band ?? key?.cohort ?? key?.opening;
+    const svg = $("#chart svg");
+    svg.querySelector(".band.active")?.classList.remove("active");
+    svg.classList.toggle("highlighted", name !== undefined);
+    if (name !== undefined) svg.querySelector(`[data-band="${CSS.escape(name)}"]`).classList.add("active");
+  }
+  chartPanel.addEventListener("pointerover", (event) => highlight(event.target));
+  chartPanel.addEventListener("pointerleave", () => highlight(null));
+  chartPanel.addEventListener("focusin", (event) => highlight(event.target));
+  chartPanel.addEventListener("focusout", () => highlight(null));
   roundSelect.addEventListener("change", () => selectStage(Number(roundSelect.value)));
   document.querySelectorAll("[data-mode]").forEach((button) =>
     button.addEventListener("click", () => {
@@ -242,7 +275,7 @@ async function init() {
     }
   });
   function showCohort(name) {
-    const people = stages[stage].get(name);
+    const people = stages[stage].get(name) || [];
     openDetail(
       name,
       `<div class="dialog-body"><p>${people.length} of ${cohorts[stage].length} players ${stage ? "after round " + stage : "in the starting field"} (${((100 * people.length) / cohorts[stage].length).toFixed(1)}%)</p></div>

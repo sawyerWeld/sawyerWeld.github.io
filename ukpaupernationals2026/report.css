@@ -176,31 +176,26 @@ h2 {
   fill: #172a3c;
   fill-opacity: 0.055;
 }
-.plot-area.labeled .legend {
-  display: none;
+.band {
+  cursor: pointer;
+  stroke: white;
+  stroke-width: 0.35;
+  stroke-linejoin: round;
+  pointer-events: fill;
+}
+.highlighted .band:not(.active) {
+  opacity: 0.33;
 }
 .band-label {
   fill: var(--ink);
   font-size: 12px;
   font-weight: 600;
+  cursor: pointer;
 }
-.legend {
-  display: flex;
-  gap: 7px 15px;
-  flex-wrap: wrap;
-  border-top: 1px solid var(--line);
-  padding-top: 12px;
-  margin-top: 6px;
-}
-.legend span,
 .key {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-}
-.legend span {
-  font-size: 0.78rem;
-  color: #475969;
 }
 .swatch {
   display: inline-block;
@@ -250,7 +245,7 @@ select {
   color: var(--ink);
 }
 .cohort-list {
-  max-height: 260px;
+  max-height: 330px;
   overflow: auto;
 }
 .cohort-btn {
@@ -632,10 +627,6 @@ body:has(dialog[open]) {
   }
   .plot-area {
     padding: 0;
-  }
-  .legend {
-    margin: 4px 2px 0;
-    gap: 6px 10px;
   }
   .inspector {
     border-left: 0;
