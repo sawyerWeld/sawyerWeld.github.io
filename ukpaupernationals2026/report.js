@@ -87,14 +87,39 @@ function deckBoards(players, consensus) {
             return `<tr><td>${esc(card.name)}</td>${values}</tr>`;
           })
           .join("");
-        return `<section class="board"><h3>${label}${consensus ? "" : " · " + total}</h3><table><thead><tr><th scope="col">Card</th>${consensus ? '<th scope="col">Avg.</th><th scope="col">In lists</th>' : '<th scope="col">Copies</th>'}</tr></thead><tbody>${rows}</tbody></table></section>`;
+        return `<section class="board"><h3>${label}${consensus ? "" : ` (${total})`}</h3><table><thead><tr><th scope="col">Card</th>${consensus ? '<th scope="col">Avg. copies</th><th scope="col">In lists</th>' : '<th scope="col">Copies</th>'}</tr></thead><tbody>${rows}</tbody></table></section>`;
       })
       .join("") +
     "</div>"
   );
 }
 
+function openingLabels(bands, left, top, bottom) {
+  // Thin bands still need a full line of type. Keep leaders in the same order as the stack.
+  const gap = 18;
+  bands.sort((a, b) => a.middle - b.middle);
+  let next = top + 6;
+  for (const band of bands) {
+    band.labelY = Math.max(band.middle, next);
+    next = band.labelY + gap;
+  }
+  let last = bottom - 6;
+  for (const band of [...bands].reverse()) {
+    band.labelY = Math.min(band.labelY, last);
+    last = band.labelY - gap;
+  }
+  return bands
+    .map(
+      ({ name, middle, labelY }) =>
+        `<path d="M${left - 26} ${labelY} L${left - 5} ${middle} H${left}" fill="none" stroke="${color(name)}"/>
+     <text class="band-label" text-anchor="end" x="${left - 30}" y="${labelY + 4}">${esc(name)}</text>`,
+    )
+    .join("");
+}
+
 async function init() {
+  $("#status").textContent = "Loading results…";
+  $("#status").hidden = false;
   const response = await fetch("./report.json");
   if (!response.ok) throw new Error("Report data unavailable");
   const { players, contenders, rounds } = await response.json();
@@ -116,15 +141,18 @@ async function init() {
   function drawChart() {
     const width = Math.max(300, $("#chart").clientWidth);
     const small = width < 520;
-    const height = small ? 225 : 278;
-    const left = small ? 32 : 40,
-      right = 15,
+    const labelBands = width >= 680;
+    $(".plot-area").classList.toggle("labeled", labelBands);
+    const height = small ? 235 : labelBands ? 370 : 305;
+    const left = labelBands ? 147 : small ? 32 : 40,
+      right = labelBands ? 43 : 15,
       top = 30,
       bottom = height - 25;
     const x = (i) => left + ((width - left - right) * i) / 8;
     const max = mode === "share" ? 100 : Math.ceil(players.length / 20) * 20;
     const y = (v) => top + ((bottom - top) * v) / max;
     const baseline = stages.map(() => 0);
+    const starts = [];
     const curves = series
       .map((name, idx) => {
         const upper = baseline.map((v, i) => [x(i), y(v)]);
@@ -133,6 +161,8 @@ async function init() {
           baseline[i] = v + (mode === "share" ? (100 * n) / cohorts[i].length : n);
           return [x(i), y(baseline[i])];
         });
+        const middle = (upper[0][1] + lower[0][1]) / 2;
+        starts.push({ name, middle: mode === "share" ? middle : top + bottom - middle });
         const path = [...upper, ...lower.reverse()]
           .map(([px, py]) => px.toFixed(1) + "," + py.toFixed(1))
           .join(" L");
@@ -145,7 +175,7 @@ async function init() {
     const grid = ticks
       .map((v) => {
         const py = mode === "share" ? y(100 - v) : y(max - v);
-        return `<path d="M${left - 3} ${py}H${width - right}" stroke="#344452" stroke-opacity=".16" stroke-width=".8" stroke-dasharray="2 4"/><text class="chart-text" font-size="11" x="${left - 6}" y="${py + 4}" text-anchor="end">${v}${mode === "share" ? "%" : ""}</text>`;
+        return `<path d="M${left} ${py}H${width - right}" stroke="#344452" stroke-opacity=".16" stroke-width=".8" stroke-dasharray="2 4"/><text class="chart-text" x="${labelBands ? width - right + 6 : left - 6}" y="${py + 4}" text-anchor="${labelBands ? "start" : "end"}">${v}${mode === "share" ? "%" : ""}</text>`;
       })
       .join("");
     const step = x(1) - x(0);
@@ -154,19 +184,20 @@ async function init() {
         const px = x(i);
         return `<text class="chart-text ${i === stage ? "axis-em" : ""}" x="${px}" y="${top - 10}" text-anchor="middle">${cohorts[i].length}</text>
         <text class="chart-text ${i === stage ? "axis-em" : ""}" x="${px}" y="${bottom + 19}" text-anchor="middle">${i ? "R" + i : "Field"}</text>
-        <rect class="round-hit" data-stage="${i}" x="${Math.max(left - step / 2, px - step / 2)}" y="0" width="${step}" height="${height}" fill="transparent"><title>${stageName(i)} · ${cohorts[i].length} players</title></rect>`;
+        <rect class="round-hit" data-stage="${i}" x="${Math.max(left, px - step / 2)}" y="0" width="${i === 0 || i === 8 ? step / 2 : step}" height="${height}" fill="transparent"><title>${cohorts[i].length} players ${i ? "after round " + i : "in the starting field"}</title></rect>`;
       })
       .join("");
+    const bandLabels = labelBands ? openingLabels(starts, left, top, bottom) : "";
     $("#chart").innerHTML =
       `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Archetype ${mode === "share" ? "share" : "counts"} through eight Swiss rounds. Counts above each round show the qualifying players. Use the round selector for exact values.">
-      <g transform="${transform}">${curves}</g>${grid}<path d="M${x(stage)} ${top - 3}V${bottom + 3}" stroke="#253848" stroke-width="1.3" stroke-dasharray="3 3"/>${labels}</svg>`;
+      <g transform="${transform}">${curves}</g>${grid}${bandLabels}<path d="M${x(stage)} ${top - 3}V${bottom + 3}" stroke="#253848" stroke-width="1.3" stroke-dasharray="3 3"/>${labels}</svg>`;
   }
   function selectStage(value) {
     stage = value;
     roundSelect.value = String(stage);
     const rows = [...stages[stage]];
     $("#cohort").innerHTML =
-      `<div class="cohort-head"><strong>${cohorts[stage].length} players</strong><span>Decks</span></div><div class="cohort-list">${rows
+      `<div class="cohort-head"><strong>${cohorts[stage].length} players</strong></div><div class="cohort-list">${rows
         .map(
           ([name, people]) =>
             `<button class="cohort-btn" type="button" data-cohort="${esc(name)}"><span class="key">${swatch(name)}${esc(name)}</span><b>${people.length}</b></button>`,
@@ -214,11 +245,11 @@ async function init() {
     const people = stages[stage].get(name);
     openDetail(
       name,
-      `<div class="dialog-body"><p>${stageName(stage)} · ${people.length} of ${cohorts[stage].length} players (${((100 * people.length) / cohorts[stage].length).toFixed(1)}%)</p></div>
+      `<div class="dialog-body"><p>${people.length} of ${cohorts[stage].length} players ${stage ? "after round " + stage : "in the starting field"} (${((100 * people.length) / cohorts[stage].length).toFixed(1)}%)</p></div>
       <ul class="roster">${people.map((p) => `<li><button type="button" data-seed="${p.seed}"><strong>${esc(p.name)}</strong><small>Swiss finish #${p.seed}</small></button></li>`).join("")}</ul>`,
     );
   }
-  function showPlayer(seed) {
+  function showPlayer(seed, openHistory) {
     const p = bySeed.get(seed);
     const path = rounds
       .map((matches, i) => {
@@ -236,16 +267,18 @@ async function init() {
       .join("");
     openDetail(
       p.name,
-      `<div class="dialog-body"><p><strong>${esc(p.group)}</strong> · Swiss #${p.seed} · ${esc(p.record)}</p>
-      ${p.deck ? `<p>Submitted as ${esc(p.submitted)} · <a href="https://melee.gg/Decklist/View/${p.deck}">Original Melee list</a></p>` : "<p>No published decklist.</p>"}
-      <details><summary>Match history</summary><table class="path-table"><thead><tr><th>Round</th><th>Opponent</th><th>Archetype</th><th>Result</th></tr></thead><tbody>${path}</tbody></table></details>
+      `<div class="dialog-body"><p><strong>${esc(p.group)}</strong></p>
+      <p>Swiss finish #${p.seed} (${esc(p.record)})</p>
+      ${p.submitted && p.submitted !== p.group ? `<p>Submitted as ${esc(p.submitted)}</p>` : ""}
+      ${p.deck ? `<p><a href="https://melee.gg/Decklist/View/${p.deck}">Melee decklist</a></p>` : "<p>No published decklist.</p>"}
+      <details${openHistory ? " open" : ""}><summary>Match history</summary><table class="path-table"><thead><tr><th>Round</th><th>Opponent</th><th>Archetype</th><th>Result</th></tr></thead><tbody>${path}</tbody></table></details>
       ${p.deck ? deckBoards([p], false) : ""}</div>`,
     );
   }
   document.addEventListener("click", (event) => {
     const seedButton = event.target.closest("[data-seed]"),
       groupButton = event.target.closest("[data-cohort]");
-    if (seedButton) showPlayer(Number(seedButton.dataset.seed));
+    if (seedButton) showPlayer(Number(seedButton.dataset.seed), seedButton.hasAttribute("data-history"));
     else if (groupButton) showCohort(groupButton.dataset.cohort);
   });
 
@@ -265,7 +298,7 @@ async function init() {
             .map((seed, i) => {
               const p = bySeed.get(seed),
                 winner = m.games[i] > m.games[1 - i];
-              return `<button type="button" class="player ${winner ? "winner" : ""}" data-seed="${seed}" aria-label="${esc(p.name)}, ${esc(p.group)}, ${m.games[i]} games${winner ? ", winner" : ""}. View player"><span class="seed">${seed}</span><span><span class="name">${esc(p.name)}</span><small>${manaPips(p.group)}${esc(p.group)}</small></span><span class="games">${m.games[i]}</span></button>`;
+              return `<button type="button" class="player ${winner ? "winner" : ""}" data-seed="${seed}" aria-label="Swiss seed ${seed}, ${esc(p.name)}, ${esc(p.group)}, ${m.games[i]} games${winner ? ", winner" : ""}. View player"><span class="seed" title="Swiss seed">#${seed}</span><span><span class="name">${esc(p.name)}</span><small>${manaPips(p.group)}${esc(p.group)}</small></span><span class="games" title="Games won">${m.games[i]}</span></button>`;
             })
             .join("")}</div>`;
         })
@@ -283,19 +316,18 @@ async function init() {
   function showBoards() {
     const consensus = deck.value === "all";
     const selection = consensus ? groups.get(archetype.value) : [bySeed.get(Number(deck.value))];
-    const p = selection[0],
-      n = selection.length;
+    const p = selection[0];
     const note = consensus
-      ? `Average copies and inclusion across ${n} published ${n === 1 ? "list" : "lists"}.`
-      : `Swiss #${p.seed} · ${esc(p.record)} · <button type="button" data-seed="${p.seed}">Player details</button> · <a href="https://melee.gg/Decklist/View/${p.deck}">Melee list</a>`;
-    $("#boards").innerHTML = '<p class="board-info">' + note + "</p>" + deckBoards(selection, consensus);
+      ? ""
+      : `<p class="board-info"><span>Swiss record ${esc(p.record)}</span><button type="button" data-seed="${p.seed}" data-history>Match history</button><a href="https://melee.gg/Decklist/View/${p.deck}">Melee decklist</a></p>`;
+    $("#boards").innerHTML = note + deckBoards(selection, consensus);
   }
   function selectArchetype() {
     deck.innerHTML =
       '<option value="all">Archetype consensus</option>' +
       groups
         .get(archetype.value)
-        .map((p) => `<option value="${p.seed}">#${p.seed} · ${esc(p.name)}</option>`)
+        .map((p) => `<option value="${p.seed}">${esc(p.name)} (Swiss #${p.seed})</option>`)
         .join("");
     showBoards();
   }

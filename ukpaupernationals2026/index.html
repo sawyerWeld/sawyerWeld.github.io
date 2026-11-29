@@ -3,92 +3,61 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UK Pauper Nationals 2026</title>
     <meta
       name="description"
-      content="Will Buss won the 2026 UK Pauper Nationals with Mono-Green Elves. Explore the Sheffield field, all eight Swiss rounds, the Top 8 bracket and 164 decklists."
+      content="Results, round-by-round archetype shares and decklists from the 2026 UK Pauper Nationals in Sheffield."
     />
-    <meta property="og:title" content="UK Pauper Nationals 2026 · Tournament report" />
+    <meta property="og:title" content="UK Pauper Nationals 2026" />
     <meta
       property="og:description"
-      content="From 166 players to eight. Explore the field, the bracket and the lists from Sheffield."
+      content="Will Buss won the 166-player event in Sheffield with Mono-Green Elves."
     />
     <meta
       property="og:image"
       content="https://sawyerwelden.com/ukpaupernationals2026/priest-of-titania.webp"
     />
-    <title>UK Pauper Nationals 2026 · Sawyer Welden</title>
+    <meta
+      property="og:image:alt"
+      content="Priest of Titania, illustrated by Rebecca Guay for Magic: The Gathering."
+    />
     <link rel="icon" href="/favicon.png" />
-    <link rel="stylesheet" href="report.css" />
-    <script type="module" src="report.js"></script>
+    <link rel="stylesheet" href="report.css?v=2" />
+    <script type="module" src="report.js?v=2"></script>
   </head>
   <body>
-    <header class="mast">
-      <div class="wrap mast-inner">
-        <div class="crumb"><a href="/">Sawyer Welden</a><span>/</span><a href="/pauper/">Pauper</a></div>
-        <a href="https://melee.gg/Tournament/View/439161">Melee standings</a>
-      </div>
-    </header>
     <main class="wrap">
-      <section class="hero" aria-labelledby="title">
-        <div class="hero-copy">
-          <p class="dateline">
-            <time datetime="2026-11-28">28 November 2026</time><span>Patriot Games, Sheffield</span>
-          </p>
-          <h1 id="title">UK Pauper <br />Nationals</h1>
-          <p class="lede">
-            Will Buss won the title with <strong>Mono-Green Elves</strong>, beating Swiss leader
-            themightywizbit’s Esper Affinity 2–1 in the final.
-          </p>
-          <dl class="stats">
-            <div>
-              <dt>Players</dt>
-              <dd>166</dd>
-            </div>
-            <div>
-              <dt>Swiss rounds</dt>
-              <dd>8</dd>
-            </div>
-            <div>
-              <dt>Published lists</dt>
-              <dd>164</dd>
-            </div>
-          </dl>
-        </div>
-        <figure class="art">
-          <img
-            class="hero-art"
-            src="priest-of-titania.webp"
-            width="626"
-            height="457"
-            alt="An elven priest leads a procession through a flowering meadow."
-          />
-          <figcaption>
-            <span><i>Priest of Titania</i> <span class="artist">· Rebecca Guay</span></span
-            ><span>4 in the winning list</span>
-          </figcaption>
-        </figure>
-      </section>
-      <nav class="contents" aria-label="Report sections">
-        <a href="#field">Swiss field</a><a href="#bracket">Top 8 bracket</a><a href="#decks">Deck explorer</a
-        ><a href="#usage">Card usage</a>
-      </nav>
+      <header class="report-header">
+        <p class="dateline">
+          <time datetime="2026-11-28">28 November 2026</time> at Patriot Games in Sheffield
+        </p>
+        <h1>UK Pauper Nationals</h1>
+        <p>
+          Will Buss won with Mono-Green Elves, beating themightywizbit’s Esper Affinity 2–1 in the
+          <a href="#bracket">final</a>.
+        </p>
+        <nav class="report-links" aria-label="Report navigation">
+          <a href="#decks">Decklists</a><a href="#usage">Card usage</a>
+          <a href="https://melee.gg/Tournament/View/439161">Melee standings</a>
+        </nav>
+      </header>
       <noscript
         ><p>
-          The interactive report requires JavaScript.
-          <a href="https://melee.gg/Tournament/View/439161">View results and lists on Melee</a>.
+          The charts require JavaScript.
+          <a href="https://melee.gg/Tournament/View/439161">View the standings on Melee</a>.
         </p></noscript
       >
-      <p id="status" role="status">Loading tournament results…</p>
+      <p id="status" role="status" hidden></p>
       <div id="report" hidden>
-        <section id="field" class="section">
+        <section id="field" class="section" aria-labelledby="field-title">
           <header class="section-head">
             <div>
-              <h2>The Swiss field</h2>
-              <p>Nine players brought Elves. Two made the Top 8 and met in the semifinals.</p>
+              <h2 id="field-title">Archetypes by Swiss round</h2>
+              <p>166 players started Swiss. Each round shows players at X–1–1 or better.</p>
             </div>
             <div class="switch" aria-label="Chart scale" role="group">
-              <button type="button" data-mode="share" aria-pressed="true">Field share</button
-              ><button type="button" data-mode="count" aria-pressed="false">Players</button>
+              <button type="button" data-mode="share" aria-pressed="true">Share</button>
+              <button type="button" data-mode="count" aria-pressed="false">Players</button>
             </div>
           </header>
           <div class="chart-panel">
@@ -97,82 +66,62 @@
               <div id="legend" class="legend"></div>
             </div>
             <aside class="inspector">
-              <label for="round">Inspect a round</label
-              ><select id="round"></select>
+              <select id="round" aria-label="Swiss round"></select>
               <div id="cohort" aria-live="polite"></div>
             </aside>
           </div>
-          <p class="note">
-            Each slice includes players within five match points of a perfect record after that round (X–1–1
-            or better). Byes count as wins. Select a round and an archetype to see its players.
-          </p>
         </section>
-        <section id="bracket" class="section">
+        <section id="bracket" class="section" aria-labelledby="bracket-title">
           <header class="section-head">
             <div>
-              <h2>Top 8 bracket</h2>
-              <p>
-                Swiss seeds at left, games won at right. Select a player for their list and match history.
-              </p>
+              <h2 id="bracket-title">Top 8</h2>
+              <p>Two of the nine Elves players met in the semifinals.</p>
             </div>
           </header>
           <div id="bracket-grid"></div>
         </section>
-        <section id="decks" class="section">
-          <header class="section-head">
-            <div>
-              <h2>Deck explorer</h2>
-              <p>Compare an archetype’s card choices or open an individual player’s list.</p>
-            </div>
-          </header>
-          <div class="explorer panel">
-            <div class="controls">
-              <label>Archetype<select id="archetype"></select></label
-              ><label>Decklist<select id="deck"></select></label>
-            </div>
-            <div id="boards"></div>
+        <section id="decks" class="section" aria-labelledby="decks-title">
+          <header class="section-head"><h2 id="decks-title">Decklists</h2></header>
+          <div class="controls">
+            <label>Archetype<select id="archetype"></select></label>
+            <label>Decklist<select id="deck"></select></label>
           </div>
+          <div id="boards"></div>
         </section>
-        <section id="usage" class="section">
+        <section id="usage" class="section" aria-labelledby="usage-title">
           <header class="section-head">
             <div>
-              <h2>Most played cards</h2>
-              <p>The ten most registered nonbasic cards by total copies across 164 lists.</p>
+              <h2 id="usage-title">Most played cards</h2>
+              <p>Nonbasic cards across 164 published lists, ranked by copies.</p>
             </div>
             <div class="switch" role="group" aria-label="Card usage board">
-              <button type="button" data-board="main" aria-pressed="true">Main deck</button
-              ><button type="button" data-board="side" aria-pressed="false">Sideboard</button>
+              <button type="button" data-board="main" aria-pressed="true">Main deck</button>
+              <button type="button" data-board="side" aria-pressed="false">Sideboard</button>
             </div>
           </header>
-          <div id="card-table" class="panel"></div>
+          <div id="card-table"></div>
         </section>
-        <details class="methods">
-          <summary>Data and archetype notes</summary>
-          <p>
-            The field comes from Melee’s Swiss standings and the bracket from its elimination pairings. Two
-            players had no published list and appear as “Unreported”. Each deck’s submitted label is available
-            in the player view. Archetype totals group equivalent labels and use the registered cards to
-            identify lists filed under generic or mismatched labels.
-          </p>
-          <p>
-            In the chart, the three largest field archetypes and every archetype in the Top 8 have their own
-            bands. All other lists share one band. The round inspector breaks out every archetype.
-          </p>
-          <p>
-            In the deck explorer, average copies include lists with zero copies. Inclusion is the percentage
-            of published lists in the selected archetype that contain the card in that board.
-          </p>
-        </details>
+        <footer class="report-end">
+          <details class="methods">
+            <summary>Data notes</summary>
+            <p>
+              The Swiss chart includes players within five match points of a perfect record for that round.
+              Byes count as wins. The three most common starting archetypes and all Top 8 archetypes have
+              separate bands.
+            </p>
+            <p>
+              Two players had no published list. Equivalent deck names are grouped together. For ambiguous
+              submissions, the cards determine the archetype. The player view shows the submitted name when it
+              differs.
+            </p>
+            <p>
+              Average copies include lists with zero copies. “In lists” is the percentage of the selected
+              archetype’s lists with that card in the main deck or sideboard shown.
+            </p>
+          </details>
+          <a href="/pauper/">Pauper index</a>
+        </footer>
       </div>
-      <footer>
-        <span>Source <a href="https://melee.gg/Tournament/View/439161">UK Pauper Nationals on Melee</a></span
-        ><span
-          >Art
-          <a href="https://scryfall.com/card/mh3/286/priest-of-titania"
-            >Rebecca Guay · Wizards of the Coast</a
-          ></span
-        >
-      </footer>
     </main>
     <dialog id="detail" aria-labelledby="detail-title">
       <div class="dialog-head">
