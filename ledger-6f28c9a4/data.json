@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-29T08:52:45Z",
+  "updated_at": "2026-11-29T17:56:09Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-28T08:52:45Z",
-      "end_utc_exclusive": "2026-11-29T08:52:45Z",
-      "page_views": 5,
-      "visits": 4,
+      "start_utc": "2026-11-28T17:56:09Z",
+      "end_utc_exclusive": "2026-11-29T17:56:09Z",
+      "page_views": 6,
+      "visits": 5,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/",
-          "page_views": 4,
+          "page_views": 5,
           "sample_interval": 1
         },
         {
@@ -24,16 +24,16 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-22T08:52:45Z",
-      "end_utc_exclusive": "2026-11-29T08:52:45Z",
-      "page_views": 17,
-      "visits": 16,
+      "start_utc": "2026-11-22T17:56:09Z",
+      "end_utc_exclusive": "2026-11-29T17:56:09Z",
+      "page_views": 18,
+      "visits": 17,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/",
-          "page_views": 8,
+          "page_views": 9,
           "sample_interval": 1
         },
         {
@@ -65,8 +65,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-10-30T08:52:45Z",
-      "end_utc_exclusive": "2026-11-29T08:52:45Z",
+      "start_utc": "2026-10-30T17:56:09Z",
+      "end_utc_exclusive": "2026-11-29T17:56:09Z",
       "page_views": 190,
       "visits": 110,
       "sample_interval": 10,
