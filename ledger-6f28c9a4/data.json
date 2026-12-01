@@ -1,44 +1,28 @@
 {
-  "updated_at": "2026-11-30T23:27:00Z",
+  "updated_at": "2026-12-01T16:13:00Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-29T23:27:00Z",
-      "end_utc_exclusive": "2026-11-30T23:27:00Z",
+      "start_utc": "2026-11-30T16:13:00Z",
+      "end_utc_exclusive": "2026-12-01T16:13:00Z",
       "page_views": 3,
       "visits": 3,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
-      "pages": [
-        {
-          "path": "/card-foil/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/pauper/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergenesis2026/",
-          "page_views": 1,
-          "sample_interval": 1
-        }
-      ]
+      "pages": []
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-23T23:27:00Z",
-      "end_utc_exclusive": "2026-11-30T23:27:00Z",
-      "page_views": 27,
-      "visits": 23,
+      "start_utc": "2026-11-24T16:13:00Z",
+      "end_utc_exclusive": "2026-12-01T16:13:00Z",
+      "page_views": 26,
+      "visits": 22,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/",
-          "page_views": 9,
+          "page_views": 8,
           "sample_interval": 1
         },
         {
@@ -70,8 +54,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-10-31T23:27:00Z",
-      "end_utc_exclusive": "2026-11-30T23:27:00Z",
+      "start_utc": "2026-11-01T16:13:00Z",
+      "end_utc_exclusive": "2026-12-01T16:13:00Z",
       "page_views": 180,
       "visits": 100,
       "sample_interval": 10,
