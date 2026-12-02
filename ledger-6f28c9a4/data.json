@@ -1,22 +1,43 @@
 {
-  "updated_at": "2026-12-01T16:13:00Z",
+  "updated_at": "2026-12-02T13:56:27Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-30T16:13:00Z",
-      "end_utc_exclusive": "2026-12-01T16:13:00Z",
-      "page_views": 3,
-      "visits": 3,
+      "start_utc": "2026-12-01T13:56:27Z",
+      "end_utc_exclusive": "2026-12-02T13:56:27Z",
+      "page_views": 10,
+      "visits": 10,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
-      "pages": []
+      "pages": [
+        {
+          "path": "/card-foil/",
+          "page_views": 6,
+          "sample_interval": 1
+        },
+        {
+          "path": "/Tronclock/",
+          "page_views": 2,
+          "sample_interval": 1
+        },
+        {
+          "path": "/paupergenesis2026/survivorship/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
+          "path": "/",
+          "page_views": 1,
+          "sample_interval": 1
+        }
+      ]
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-24T16:13:00Z",
-      "end_utc_exclusive": "2026-12-01T16:13:00Z",
-      "page_views": 26,
-      "visits": 22,
+      "start_utc": "2026-11-25T13:56:27Z",
+      "end_utc_exclusive": "2026-12-02T13:56:27Z",
+      "page_views": 32,
+      "visits": 28,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -26,12 +47,17 @@
           "sample_interval": 1
         },
         {
+          "path": "/card-foil/",
+          "page_views": 8,
+          "sample_interval": 1
+        },
+        {
           "path": "/pauper/",
           "page_views": 7,
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
+          "path": "/Tronclock/",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -41,12 +67,7 @@
           "sample_interval": 1
         },
         {
-          "path": "/Tronclock/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergeddon2026/paupergeddon-explorer.html",
+          "path": "/paupergenesis2026/survivorship/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -54,41 +75,41 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-01T16:13:00Z",
-      "end_utc_exclusive": "2026-12-01T16:13:00Z",
-      "page_views": 180,
-      "visits": 100,
+      "start_utc": "2026-11-02T13:56:27Z",
+      "end_utc_exclusive": "2026-12-02T13:56:27Z",
+      "page_views": 200,
+      "visits": 110,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/ppl/metagame.html",
-          "page_views": 40,
+          "path": "/ppl/archetype.html",
+          "page_views": 50,
           "sample_interval": 10
         },
         {
-          "path": "/ppl/archetype.html",
+          "path": "/ppl/player.html",
           "page_views": 30,
+          "sample_interval": 10
+        },
+        {
+          "path": "/ppl/metagame.html",
+          "page_views": 20,
           "sample_interval": 10
         },
         {
           "path": "/",
-          "page_views": 30,
+          "page_views": 20,
+          "sample_interval": 10
+        },
+        {
+          "path": "/Tronclock/",
+          "page_views": 20,
           "sample_interval": 10
         },
         {
           "path": "/card-foil/",
           "page_views": 20,
-          "sample_interval": 10
-        },
-        {
-          "path": "/paupergenesis2026/",
-          "page_views": 20,
-          "sample_interval": 10
-        },
-        {
-          "path": "/paupergenesis2026/survivorship/",
-          "page_views": 10,
           "sample_interval": 10
         },
         {
@@ -97,12 +118,17 @@
           "sample_interval": 10
         },
         {
-          "path": "/Tronclock/",
+          "path": "/pauper/",
           "page_views": 10,
           "sample_interval": 10
         },
         {
-          "path": "/pauper/",
+          "path": "/commongroundcup4/",
+          "page_views": 10,
+          "sample_interval": 10
+        },
+        {
+          "path": "/paupergenesis2026/",
           "page_views": 10,
           "sample_interval": 10
         }
