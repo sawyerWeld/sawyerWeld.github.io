@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-02T13:56:27Z",
+  "updated_at": "2026-12-03T16:39:01Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-01T13:56:27Z",
-      "end_utc_exclusive": "2026-12-02T13:56:27Z",
-      "page_views": 10,
-      "visits": 10,
+      "start_utc": "2026-12-02T16:39:01Z",
+      "end_utc_exclusive": "2026-12-03T16:39:01Z",
+      "page_views": 6,
+      "visits": 6,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/card-foil/",
-          "page_views": 6,
-          "sample_interval": 1
-        },
-        {
-          "path": "/Tronclock/",
           "page_views": 2,
           "sample_interval": 1
         },
         {
-          "path": "/paupergenesis2026/survivorship/",
-          "page_views": 1,
+          "path": "/pauper/",
+          "page_views": 2,
           "sample_interval": 1
         },
         {
           "path": "/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
+          "path": "/paupergenesis2026/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -34,26 +34,26 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-25T13:56:27Z",
-      "end_utc_exclusive": "2026-12-02T13:56:27Z",
-      "page_views": 32,
-      "visits": 28,
+      "start_utc": "2026-11-26T16:39:01Z",
+      "end_utc_exclusive": "2026-12-03T16:39:01Z",
+      "page_views": 38,
+      "visits": 34,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/",
-          "page_views": 8,
+          "path": "/card-foil/",
+          "page_views": 11,
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
-          "page_views": 8,
+          "path": "/",
+          "page_views": 9,
           "sample_interval": 1
         },
         {
           "path": "/pauper/",
-          "page_views": 7,
+          "page_views": 9,
           "sample_interval": 1
         },
         {
@@ -75,31 +75,26 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-02T13:56:27Z",
-      "end_utc_exclusive": "2026-12-02T13:56:27Z",
-      "page_views": 200,
-      "visits": 110,
+      "start_utc": "2026-11-03T16:39:01Z",
+      "end_utc_exclusive": "2026-12-03T16:39:01Z",
+      "page_views": 180,
+      "visits": 100,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/ppl/archetype.html",
-          "page_views": 50,
+          "path": "/ppl/metagame.html",
+          "page_views": 40,
           "sample_interval": 10
         },
         {
-          "path": "/ppl/player.html",
+          "path": "/ppl/archetype.html",
           "page_views": 30,
           "sample_interval": 10
         },
         {
-          "path": "/ppl/metagame.html",
-          "page_views": 20,
-          "sample_interval": 10
-        },
-        {
           "path": "/",
-          "page_views": 20,
+          "page_views": 30,
           "sample_interval": 10
         },
         {
@@ -108,8 +103,13 @@
           "sample_interval": 10
         },
         {
-          "path": "/card-foil/",
+          "path": "/paupergenesis2026/",
           "page_views": 20,
+          "sample_interval": 10
+        },
+        {
+          "path": "/paupergenesis2026/survivorship/",
+          "page_views": 10,
           "sample_interval": 10
         },
         {
@@ -118,17 +118,12 @@
           "sample_interval": 10
         },
         {
+          "path": "/card-foil/",
+          "page_views": 10,
+          "sample_interval": 10
+        },
+        {
           "path": "/pauper/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/commongroundcup4/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/paupergenesis2026/",
           "page_views": 10,
           "sample_interval": 10
         }
