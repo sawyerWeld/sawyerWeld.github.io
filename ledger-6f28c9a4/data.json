@@ -1,62 +1,27 @@
 {
-  "updated_at": "2026-12-05T09:10:38Z",
+  "updated_at": "2026-12-05T18:06:19Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-04T09:10:38Z",
-      "end_utc_exclusive": "2026-12-05T09:10:38Z",
-      "page_views": 20,
-      "visits": 4,
+      "start_utc": "2026-12-04T18:06:19Z",
+      "end_utc_exclusive": "2026-12-05T18:06:19Z",
+      "page_views": 3,
+      "visits": 1,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/paupergeddon2026/paupergeddon-slope.html",
-          "page_views": 3,
+          "page_views": 1,
           "sample_interval": 1
         },
         {
           "path": "/paupergeddon2026/",
-          "page_views": 3,
+          "page_views": 1,
           "sample_interval": 1
         },
         {
           "path": "/paupergeddon2026/paupergeddon-explorer.html",
-          "page_views": 3,
-          "sample_interval": 1
-        },
-        {
-          "path": "/Tronclock/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/pauper/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergenesis2026/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergeddonsummer2026/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergenesis2026/survivorship/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/spanishpauper2026/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/mana-counter/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -64,8 +29,8 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-28T09:10:38Z",
-      "end_utc_exclusive": "2026-12-05T09:10:38Z",
+      "start_utc": "2026-11-28T18:06:19Z",
+      "end_utc_exclusive": "2026-12-05T18:06:19Z",
       "page_views": 56,
       "visits": 36,
       "sample_interval": 1,
@@ -135,8 +100,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-05T09:10:38Z",
-      "end_utc_exclusive": "2026-12-05T09:10:38Z",
+      "start_utc": "2026-11-05T18:06:19Z",
+      "end_utc_exclusive": "2026-12-05T18:06:19Z",
       "page_views": 180,
       "visits": 90,
       "sample_interval": 10,
