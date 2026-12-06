@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paupergeddon Winter 2026</title>
+    <meta
+      name="description"
+      content="Jakub Puzio’s Altar Tron won in Lucca. Explore the field, both Swiss cuts, and 1,244 decklists."
+    />
+    <meta property="og:title" content="Paupergeddon Winter 2026" />
+    <meta
+      property="og:description"
+      content="From 3–2 to champion. The field, the cuts and the decklists from Lucca."
+    />
+    <meta property="og:image" content="https://sawyerwelden.com/paupergeddonwinter2026/altar.webp" />
+    <link rel="stylesheet" href="report.css" />
+    <script defer src="results.js"></script>
+    <script defer src="report.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="masthead">
+        <div>
+          <p class="dateline">4–5 December 2026 in Lucca, Italy</p>
+          <h1>Paupergeddon Winter 2026</h1>
+          <p class="lede">
+            Jakub Puzio was 3–2 with Altar Tron. He won his next twelve matches, beating Vladimir Bulanov’s
+            Dimir Faeries 2–1 for the title.
+          </p>
+        </div>
+        <img
+          class="hero-art"
+          src="altar.webp"
+          width="626"
+          height="457"
+          alt="Ashnod’s Altar, illustrated by Greg Staples"
+        />
+      </header>
+      <noscript
+        ><p>
+          The interactive charts require JavaScript. Day 2 took 18 points after eight rounds. Eighth place
+          took 34 points and the best tiebreaker among three players.
+          <a href="https://melee.gg/Tournament/View/494986">Melee standings</a>
+        </p></noscript
+      >
+      <section aria-labelledby="funnel-title">
+        <header class="section-head">
+          <h2 id="funnel-title">The funnel</h2>
+          <label class="inline"
+            >Trace a deck
+            <select id="trace"></select
+          ></label>
+        </header>
+        <div id="funnel" class="graphic"></div>
+        <div class="funnel-key">
+          <span><i class="up"></i>Gained share</span><span><i class="down"></i>Lost share</span
+          ><span><b>×</b> Last appearance</span>
+        </div>
+        <div id="trace-readout" aria-live="polite"></div>
+        <details id="all-decks">
+          <summary>All archetypes by stage</summary>
+          <div id="conversion" class="table-wrap"></div>
+        </details>
+      </section>
+      <section aria-labelledby="survival-title">
+        <header class="section-head">
+          <h2 id="survival-title">Surviving field</h2>
+          <div class="switch" role="group" aria-label="Survival target">
+            <button type="button" data-phase="1" aria-pressed="true">Day 2 cut</button
+            ><button type="button" data-phase="2" aria-pressed="false">Top 8 cut</button>
+          </div>
+        </header>
+        <p id="cut-line" class="fact"></p>
+        <div class="survival-layout">
+          <div id="survival" class="graphic"></div>
+          <aside>
+            <label for="round">After round</label
+            ><select id="round"></select>
+            <div id="round-info" aria-live="polite"></div>
+            <div id="cohorts"></div>
+          </aside>
+        </div>
+        <details>
+          <summary>Top 8 by Day 1 record</summary>
+          <div id="overnight" class="table-wrap"></div>
+        </details>
+      </section>
+      <section aria-labelledby="cut-title">
+        <header class="section-head"><h2 id="cut-title">Top 8 and the bubble</h2></header>
+        <div id="bubble" class="table-wrap"></div>
+      </section>
+      <section aria-labelledby="lists-title" id="decklists">
+        <header class="section-head"><h2 id="lists-title">Decklists</h2></header>
+        <div class="filters">
+          <label>Archetype<select id="group"></select></label
+          ><label>Decklist<select id="pilot"></select></label>
+        </div>
+        <div id="list-meta"></div>
+        <div id="boards"></div>
+        <details id="matchups">
+          <summary>Swiss matchups</summary>
+          <div id="matchup-table" class="table-wrap"></div>
+        </details>
+      </section>
+      <section aria-labelledby="cards-title">
+        <header class="section-head">
+          <h2 id="cards-title">Most played cards</h2>
+          <div class="switch" role="group" aria-label="Card usage">
+            <button type="button" data-board="main" aria-pressed="true">Main deck</button
+            ><button type="button" data-board="side" aria-pressed="false">Sideboard</button>
+          </div>
+        </header>
+        <div id="cards" class="table-wrap"></div>
+      </section>
+      <footer>
+        <details>
+          <summary>Data notes</summary>
+          <p>
+            Melee recorded 1,270 players in round one, including byes and forfeits. The organizer published
+            1,244 lists. Field shares include all 1,270 players. Card usage and average lists use published
+            lists only.
+          </p>
+          <p>
+            Day 2 means paired in round nine. Top 64 and Top 32 use final Swiss standings. Top 8 uses
+            quarterfinal pairings. The funnel starts with the ten most-played archetypes and every Top 8
+            deck. Tracing another deck adds it to the chart. Each column orders the displayed decks by
+            headcount, then alphabetically for ties. A gray segment indicates a change of at most 0.3
+            percentage points.
+          </p>
+          <p>
+            Survival counts players paired that round who could reach the target by winning out. A win or
+            bye earns three points and a draw earns one. The Top 8 target uses the observed score of the
+            eighth seed. The final Top 8 column applies tiebreakers.
+          </p>
+          <p>
+            Archetypes come from matching main decks and sideboards to the organizer’s archive. The Top 64
+            uses the organizer’s published deck names. The three lists submitted as Sultai Turbofog in the
+            Gates Soup folder are grouped as Sultai Fog. “Others” is the organizer’s miscellaneous category.
+            “Unreported” means no published cards. Card counts follow Melee. Two Top 64 lists carry a note
+            where the sources differ.
+          </p>
+          <p>
+            Swiss matchup records count completed two-player pairings, including draws. Mirrors count once
+            from each pilot’s seat. Main-deck and sideboard usage exclude basic lands. Average copies
+            include lists with zero copies.
+          </p>
+          <p>
+            <a href="https://melee.gg/Tournament/View/494986">Melee standings and pairings</a> ·
+            <a href="https://paupergeddon.com/Stats/Paupergeddon_1226/Paupergeddon_1226.html"
+              >Organizer’s archive</a
+            >
+            · <a href="https://paupergeddon.com/">Event format</a>
+          </p>
+          <p>Ashnod’s Altar artwork by Greg Staples, © Wizards of the Coast.</p>
+        </details>
+        <div class="end-links">
+          <a href="champions-run.png" download="Paupergeddon Winter 2026 - Champions Run.png"
+            >Download champion’s run</a
+          ><a href="https://sawyerwelden.com/pauper/">Pauper index</a>
+        </div>
+      </footer>
+    </main>
+    <dialog id="detail" aria-labelledby="detail-title">
+      <div class="dialog-head">
+        <h2 id="detail-title"></h2>
+        <button type="button" id="close">Close</button>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+  </body>
+</html>
