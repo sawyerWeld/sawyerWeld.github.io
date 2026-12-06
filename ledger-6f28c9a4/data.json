@@ -1,32 +1,42 @@
 {
-  "updated_at": "2026-12-06T17:13:53Z",
+  "updated_at": "2026-12-06T23:25:25Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-05T17:13:53Z",
-      "end_utc_exclusive": "2026-12-06T17:13:53Z",
-      "page_views": 11,
-      "visits": 5,
+      "start_utc": "2026-12-05T23:25:25Z",
+      "end_utc_exclusive": "2026-12-06T23:25:25Z",
+      "page_views": 22,
+      "visits": 13,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
+          "path": "/pauper/",
+          "page_views": 7,
+          "sample_interval": 1
+        },
+        {
           "path": "/paupergeddon2026/paupergeddon-slope.html",
-          "page_views": 2,
+          "page_views": 3,
           "sample_interval": 1
         },
         {
           "path": "/paupergeddon2026/",
-          "page_views": 2,
+          "page_views": 3,
           "sample_interval": 1
         },
         {
           "path": "/paupergeddon2026/paupergeddon-explorer.html",
-          "page_views": 2,
+          "page_views": 3,
           "sample_interval": 1
         },
         {
           "path": "/top8graphic/",
+          "page_views": 2,
+          "sample_interval": 1
+        },
+        {
+          "path": "/season-standings/",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -44,35 +54,40 @@
           "path": "/Tronclock/",
           "page_views": 1,
           "sample_interval": 1
-        },
-        {
-          "path": "/pauper/",
-          "page_views": 1,
-          "sample_interval": 1
         }
       ]
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-29T17:13:53Z",
-      "end_utc_exclusive": "2026-12-06T17:13:53Z",
-      "page_views": 62,
-      "visits": 37,
+      "start_utc": "2026-11-29T23:25:25Z",
+      "end_utc_exclusive": "2026-12-06T23:25:25Z",
+      "page_views": 66,
+      "visits": 41,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
+        {
+          "path": "/pauper/",
+          "page_views": 12,
+          "sample_interval": 1
+        },
         {
           "path": "/card-foil/",
           "page_views": 11,
           "sample_interval": 1
         },
         {
-          "path": "/pauper/",
-          "page_views": 11,
+          "path": "/paupergeddon2026/paupergeddon-slope.html",
+          "page_views": 6,
           "sample_interval": 1
         },
         {
-          "path": "/Tronclock/",
+          "path": "/paupergeddon2026/",
+          "page_views": 6,
+          "sample_interval": 1
+        },
+        {
+          "path": "/paupergeddon2026/paupergeddon-explorer.html",
           "page_views": 6,
           "sample_interval": 1
         },
@@ -82,27 +97,22 @@
           "sample_interval": 1
         },
         {
-          "path": "/paupergeddon2026/paupergeddon-slope.html",
+          "path": "/Tronclock/",
           "page_views": 5,
           "sample_interval": 1
         },
         {
           "path": "/",
-          "page_views": 5,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergeddon2026/",
-          "page_views": 5,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergeddon2026/paupergeddon-explorer.html",
-          "page_views": 5,
+          "page_views": 4,
           "sample_interval": 1
         },
         {
           "path": "/paupergenesis2026/survivorship/",
+          "page_views": 2,
+          "sample_interval": 1
+        },
+        {
+          "path": "/top8graphic/",
           "page_views": 2,
           "sample_interval": 1
         },
@@ -117,7 +127,7 @@
           "sample_interval": 1
         },
         {
-          "path": "/top8graphic/",
+          "path": "/season-standings/",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -135,10 +145,10 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-06T17:13:53Z",
-      "end_utc_exclusive": "2026-12-06T17:13:53Z",
-      "page_views": 180,
-      "visits": 90,
+      "start_utc": "2026-11-06T23:25:25Z",
+      "end_utc_exclusive": "2026-12-06T23:25:25Z",
+      "page_views": 190,
+      "visits": 100,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
@@ -169,6 +179,11 @@
         },
         {
           "path": "/paupergenesis2026/survivorship/",
+          "page_views": 10,
+          "sample_interval": 10
+        },
+        {
+          "path": "/season-standings/",
           "page_views": 10,
           "sample_interval": 10
         },
