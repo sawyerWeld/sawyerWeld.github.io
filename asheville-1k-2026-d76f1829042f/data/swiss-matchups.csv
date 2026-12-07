@@ -26,9 +26,9 @@ Dimir Affinity,Monster Tron,False,1,1,0,0,100.0,100.0
 Dimir Affinity,Rainbow Elves,False,1,0,0,1,50.0,
 Dimir Affinity,Ruby Storm,False,1,1,0,0,100.0,100.0
 Dimir Affinity,Walls Spy,False,1,1,0,0,100.0,100.0
+Dimir Affinity Ninjas,Mono-Blue Faeries,False,1,0,1,0,0.0,0.0
 Dimir Affinity Ninjas,Mono-Red Madness,False,1,0,1,0,0.0,0.0
 Dimir Affinity Ninjas,Mono-Red Rally,False,1,1,0,0,100.0,100.0
-Dimir Affinity Ninjas,Unknown,False,1,0,1,0,0.0,0.0
 Dimir Control,Elves,False,1,1,0,0,100.0,100.0
 Dimir Control,Mono-Red Madness,False,3,3,0,0,100.0,100.0
 Dimir Control,Ruby Storm,False,1,0,1,0,0.0,0.0
@@ -58,22 +58,23 @@ Grixis Affinity,Walls Spy,False,1,1,0,0,100.0,100.0
 Gruul Monsters,Monster Tron,False,1,1,0,0,100.0,100.0
 Gruul Monsters,Walls Spy,False,1,1,0,0,100.0,100.0
 Jeskai Ephemerate,Jund Wildfire,False,1,0,1,0,0.0,0.0
+Jeskai Ephemerate,Mono-Blue Faeries,False,1,0,1,0,0.0,0.0
 Jeskai Ephemerate,Mono-Red Rally,False,1,0,1,0,0.0,0.0
-Jeskai Ephemerate,Unknown,False,1,0,1,0,0.0,0.0
 Jeskai Ephemerate,Walls Spy,False,1,0,0,1,50.0,
 Jeskai Ephemerate,White Weenie,False,1,1,0,0,100.0,100.0
+Jund Wildfire,Mono-Blue Faeries,False,2,1,1,0,50.0,50.0
 Jund Wildfire,Mono-Blue Terror,False,1,0,1,0,0.0,0.0
 Jund Wildfire,Mono-Red Madness,False,1,0,1,0,0.0,0.0
 Jund Wildfire,Mono-Red Rally,False,1,1,0,0,100.0,100.0
-Jund Wildfire,Unknown,False,2,1,1,0,50.0,50.0
 Jund Wildfire,White Weenie,False,2,1,1,0,50.0,50.0
+Mono-Blue Faeries,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Mono-Blue Faeries,Walls Spy,False,1,0,1,0,0.0,0.0
 Mono-Blue Terror,Walls Spy,False,2,0,2,0,0.0,0.0
 Mono-Red Madness,Mono-Red Madness,True,2,,,0,,
 Mono-Red Madness,Mono-Red Rally,False,1,0,1,0,0.0,0.0
 Mono-Red Madness,Monster Tron,False,2,0,2,0,0.0,0.0
 Mono-Red Madness,Rakdos Madness,False,1,1,0,0,100.0,100.0
 Mono-Red Madness,Ruby Storm,False,1,1,0,0,100.0,100.0
-Mono-Red Madness,Unknown,False,1,1,0,0,100.0,100.0
 Mono-Red Madness,Walls Spy,False,1,1,0,0,100.0,100.0
 Mono-Red Rally,Monster Tron,False,1,1,0,0,100.0,100.0
 Mono-Red Rally,Rainbow Elves,False,1,0,1,0,0.0,0.0
@@ -86,7 +87,6 @@ Rainbow Elves,Walls Spy,False,1,1,0,0,100.0,100.0
 Rainbow Elves,White Weenie,False,1,1,0,0,100.0,100.0
 Rakdos Madness,Walls Spy,False,1,0,1,0,0.0,0.0
 Ruby Storm,White Weenie,False,1,1,0,0,100.0,100.0
-Unknown,Walls Spy,False,1,0,1,0,0.0,0.0
 Walls Spy,Walls Spy,True,2,,,0,,
 Walls Spy,White Weenie,False,2,1,1,0,50.0,50.0
 White Weenie,White Weenie,True,3,,,1,,

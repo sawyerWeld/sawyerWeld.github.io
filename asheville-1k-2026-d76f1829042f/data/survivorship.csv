@@ -14,6 +14,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 0,Gruul Monsters,1,,1,100.0,13,5
 0,Jeskai Ephemerate,1,,1,100.0,13,5
 0,Jund Wildfire,2,,2,100.0,13,5
+0,Mono-Blue Faeries,1,,1,100.0,13,5
 0,Mono-Blue Terror,1,,1,100.0,13,5
 0,Mono-Red Madness,4,,4,100.0,13,5
 0,Mono-Red Rally,4,,4,100.0,13,5
@@ -21,7 +22,6 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 0,Rainbow Elves,1,,1,100.0,13,5
 0,Rakdos Madness,1,,1,100.0,13,5
 0,Ruby Storm,1,,1,100.0,13,5
-0,Unknown,1,,1,100.0,13,5
 0,Walls Spy,4,,4,100.0,13,5
 0,White Weenie,4,,4,100.0,13,5
 1,Abzan Soul Sisters,1,1,1,100.0,13,5
@@ -39,6 +39,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 1,Gruul Monsters,1,1,1,100.0,13,5
 1,Jeskai Ephemerate,1,1,1,100.0,13,5
 1,Jund Wildfire,2,2,2,100.0,13,5
+1,Mono-Blue Faeries,1,1,1,100.0,13,5
 1,Mono-Blue Terror,1,1,1,100.0,13,5
 1,Mono-Red Madness,4,4,4,100.0,13,5
 1,Mono-Red Rally,4,4,4,100.0,13,5
@@ -46,7 +47,6 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 1,Rainbow Elves,1,1,1,100.0,13,5
 1,Rakdos Madness,1,1,1,100.0,13,5
 1,Ruby Storm,1,1,1,100.0,13,5
-1,Unknown,1,1,1,100.0,13,5
 1,Walls Spy,4,4,4,100.0,13,5
 1,White Weenie,4,4,4,100.0,13,5
 2,Abzan Soul Sisters,1,1,1,100.0,13,5
@@ -64,6 +64,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 2,Gruul Monsters,1,1,1,100.0,13,5
 2,Jeskai Ephemerate,1,1,1,100.0,13,5
 2,Jund Wildfire,2,2,1,50.0,13,5
+2,Mono-Blue Faeries,1,1,1,100.0,13,5
 2,Mono-Blue Terror,1,1,0,0.0,13,5
 2,Mono-Red Madness,4,4,3,75.0,13,5
 2,Mono-Red Rally,4,4,3,75.0,13,5
@@ -71,7 +72,6 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 2,Rainbow Elves,1,1,1,100.0,13,5
 2,Rakdos Madness,1,1,0,0.0,13,5
 2,Ruby Storm,1,1,1,100.0,13,5
-2,Unknown,1,1,1,100.0,13,5
 2,Walls Spy,4,4,4,100.0,13,5
 2,White Weenie,4,4,4,100.0,13,5
 3,Abzan Soul Sisters,1,1,1,100.0,13,5
@@ -89,6 +89,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 3,Gruul Monsters,1,1,1,100.0,13,5
 3,Jeskai Ephemerate,1,1,0,0.0,13,5
 3,Jund Wildfire,2,2,0,0.0,13,5
+3,Mono-Blue Faeries,1,1,0,0.0,13,5
 3,Mono-Blue Terror,1,1,0,0.0,13,5
 3,Mono-Red Madness,4,4,3,75.0,13,5
 3,Mono-Red Rally,4,4,1,25.0,13,5
@@ -96,7 +97,6 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 3,Rainbow Elves,1,1,1,100.0,13,5
 3,Rakdos Madness,1,1,0,0.0,13,5
 3,Ruby Storm,1,1,0,0.0,13,5
-3,Unknown,1,1,0,0.0,13,5
 3,Walls Spy,4,4,2,50.0,13,5
 3,White Weenie,4,4,3,75.0,13,5
 4,Abzan Soul Sisters,1,1,1,100.0,13,5
@@ -114,6 +114,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 4,Gruul Monsters,1,1,0,0.0,13,5
 4,Jeskai Ephemerate,1,1,0,0.0,13,5
 4,Jund Wildfire,2,2,0,0.0,13,5
+4,Mono-Blue Faeries,1,1,0,0.0,13,5
 4,Mono-Blue Terror,1,1,0,0.0,13,5
 4,Mono-Red Madness,4,4,1,25.0,13,5
 4,Mono-Red Rally,4,3,1,25.0,13,5
@@ -121,7 +122,6 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 4,Rainbow Elves,1,1,1,100.0,13,5
 4,Rakdos Madness,1,1,0,0.0,13,5
 4,Ruby Storm,1,1,0,0.0,13,5
-4,Unknown,1,1,0,0.0,13,5
 4,Walls Spy,4,4,0,0.0,13,5
 4,White Weenie,4,4,3,75.0,13,5
 5,Abzan Soul Sisters,1,1,0,0.0,13,5
@@ -139,6 +139,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 5,Gruul Monsters,1,0,0,0.0,13,5
 5,Jeskai Ephemerate,1,1,0,0.0,13,5
 5,Jund Wildfire,2,2,0,0.0,13,5
+5,Mono-Blue Faeries,1,1,0,0.0,13,5
 5,Mono-Blue Terror,1,1,0,0.0,13,5
 5,Mono-Red Madness,4,4,0,0.0,13,5
 5,Mono-Red Rally,4,3,1,25.0,13,5
@@ -146,7 +147,6 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 5,Rainbow Elves,1,1,1,100.0,13,5
 5,Rakdos Madness,1,0,0,0.0,13,5
 5,Ruby Storm,1,1,0,0.0,13,5
-5,Unknown,1,1,0,0.0,13,5
 5,Walls Spy,4,4,0,0.0,13,5
 5,White Weenie,4,4,1,25.0,13,5
 6,Abzan Soul Sisters,1,1,0,0.0,13,5
@@ -164,6 +164,7 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 6,Gruul Monsters,1,0,0,0.0,13,5
 6,Jeskai Ephemerate,1,1,0,0.0,13,5
 6,Jund Wildfire,2,2,0,0.0,13,5
+6,Mono-Blue Faeries,1,1,0,0.0,13,5
 6,Mono-Blue Terror,1,0,0,0.0,13,5
 6,Mono-Red Madness,4,3,0,0.0,13,5
 6,Mono-Red Rally,4,2,1,25.0,13,5
@@ -171,6 +172,5 @@ round,archetype,start,paired,on_cut_pace,pct_of_start,cut_points,maximum_points_
 6,Rainbow Elves,1,1,1,100.0,13,5
 6,Rakdos Madness,1,0,0,0.0,13,5
 6,Ruby Storm,1,1,0,0.0,13,5
-6,Unknown,1,1,0,0.0,13,5
 6,Walls Spy,4,3,0,0.0,13,5
 6,White Weenie,4,3,0,0.0,13,5

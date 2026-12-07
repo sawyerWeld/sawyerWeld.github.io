@@ -2,7 +2,7 @@ Gamer's Haunt 1K December 2026
 
 Attendance and results come from the six certified Swiss rounds in Wizards EventLink. All 41 records and point totals reconcile round by round. EventLink certified all seven playoff game scores. Every winner agrees with the paper bracket.
 
-Field shares use 41 players. Card prevalence uses 40 registered decks. Card symbols show card colors. Deck symbols show archetype colors.
+Field shares use 41 players. Card prevalence uses 41 registered decks. Card symbols show card colors. Deck symbols show archetype colors.
 
 The Top 32 and Top 16 columns use final Swiss rank. The Top 8 column uses the actual cut. Survival counts players with a result each round who could still reach the eighth seed’s 13 points. Head-to-head match rates exclude byes. Draws count as half a win in the main rate. The decided-match rate excludes draws. Mirror matches contribute one outcome per pilot.
 

@@ -1,696 +1,706 @@
 zone,card,decks,denominator,deck_pct,copies
-mainboard,Abandon Attachments,1,40,2.5,2
-mainboard,Alms of the Vein,1,40,2.5,4
-mainboard,Ancient Den,5,40,12.5,16
-mainboard,Ancient Stirrings,1,40,2.5,4
-mainboard,Anoint with Affliction,2,40,5.0,3
-mainboard,Arbor Elf,1,40,2.5,4
-mainboard,Archaeomancer,2,40,5.0,6
-mainboard,Ardent Recruit,1,40,2.5,4
-mainboard,Arms of Hadar,3,40,7.5,3
-mainboard,Artful Dodge,1,40,2.5,1
-mainboard,Asgardian Citadel,1,40,2.5,2
-mainboard,Augur of Bolas,2,40,5.0,6
-mainboard,Aurora Eidolon,1,40,2.5,4
-mainboard,Avenging Hunter,1,40,2.5,4
-mainboard,Bajor,1,40,2.5,1
-mainboard,Baleful Strix,6,40,15.0,23
-mainboard,Balustrade Spy,4,40,10.0,16
-mainboard,Bannerhide Krushok,1,40,2.5,2
-mainboard,Barrels of Blasting Jelly,2,40,5.0,8
-mainboard,Battle Screech,4,40,10.0,16
-mainboard,Bender's Waterskin,1,40,2.5,2
-mainboard,Big Score,1,40,2.5,2
-mainboard,Birchlore Rangers,1,40,2.5,4
-mainboard,Bitter Reunion,1,40,2.5,1
-mainboard,Blood Fountain,5,40,12.5,7
-mainboard,Boarding Party,1,40,2.5,4
-mainboard,Bojuka Bog,8,40,20.0,12
-mainboard,Bonder's Ornament,3,40,7.5,5
-mainboard,Boros Garrison,1,40,2.5,2
-mainboard,Boulderbranch Golem,1,40,2.5,1
-mainboard,Brainstorm,2,40,5.0,7
-mainboard,Bramble Wurm,2,40,5.0,8
-mainboard,Breath Weapon,1,40,2.5,1
-mainboard,Burning-Tree Emissary,4,40,10.0,16
-mainboard,Campfire,4,40,10.0,6
-mainboard,Carrion Feeder,1,40,2.5,4
-mainboard,Cast Down,7,40,17.5,25
-mainboard,Chain Lightning,3,40,7.5,4
-mainboard,Cleansing Wildfire,3,40,7.5,12
-mainboard,Clockwork Percussionist,4,40,10.0,16
-mainboard,Clowning Around,1,40,2.5,4
-mainboard,Cogwork Wrestler,1,40,2.5,4
-mainboard,Conduit Pylons,2,40,5.0,3
-mainboard,Contaminated Aquifer,3,40,7.5,10
-mainboard,Contaminated Landscape,1,40,2.5,1
-mainboard,Counterspell,8,40,20.0,32
-mainboard,Crimson Fleet Commodore,1,40,2.5,1
-mainboard,Crop Rotation,2,40,5.0,6
-mainboard,Crossover Collaboration,1,40,2.5,3
-mainboard,Cryptic Serpent,1,40,2.5,4
-mainboard,Cut Down,2,40,5.0,5
-mainboard,Delver of Secrets // Insectile Aberration,1,40,2.5,2
-mainboard,Deprive,1,40,2.5,1
-mainboard,Desperate Ritual,1,40,2.5,4
-mainboard,Dimension X,1,40,2.5,1
-mainboard,Dimir Aqueduct,3,40,7.5,3
-mainboard,Dispatch,5,40,12.5,19
-mainboard,Dispel,2,40,5.0,4
-mainboard,Dread Return,4,40,10.0,8
-mainboard,Drossforge Bridge,3,40,7.5,12
-mainboard,Eldrazi Repurposer,1,40,2.5,4
-mainboard,Electrickery,1,40,2.5,1
-mainboard,Elite Interceptor // Rejoinder,3,40,7.5,6
-mainboard,Elven Farsight,1,40,2.5,1
-mainboard,Elvish Mystic,1,40,2.5,1
-mainboard,End the Festivities,3,40,7.5,4
-mainboard,Ephemerate,2,40,5.0,7
-mainboard,Escape Tunnel,1,40,2.5,4
-mainboard,Essence Warden,1,40,2.5,4
-mainboard,Eviscerator's Insight,2,40,5.0,4
-mainboard,Expedition Map,2,40,5.0,8
-mainboard,Experimental Synthesizer,3,40,7.5,10
-mainboard,Extract a Confession,4,40,10.0,4
-mainboard,Faerie Seer,1,40,2.5,3
-mainboard,Faithless Looting,7,40,17.5,24
-mainboard,Fanatical Offering,3,40,7.5,10
-mainboard,Fields of Strife,2,40,5.0,3
-mainboard,Fiery Cannonade,1,40,2.5,2
-mainboard,Fiery Temper,5,40,12.5,20
-mainboard,Fireblast,6,40,15.0,16
-mainboard,First Day of Class,1,40,2.5,2
-mainboard,Fling,1,40,2.5,1
-mainboard,Foil,1,40,2.5,2
-mainboard,Forest,13,40,32.5,58
-mainboard,Fyndhorn Elves,1,40,2.5,4
-mainboard,Galvanic Blast,6,40,15.0,24
-mainboard,Gatecreeper Vine,4,40,10.0,11
-mainboard,Gearseeker Serpent,2,40,5.0,5
-mainboard,Gene Pollinator,1,40,2.5,4
-mainboard,Generous Ent,7,40,17.5,26
-mainboard,Geothermal Crevice,1,40,2.5,4
-mainboard,Giant's Boulder,3,40,7.5,10
-mainboard,Gingerbread Cabin,2,40,5.0,2
-mainboard,Gingerbrute,1,40,2.5,4
-mainboard,Gixian Infiltrator,2,40,5.0,6
-mainboard,Glacial Floodplain,1,40,2.5,1
-mainboard,Glimpse the Impossible,1,40,2.5,4
-mainboard,Glint Hawk,1,40,2.5,4
-mainboard,Goblin Anarchomancer,1,40,2.5,4
-mainboard,Goblin Bushwhacker,4,40,10.0,16
-mainboard,Goblin Tomb Raider,4,40,10.0,16
-mainboard,Goldmire Bridge,3,40,7.5,5
-mainboard,Goliath Paladin,1,40,2.5,1
-mainboard,Grab the Prize,5,40,12.5,20
-mainboard,Great Furnace,6,40,15.0,23
-mainboard,Greatsword of Tyr,2,40,5.0,2
-mainboard,Guardians' Pledge,3,40,7.5,6
-mainboard,Guttersnipe,4,40,10.0,14
-mainboard,Hickory Woodlot,1,40,2.5,4
-mainboard,Highway Robbery,5,40,12.5,20
-mainboard,Hyena Umbra,1,40,2.5,1
-mainboard,Ice Tunnel,1,40,2.5,2
-mainboard,Ichor Wellspring,3,40,7.5,12
-mainboard,Idyllic Grange,3,40,7.5,6
-mainboard,Inside Out,1,40,2.5,4
-mainboard,Inventor's Axe,1,40,2.5,3
-mainboard,Island,7,40,17.5,57
-mainboard,Jagged Barrens,1,40,2.5,4
-mainboard,Jaspera Sentinel,6,40,15.0,16
-mainboard,Jewel Thief,1,40,2.5,4
-mainboard,Judge's Familiar,1,40,2.5,2
-mainboard,Kaervek's Torch,1,40,2.5,1
-mainboard,Kessig Flamebreather,4,40,10.0,16
-mainboard,Kitchen Imp,1,40,2.5,4
-mainboard,Kor Skyfisher,4,40,10.0,16
-mainboard,Krark-Clan Shaman,3,40,7.5,8
-mainboard,Land Grant,7,40,17.5,28
-mainboard,Lava Dart,4,40,10.0,16
-mainboard,Lead the Stampede,8,40,20.0,30
-mainboard,Lembas,2,40,5.0,4
-mainboard,"Leonardo, Big Brother",6,40,15.0,19
-mainboard,Lightning Bolt,13,40,32.5,49
-mainboard,Llanowar Elves,1,40,2.5,4
-mainboard,Loran's Escape,1,40,2.5,2
-mainboard,Lose Focus,2,40,5.0,4
-mainboard,Lotleth Giant,4,40,10.0,8
-mainboard,Lotus Petal,1,40,2.5,1
-mainboard,Lunarch Veteran // Luminous Phantom,4,40,10.0,16
-mainboard,Lórien Revealed,4,40,10.0,16
-mainboard,Magitek Infantry,1,40,2.5,4
-mainboard,Magmakin Artillerist,1,40,2.5,3
-mainboard,Makeshift Munitions,4,40,10.0,4
-mainboard,Malevolent Rumble,3,40,7.5,9
-mainboard,Manamorphose,1,40,2.5,4
-mainboard,Marauding Blight-Priest,1,40,2.5,4
-mainboard,Masked Vandal,6,40,15.0,22
-mainboard,Mechanized Ninja Cavalry,1,40,2.5,3
-mainboard,Melded Moxite,1,40,2.5,4
-mainboard,Mental Note,1,40,2.5,4
-mainboard,Mesmeric Fiend,5,40,12.5,16
-mainboard,Mistvault Bridge,6,40,15.0,20
-mainboard,Moon-Circuit Hacker,3,40,7.5,11
-mainboard,Mountain,15,40,37.5,145
-mainboard,Mukotai Ambusher,1,40,2.5,1
-mainboard,Mulldrifter,2,40,5.0,8
-mainboard,Murmuring Mystic,4,40,10.0,9
-mainboard,Myr Enforcer,3,40,7.5,12
-mainboard,Negate,1,40,2.5,1
-mainboard,Nihil Spellbomb,6,40,15.0,11
-mainboard,Ninja of the Deep Hours,2,40,5.0,5
-mainboard,Novice Inspector,7,40,17.5,26
-mainboard,Nyxborn Hydra,10,40,25.0,21
-mainboard,Ornithopter,1,40,2.5,2
-mainboard,Overgrown Battlement,4,40,10.0,16
-mainboard,Perilous Landscape,2,40,5.0,2
-mainboard,Pest Mascot,1,40,2.5,4
-mainboard,Photosynthetic Physician,1,40,2.5,1
-mainboard,Plains,8,40,20.0,81
-mainboard,Plunder the Trollshaws,6,40,15.0,18
-mainboard,Preordain,4,40,10.0,15
-mainboard,Priest of Titania,2,40,5.0,8
-mainboard,Primordial Pachyderm,1,40,2.5,3
-mainboard,Prismatic Strands,4,40,10.0,15
-mainboard,Prophetic Prism,1,40,2.5,2
-mainboard,Pulse of Murasa,3,40,7.5,4
-mainboard,Pursue the Past,3,40,7.5,12
-mainboard,Quirion Ranger,7,40,17.5,23
-mainboard,Raffine's Informant,3,40,7.5,12
-mainboard,Ragged Short Spear,1,40,2.5,2
-mainboard,Rakdos Carnarium,1,40,2.5,1
-mainboard,Rally at the Hornburg,4,40,10.0,16
-mainboard,Rally the Peasants,1,40,2.5,3
-mainboard,Ram Through,1,40,2.5,2
-mainboard,Ramosian Rally,4,40,10.0,7
-mainboard,Razortide Bridge,3,40,7.5,12
-mainboard,Razortrap Gorge,1,40,2.5,2
-mainboard,Reckless Impulse,4,40,10.0,9
-mainboard,Reckoner's Bargain,1,40,2.5,4
-mainboard,Refurbished Familiar,8,40,20.0,32
-mainboard,Ride's End,1,40,2.5,2
-mainboard,Rift Sower,1,40,2.5,3
-mainboard,Rustvale Bridge,2,40,5.0,8
-mainboard,Sagu Wildling // Roost Seek,6,40,15.0,21
-mainboard,Salt Road Packbeast,1,40,2.5,4
-mainboard,Sandstone Needle,1,40,2.5,4
-mainboard,Sandstorm Eidolon,1,40,2.5,2
-mainboard,Saruli Caretaker,5,40,12.5,20
-mainboard,Search Party Captain,1,40,2.5,3
-mainboard,Seat of the Synod,6,40,15.0,21
-mainboard,Seething Landscape,2,40,5.0,2
-mainboard,Seething Song,1,40,2.5,4
-mainboard,Seize the Storm,1,40,2.5,2
-mainboard,Sewer-veillance Cam,2,40,5.0,5
-mainboard,Shattered Landscape,1,40,2.5,1
-mainboard,Sheltering Landscape,1,40,2.5,1
-mainboard,Silverbluff Bridge,2,40,5.0,6
-mainboard,Sinister Hideout,2,40,5.0,2
-mainboard,Skred,1,40,2.5,3
-mainboard,Slagwoods Bridge,2,40,5.0,8
-mainboard,Sleep of the Dead,1,40,2.5,3
-mainboard,Slippery Karst,1,40,2.5,1
-mainboard,Sneaky Snacker,8,40,20.0,30
-mainboard,Snow-Covered Island,1,40,2.5,5
-mainboard,Snow-Covered Mountain,2,40,5.0,15
-mainboard,Snow-Covered Plains,1,40,2.5,2
-mainboard,Snuff Out,3,40,7.5,10
-mainboard,Soul Warden,1,40,2.5,4
-mainboard,Soul's Attendant,1,40,2.5,4
-mainboard,Spellstutter Sprite,1,40,2.5,3
-mainboard,"Spider-Man, Web-Slinger",4,40,10.0,4
-mainboard,Springleaf Drum,2,40,5.0,7
-mainboard,Squadron Hawk,1,40,2.5,4
-mainboard,Stoic Rebuttal,1,40,2.5,2
-mainboard,Stormshriek Feral // Flush Out,2,40,5.0,2
-mainboard,Suffocating Fumes,3,40,7.5,3
-mainboard,Sulfur Vent,1,40,2.5,2
-mainboard,Swamp,11,40,27.5,19
-mainboard,Temur Battle Rage,1,40,2.5,1
-mainboard,Thorn of the Black Rose,3,40,7.5,6
-mainboard,Thornscape Familiar,1,40,2.5,4
-mainboard,Thought Scour,1,40,2.5,4
-mainboard,Thoughtcast,6,40,15.0,22
-mainboard,Thraben Charm,6,40,15.0,18
-mainboard,Thraben Inspector,8,40,20.0,29
-mainboard,Thrilling Discovery,1,40,2.5,4
-mainboard,Timberwatch Elf,2,40,5.0,8
-mainboard,Tireless Tribe,1,40,2.5,4
-mainboard,Tolarian Terror,1,40,2.5,4
-mainboard,Toxin Analysis,2,40,5.0,4
-mainboard,Troll of Khazad-dûm,1,40,2.5,1
-mainboard,Twinned Vision,1,40,2.5,4
-mainboard,Twisted Landscape,2,40,5.0,7
-mainboard,Unfathomable Truths,1,40,2.5,4
-mainboard,Unflinching Hortimancer,1,40,2.5,4
-mainboard,Union of the Third Path,1,40,2.5,1
-mainboard,Urza's Mine,2,40,5.0,8
-mainboard,Urza's Power Plant,2,40,5.0,8
-mainboard,Urza's Tower,2,40,5.0,8
-mainboard,Utopia Sprawl,1,40,2.5,4
-mainboard,Utrom Monitor,4,40,10.0,15
-mainboard,Vampire's Kiss,1,40,2.5,4
-mainboard,Vapor Snag,1,40,2.5,2
-mainboard,Vault of Whispers,8,40,20.0,22
-mainboard,Vedalken Certarch,1,40,2.5,4
-mainboard,Viridian Longbow,1,40,2.5,1
-mainboard,Volatile Fjord,1,40,2.5,1
-mainboard,Voldaren Epicure,8,40,20.0,30
-mainboard,Wall of Roots,4,40,10.0,13
-mainboard,Wellwisher,1,40,2.5,2
-mainboard,Whitemane Lion,1,40,2.5,1
-mainboard,Wild Growth,1,40,2.5,3
-mainboard,Wind-Scarred Crag,3,40,7.5,7
-mainboard,Winding Way,7,40,17.5,26
-mainboard,Woodland Chasm,1,40,2.5,1
-mainboard,Wrenn's Resolve,3,40,7.5,10
-mainboard,Writhing Chrysalis,5,40,12.5,20
-sideboard,Abandon Attachments,1,40,2.5,1
-sideboard,Accursed Marauder,4,40,10.0,11
-sideboard,Ancient Grudge,2,40,5.0,4
-sideboard,Angelsong,1,40,2.5,1
-sideboard,Annul,6,40,15.0,22
-sideboard,Anoint with Affliction,1,40,2.5,1
-sideboard,Arms of Hadar,6,40,15.0,10
-sideboard,Artful Dodge,1,40,2.5,1
-sideboard,Avenging Hunter,4,40,10.0,8
-sideboard,Benevolent Unicorn,1,40,2.5,1
-sideboard,Blue Elemental Blast,10,40,25.0,34
-sideboard,Breath Weapon,7,40,17.5,13
-sideboard,Campfire,4,40,10.0,6
-sideboard,Cast into the Fire,8,40,20.0,22
-sideboard,Cleansing Wildfire,1,40,2.5,3
-sideboard,Coalition Honor Guard,1,40,2.5,2
-sideboard,Crypt Incursion,1,40,2.5,1
-sideboard,Cut Down,1,40,2.5,1
-sideboard,Dark Withering,1,40,2.5,2
-sideboard,Deglamer,1,40,2.5,3
-sideboard,Destroy Evil,1,40,2.5,1
-sideboard,Dispel,1,40,2.5,2
-sideboard,Dreg Mangler,1,40,2.5,2
-sideboard,Duress,4,40,10.0,13
-sideboard,Dust to Dust,8,40,20.0,24
-sideboard,Electrickery,2,40,5.0,3
-sideboard,End the Festivities,7,40,17.5,13
-sideboard,Envelop,2,40,5.0,3
-sideboard,Extract a Confession,8,40,20.0,15
-sideboard,Faerie Macabre,10,40,25.0,25
-sideboard,Feed the Clan,1,40,2.5,2
-sideboard,Fiery Cannonade,1,40,2.5,2
-sideboard,Firebending Lesson,1,40,2.5,1
-sideboard,Flaring Pain,8,40,20.0,8
-sideboard,Gleeful Sabotage,1,40,2.5,4
-sideboard,God-Pharaoh's Faithful,1,40,2.5,3
-sideboard,Granger Guildmage,1,40,2.5,2
-sideboard,Gruul Turf,1,40,2.5,1
-sideboard,Gut Shot,1,40,2.5,2
-sideboard,Hallow,1,40,2.5,2
-sideboard,Holy Light,4,40,10.0,6
-sideboard,Hunter's Blowgun,1,40,2.5,1
-sideboard,Hydroblast,8,40,20.0,24
-sideboard,It'll Quench Ya!,1,40,2.5,1
-sideboard,Journey to Nowhere,2,40,5.0,4
-sideboard,Kaervek's Torch,1,40,2.5,1
-sideboard,Krark-Clan Shaman,2,40,5.0,2
-sideboard,Lone Missionary,1,40,2.5,1
-sideboard,Loran's Escape,1,40,2.5,2
-sideboard,Mana Tithe,1,40,2.5,1
-sideboard,Martyr of Sands,5,40,12.5,13
-sideboard,Masked Vandal,3,40,7.5,5
-sideboard,Mesmeric Fiend,3,40,7.5,3
-sideboard,Metallic Rebuke,2,40,5.0,5
-sideboard,Moment's Peace,1,40,2.5,1
-sideboard,Mukotai Ambusher,1,40,2.5,2
-sideboard,Nausea,1,40,2.5,2
-sideboard,Negate,1,40,2.5,3
-sideboard,Nihil Spellbomb,6,40,15.0,9
-sideboard,Nyxborn Hydra,1,40,2.5,1
-sideboard,Okiba-Gang Shinobi,1,40,2.5,1
-sideboard,Origin of Metalbending,1,40,2.5,1
-sideboard,Palace Sentinels,1,40,2.5,1
-sideboard,Peach Garden Oath,1,40,2.5,1
-sideboard,Prismatic Strands,2,40,5.0,4
-sideboard,Pulse of Murasa,1,40,2.5,1
-sideboard,Pyroblast,12,40,30.0,34
-sideboard,Red Elemental Blast,11,40,27.5,33
-sideboard,Relic of Progenitus,11,40,27.5,28
-sideboard,Return to Dust,1,40,2.5,1
-sideboard,Revoke Existence,1,40,2.5,3
-sideboard,Rooftop Percher,1,40,2.5,1
-sideboard,Scattershot Archer,6,40,15.0,11
-sideboard,Searing Blaze,3,40,7.5,5
-sideboard,Shenanigans,1,40,2.5,1
-sideboard,Siege Smash,1,40,2.5,2
-sideboard,Smash to Smithereens,8,40,20.0,17
-sideboard,Soul-Guide Lantern,4,40,10.0,9
-sideboard,Spell Pierce,1,40,2.5,2
-sideboard,Spinewoods Paladin,1,40,2.5,1
-sideboard,Standard Bearer,6,40,15.0,15
-sideboard,Steel Sabotage,1,40,2.5,2
-sideboard,Stream of Thought,2,40,5.0,2
-sideboard,Swamp,4,40,10.0,4
-sideboard,Thraben Charm,6,40,15.0,13
-sideboard,Torch the Tower,1,40,2.5,1
-sideboard,Tormod's Crypt,1,40,2.5,3
-sideboard,Troublemaker Ouphe,1,40,2.5,1
-sideboard,Ultimate Alliance,2,40,5.0,3
-sideboard,Undergrowth Leopard,3,40,7.5,3
-sideboard,Unexpected Fangs,1,40,2.5,1
-sideboard,Vandalblast,7,40,17.5,12
-sideboard,Vitu-Ghazi Inspector,5,40,12.5,11
-sideboard,Voracious Varmint,1,40,2.5,1
-sideboard,Weather the Storm,4,40,10.0,9
-either,Abandon Attachments,2,40,5.0,3
-either,Accursed Marauder,4,40,10.0,11
-either,Alms of the Vein,1,40,2.5,4
-either,Ancient Den,5,40,12.5,16
-either,Ancient Grudge,2,40,5.0,4
-either,Ancient Stirrings,1,40,2.5,4
-either,Angelsong,1,40,2.5,1
-either,Annul,6,40,15.0,22
-either,Anoint with Affliction,2,40,5.0,4
-either,Arbor Elf,1,40,2.5,4
-either,Archaeomancer,2,40,5.0,6
-either,Ardent Recruit,1,40,2.5,4
-either,Arms of Hadar,6,40,15.0,13
-either,Artful Dodge,1,40,2.5,2
-either,Asgardian Citadel,1,40,2.5,2
-either,Augur of Bolas,2,40,5.0,6
-either,Aurora Eidolon,1,40,2.5,4
-either,Avenging Hunter,5,40,12.5,12
-either,Bajor,1,40,2.5,1
-either,Baleful Strix,6,40,15.0,23
-either,Balustrade Spy,4,40,10.0,16
-either,Bannerhide Krushok,1,40,2.5,2
-either,Barrels of Blasting Jelly,2,40,5.0,8
-either,Battle Screech,4,40,10.0,16
-either,Bender's Waterskin,1,40,2.5,2
-either,Benevolent Unicorn,1,40,2.5,1
-either,Big Score,1,40,2.5,2
-either,Birchlore Rangers,1,40,2.5,4
-either,Bitter Reunion,1,40,2.5,1
-either,Blood Fountain,5,40,12.5,7
-either,Blue Elemental Blast,10,40,25.0,34
-either,Boarding Party,1,40,2.5,4
-either,Bojuka Bog,8,40,20.0,12
-either,Bonder's Ornament,3,40,7.5,5
-either,Boros Garrison,1,40,2.5,2
-either,Boulderbranch Golem,1,40,2.5,1
-either,Brainstorm,2,40,5.0,7
-either,Bramble Wurm,2,40,5.0,8
-either,Breath Weapon,7,40,17.5,14
-either,Burning-Tree Emissary,4,40,10.0,16
-either,Campfire,7,40,17.5,12
-either,Carrion Feeder,1,40,2.5,4
-either,Cast Down,7,40,17.5,25
-either,Cast into the Fire,8,40,20.0,22
-either,Chain Lightning,3,40,7.5,4
-either,Cleansing Wildfire,4,40,10.0,15
-either,Clockwork Percussionist,4,40,10.0,16
-either,Clowning Around,1,40,2.5,4
-either,Coalition Honor Guard,1,40,2.5,2
-either,Cogwork Wrestler,1,40,2.5,4
-either,Conduit Pylons,2,40,5.0,3
-either,Contaminated Aquifer,3,40,7.5,10
-either,Contaminated Landscape,1,40,2.5,1
-either,Counterspell,8,40,20.0,32
-either,Crimson Fleet Commodore,1,40,2.5,1
-either,Crop Rotation,2,40,5.0,6
-either,Crossover Collaboration,1,40,2.5,3
-either,Crypt Incursion,1,40,2.5,1
-either,Cryptic Serpent,1,40,2.5,4
-either,Cut Down,2,40,5.0,6
-either,Dark Withering,1,40,2.5,2
-either,Deglamer,1,40,2.5,3
-either,Delver of Secrets // Insectile Aberration,1,40,2.5,2
-either,Deprive,1,40,2.5,1
-either,Desperate Ritual,1,40,2.5,4
-either,Destroy Evil,1,40,2.5,1
-either,Dimension X,1,40,2.5,1
-either,Dimir Aqueduct,3,40,7.5,3
-either,Dispatch,5,40,12.5,19
-either,Dispel,3,40,7.5,6
-either,Dread Return,4,40,10.0,8
-either,Dreg Mangler,1,40,2.5,2
-either,Drossforge Bridge,3,40,7.5,12
-either,Duress,4,40,10.0,13
-either,Dust to Dust,8,40,20.0,24
-either,Eldrazi Repurposer,1,40,2.5,4
-either,Electrickery,3,40,7.5,4
-either,Elite Interceptor // Rejoinder,3,40,7.5,6
-either,Elven Farsight,1,40,2.5,1
-either,Elvish Mystic,1,40,2.5,1
-either,End the Festivities,7,40,17.5,17
-either,Envelop,2,40,5.0,3
-either,Ephemerate,2,40,5.0,7
-either,Escape Tunnel,1,40,2.5,4
-either,Essence Warden,1,40,2.5,4
-either,Eviscerator's Insight,2,40,5.0,4
-either,Expedition Map,2,40,5.0,8
-either,Experimental Synthesizer,3,40,7.5,10
-either,Extract a Confession,9,40,22.5,19
-either,Faerie Macabre,10,40,25.0,25
-either,Faerie Seer,1,40,2.5,3
-either,Faithless Looting,7,40,17.5,24
-either,Fanatical Offering,3,40,7.5,10
-either,Feed the Clan,1,40,2.5,2
-either,Fields of Strife,2,40,5.0,3
-either,Fiery Cannonade,1,40,2.5,4
-either,Fiery Temper,5,40,12.5,20
-either,Firebending Lesson,1,40,2.5,1
-either,Fireblast,6,40,15.0,16
-either,First Day of Class,1,40,2.5,2
-either,Flaring Pain,8,40,20.0,8
-either,Fling,1,40,2.5,1
-either,Foil,1,40,2.5,2
-either,Forest,13,40,32.5,58
-either,Fyndhorn Elves,1,40,2.5,4
-either,Galvanic Blast,6,40,15.0,24
-either,Gatecreeper Vine,4,40,10.0,11
-either,Gearseeker Serpent,2,40,5.0,5
-either,Gene Pollinator,1,40,2.5,4
-either,Generous Ent,7,40,17.5,26
-either,Geothermal Crevice,1,40,2.5,4
-either,Giant's Boulder,3,40,7.5,10
-either,Gingerbread Cabin,2,40,5.0,2
-either,Gingerbrute,1,40,2.5,4
-either,Gixian Infiltrator,2,40,5.0,6
-either,Glacial Floodplain,1,40,2.5,1
-either,Gleeful Sabotage,1,40,2.5,4
-either,Glimpse the Impossible,1,40,2.5,4
-either,Glint Hawk,1,40,2.5,4
-either,Goblin Anarchomancer,1,40,2.5,4
-either,Goblin Bushwhacker,4,40,10.0,16
-either,Goblin Tomb Raider,4,40,10.0,16
-either,God-Pharaoh's Faithful,1,40,2.5,3
-either,Goldmire Bridge,3,40,7.5,5
-either,Goliath Paladin,1,40,2.5,1
-either,Grab the Prize,5,40,12.5,20
-either,Granger Guildmage,1,40,2.5,2
-either,Great Furnace,6,40,15.0,23
-either,Greatsword of Tyr,2,40,5.0,2
-either,Gruul Turf,1,40,2.5,1
-either,Guardians' Pledge,3,40,7.5,6
-either,Gut Shot,1,40,2.5,2
-either,Guttersnipe,4,40,10.0,14
-either,Hallow,1,40,2.5,2
-either,Hickory Woodlot,1,40,2.5,4
-either,Highway Robbery,5,40,12.5,20
-either,Holy Light,4,40,10.0,6
-either,Hunter's Blowgun,1,40,2.5,1
-either,Hydroblast,8,40,20.0,24
-either,Hyena Umbra,1,40,2.5,1
-either,Ice Tunnel,1,40,2.5,2
-either,Ichor Wellspring,3,40,7.5,12
-either,Idyllic Grange,3,40,7.5,6
-either,Inside Out,1,40,2.5,4
-either,Inventor's Axe,1,40,2.5,3
-either,Island,7,40,17.5,57
-either,It'll Quench Ya!,1,40,2.5,1
-either,Jagged Barrens,1,40,2.5,4
-either,Jaspera Sentinel,6,40,15.0,16
-either,Jewel Thief,1,40,2.5,4
-either,Journey to Nowhere,2,40,5.0,4
-either,Judge's Familiar,1,40,2.5,2
-either,Kaervek's Torch,2,40,5.0,2
-either,Kessig Flamebreather,4,40,10.0,16
-either,Kitchen Imp,1,40,2.5,4
-either,Kor Skyfisher,4,40,10.0,16
-either,Krark-Clan Shaman,3,40,7.5,10
-either,Land Grant,7,40,17.5,28
-either,Lava Dart,4,40,10.0,16
-either,Lead the Stampede,8,40,20.0,30
-either,Lembas,2,40,5.0,4
-either,"Leonardo, Big Brother",6,40,15.0,19
-either,Lightning Bolt,13,40,32.5,49
-either,Llanowar Elves,1,40,2.5,4
-either,Lone Missionary,1,40,2.5,1
-either,Loran's Escape,1,40,2.5,4
-either,Lose Focus,2,40,5.0,4
-either,Lotleth Giant,4,40,10.0,8
-either,Lotus Petal,1,40,2.5,1
-either,Lunarch Veteran // Luminous Phantom,4,40,10.0,16
-either,Lórien Revealed,4,40,10.0,16
-either,Magitek Infantry,1,40,2.5,4
-either,Magmakin Artillerist,1,40,2.5,3
-either,Makeshift Munitions,4,40,10.0,4
-either,Malevolent Rumble,3,40,7.5,9
-either,Mana Tithe,1,40,2.5,1
-either,Manamorphose,1,40,2.5,4
-either,Marauding Blight-Priest,1,40,2.5,4
-either,Martyr of Sands,5,40,12.5,13
-either,Masked Vandal,7,40,17.5,27
-either,Mechanized Ninja Cavalry,1,40,2.5,3
-either,Melded Moxite,1,40,2.5,4
-either,Mental Note,1,40,2.5,4
-either,Mesmeric Fiend,5,40,12.5,19
-either,Metallic Rebuke,2,40,5.0,5
-either,Mistvault Bridge,6,40,15.0,20
-either,Moment's Peace,1,40,2.5,1
-either,Moon-Circuit Hacker,3,40,7.5,11
-either,Mountain,15,40,37.5,145
-either,Mukotai Ambusher,2,40,5.0,3
-either,Mulldrifter,2,40,5.0,8
-either,Murmuring Mystic,4,40,10.0,9
-either,Myr Enforcer,3,40,7.5,12
-either,Nausea,1,40,2.5,2
-either,Negate,2,40,5.0,4
-either,Nihil Spellbomb,8,40,20.0,20
-either,Ninja of the Deep Hours,2,40,5.0,5
-either,Novice Inspector,7,40,17.5,26
-either,Nyxborn Hydra,10,40,25.0,22
-either,Okiba-Gang Shinobi,1,40,2.5,1
-either,Origin of Metalbending,1,40,2.5,1
-either,Ornithopter,1,40,2.5,2
-either,Overgrown Battlement,4,40,10.0,16
-either,Palace Sentinels,1,40,2.5,1
-either,Peach Garden Oath,1,40,2.5,1
-either,Perilous Landscape,2,40,5.0,2
-either,Pest Mascot,1,40,2.5,4
-either,Photosynthetic Physician,1,40,2.5,1
-either,Plains,8,40,20.0,81
-either,Plunder the Trollshaws,6,40,15.0,18
-either,Preordain,4,40,10.0,15
-either,Priest of Titania,2,40,5.0,8
-either,Primordial Pachyderm,1,40,2.5,3
-either,Prismatic Strands,6,40,15.0,19
-either,Prophetic Prism,1,40,2.5,2
-either,Pulse of Murasa,4,40,10.0,5
-either,Pursue the Past,3,40,7.5,12
-either,Pyroblast,12,40,30.0,34
-either,Quirion Ranger,7,40,17.5,23
-either,Raffine's Informant,3,40,7.5,12
-either,Ragged Short Spear,1,40,2.5,2
-either,Rakdos Carnarium,1,40,2.5,1
-either,Rally at the Hornburg,4,40,10.0,16
-either,Rally the Peasants,1,40,2.5,3
-either,Ram Through,1,40,2.5,2
-either,Ramosian Rally,4,40,10.0,7
-either,Razortide Bridge,3,40,7.5,12
-either,Razortrap Gorge,1,40,2.5,2
-either,Reckless Impulse,4,40,10.0,9
-either,Reckoner's Bargain,1,40,2.5,4
-either,Red Elemental Blast,11,40,27.5,33
-either,Refurbished Familiar,8,40,20.0,32
-either,Relic of Progenitus,11,40,27.5,28
-either,Return to Dust,1,40,2.5,1
-either,Revoke Existence,1,40,2.5,3
-either,Ride's End,1,40,2.5,2
-either,Rift Sower,1,40,2.5,3
-either,Rooftop Percher,1,40,2.5,1
-either,Rustvale Bridge,2,40,5.0,8
-either,Sagu Wildling // Roost Seek,6,40,15.0,21
-either,Salt Road Packbeast,1,40,2.5,4
-either,Sandstone Needle,1,40,2.5,4
-either,Sandstorm Eidolon,1,40,2.5,2
-either,Saruli Caretaker,5,40,12.5,20
-either,Scattershot Archer,6,40,15.0,11
-either,Search Party Captain,1,40,2.5,3
-either,Searing Blaze,3,40,7.5,5
-either,Seat of the Synod,6,40,15.0,21
-either,Seething Landscape,2,40,5.0,2
-either,Seething Song,1,40,2.5,4
-either,Seize the Storm,1,40,2.5,2
-either,Sewer-veillance Cam,2,40,5.0,5
-either,Shattered Landscape,1,40,2.5,1
-either,Sheltering Landscape,1,40,2.5,1
-either,Shenanigans,1,40,2.5,1
-either,Siege Smash,1,40,2.5,2
-either,Silverbluff Bridge,2,40,5.0,6
-either,Sinister Hideout,2,40,5.0,2
-either,Skred,1,40,2.5,3
-either,Slagwoods Bridge,2,40,5.0,8
-either,Sleep of the Dead,1,40,2.5,3
-either,Slippery Karst,1,40,2.5,1
-either,Smash to Smithereens,8,40,20.0,17
-either,Sneaky Snacker,8,40,20.0,30
-either,Snow-Covered Island,1,40,2.5,5
-either,Snow-Covered Mountain,2,40,5.0,15
-either,Snow-Covered Plains,1,40,2.5,2
-either,Snuff Out,3,40,7.5,10
-either,Soul Warden,1,40,2.5,4
-either,Soul's Attendant,1,40,2.5,4
-either,Soul-Guide Lantern,4,40,10.0,9
-either,Spell Pierce,1,40,2.5,2
-either,Spellstutter Sprite,1,40,2.5,3
-either,"Spider-Man, Web-Slinger",4,40,10.0,4
-either,Spinewoods Paladin,1,40,2.5,1
-either,Springleaf Drum,2,40,5.0,7
-either,Squadron Hawk,1,40,2.5,4
-either,Standard Bearer,6,40,15.0,15
-either,Steel Sabotage,1,40,2.5,2
-either,Stoic Rebuttal,1,40,2.5,2
-either,Stormshriek Feral // Flush Out,2,40,5.0,2
-either,Stream of Thought,2,40,5.0,2
-either,Suffocating Fumes,3,40,7.5,3
-either,Sulfur Vent,1,40,2.5,2
-either,Swamp,11,40,27.5,23
-either,Temur Battle Rage,1,40,2.5,1
-either,Thorn of the Black Rose,3,40,7.5,6
-either,Thornscape Familiar,1,40,2.5,4
-either,Thought Scour,1,40,2.5,4
-either,Thoughtcast,6,40,15.0,22
-either,Thraben Charm,10,40,25.0,31
-either,Thraben Inspector,8,40,20.0,29
-either,Thrilling Discovery,1,40,2.5,4
-either,Timberwatch Elf,2,40,5.0,8
-either,Tireless Tribe,1,40,2.5,4
-either,Tolarian Terror,1,40,2.5,4
-either,Torch the Tower,1,40,2.5,1
-either,Tormod's Crypt,1,40,2.5,3
-either,Toxin Analysis,2,40,5.0,4
-either,Troll of Khazad-dûm,1,40,2.5,1
-either,Troublemaker Ouphe,1,40,2.5,1
-either,Twinned Vision,1,40,2.5,4
-either,Twisted Landscape,2,40,5.0,7
-either,Ultimate Alliance,2,40,5.0,3
-either,Undergrowth Leopard,3,40,7.5,3
-either,Unexpected Fangs,1,40,2.5,1
-either,Unfathomable Truths,1,40,2.5,4
-either,Unflinching Hortimancer,1,40,2.5,4
-either,Union of the Third Path,1,40,2.5,1
-either,Urza's Mine,2,40,5.0,8
-either,Urza's Power Plant,2,40,5.0,8
-either,Urza's Tower,2,40,5.0,8
-either,Utopia Sprawl,1,40,2.5,4
-either,Utrom Monitor,4,40,10.0,15
-either,Vampire's Kiss,1,40,2.5,4
-either,Vandalblast,7,40,17.5,12
-either,Vapor Snag,1,40,2.5,2
-either,Vault of Whispers,8,40,20.0,22
-either,Vedalken Certarch,1,40,2.5,4
-either,Viridian Longbow,1,40,2.5,1
-either,Vitu-Ghazi Inspector,5,40,12.5,11
-either,Volatile Fjord,1,40,2.5,1
-either,Voldaren Epicure,8,40,20.0,30
-either,Voracious Varmint,1,40,2.5,1
-either,Wall of Roots,4,40,10.0,13
-either,Weather the Storm,4,40,10.0,9
-either,Wellwisher,1,40,2.5,2
-either,Whitemane Lion,1,40,2.5,1
-either,Wild Growth,1,40,2.5,3
-either,Wind-Scarred Crag,3,40,7.5,7
-either,Winding Way,7,40,17.5,26
-either,Woodland Chasm,1,40,2.5,1
-either,Wrenn's Resolve,3,40,7.5,10
-either,Writhing Chrysalis,5,40,12.5,20
+mainboard,Abandon Attachments,1,41,2.44,2
+mainboard,Alms of the Vein,1,41,2.44,4
+mainboard,Ancient Den,5,41,12.2,16
+mainboard,Ancient Stirrings,1,41,2.44,4
+mainboard,Anoint with Affliction,2,41,4.88,3
+mainboard,Arbor Elf,1,41,2.44,4
+mainboard,Archaeomancer,2,41,4.88,6
+mainboard,Ardent Recruit,1,41,2.44,4
+mainboard,Arms of Hadar,3,41,7.32,3
+mainboard,Artful Dodge,1,41,2.44,1
+mainboard,Asgardian Citadel,1,41,2.44,2
+mainboard,Augur of Bolas,2,41,4.88,6
+mainboard,Aurora Eidolon,1,41,2.44,4
+mainboard,Avenging Hunter,1,41,2.44,4
+mainboard,Bajor,1,41,2.44,1
+mainboard,Baleful Strix,6,41,14.63,23
+mainboard,Balustrade Spy,4,41,9.76,16
+mainboard,Bannerhide Krushok,1,41,2.44,2
+mainboard,Barrels of Blasting Jelly,2,41,4.88,8
+mainboard,Battle Screech,4,41,9.76,16
+mainboard,Bender's Waterskin,1,41,2.44,2
+mainboard,Big Score,1,41,2.44,2
+mainboard,Birchlore Rangers,1,41,2.44,4
+mainboard,Bitter Reunion,1,41,2.44,1
+mainboard,Blood Fountain,5,41,12.2,7
+mainboard,Boarding Party,1,41,2.44,4
+mainboard,Bojuka Bog,8,41,19.51,12
+mainboard,Bonder's Ornament,3,41,7.32,5
+mainboard,Boros Garrison,1,41,2.44,2
+mainboard,Boulderbranch Golem,1,41,2.44,1
+mainboard,Brainstorm,2,41,4.88,7
+mainboard,Bramble Wurm,2,41,4.88,8
+mainboard,Breath Weapon,1,41,2.44,1
+mainboard,Brinebarrow Intruder,1,41,2.44,4
+mainboard,Burning-Tree Emissary,4,41,9.76,16
+mainboard,Campfire,4,41,9.76,6
+mainboard,Carrion Feeder,1,41,2.44,4
+mainboard,Cast Down,7,41,17.07,25
+mainboard,Chain Lightning,3,41,7.32,4
+mainboard,Cleansing Wildfire,3,41,7.32,12
+mainboard,Clockwork Percussionist,4,41,9.76,16
+mainboard,Clowning Around,1,41,2.44,4
+mainboard,Cogwork Wrestler,1,41,2.44,4
+mainboard,Conduit Pylons,2,41,4.88,3
+mainboard,Contaminated Aquifer,3,41,7.32,10
+mainboard,Contaminated Landscape,1,41,2.44,1
+mainboard,Counterspell,9,41,21.95,36
+mainboard,Crimson Fleet Commodore,1,41,2.44,1
+mainboard,Crop Rotation,2,41,4.88,6
+mainboard,Crossover Collaboration,1,41,2.44,3
+mainboard,Cryoshatter,1,41,2.44,4
+mainboard,Cryptic Serpent,1,41,2.44,4
+mainboard,Cut Down,2,41,4.88,5
+mainboard,Delver of Secrets // Insectile Aberration,1,41,2.44,2
+mainboard,Deprive,1,41,2.44,1
+mainboard,Desperate Ritual,1,41,2.44,4
+mainboard,Dimension X,1,41,2.44,1
+mainboard,Dimir Aqueduct,3,41,7.32,3
+mainboard,Dispatch,5,41,12.2,19
+mainboard,Dispel,2,41,4.88,4
+mainboard,Dread Return,4,41,9.76,8
+mainboard,Drossforge Bridge,3,41,7.32,12
+mainboard,Eldrazi Repurposer,1,41,2.44,4
+mainboard,Electrickery,1,41,2.44,1
+mainboard,Elite Interceptor // Rejoinder,3,41,7.32,6
+mainboard,Elven Farsight,1,41,2.44,1
+mainboard,Elvish Mystic,1,41,2.44,1
+mainboard,End the Festivities,3,41,7.32,4
+mainboard,Ephemerate,2,41,4.88,7
+mainboard,Escape Tunnel,1,41,2.44,4
+mainboard,Essence Warden,1,41,2.44,4
+mainboard,Eviscerator's Insight,2,41,4.88,4
+mainboard,Expedition Map,2,41,4.88,8
+mainboard,Experimental Synthesizer,3,41,7.32,10
+mainboard,Extract a Confession,4,41,9.76,4
+mainboard,Faerie Miscreant,1,41,2.44,4
+mainboard,Faerie Seer,2,41,4.88,7
+mainboard,Faithless Looting,7,41,17.07,24
+mainboard,Fanatical Offering,3,41,7.32,10
+mainboard,Fields of Strife,2,41,4.88,3
+mainboard,Fiery Cannonade,1,41,2.44,2
+mainboard,Fiery Temper,5,41,12.2,20
+mainboard,Fireblast,6,41,14.63,16
+mainboard,First Day of Class,1,41,2.44,2
+mainboard,Fling,1,41,2.44,1
+mainboard,Foil,1,41,2.44,2
+mainboard,Forest,13,41,31.71,58
+mainboard,Fyndhorn Elves,1,41,2.44,4
+mainboard,Galvanic Blast,6,41,14.63,24
+mainboard,Gatecreeper Vine,4,41,9.76,11
+mainboard,Gearseeker Serpent,2,41,4.88,5
+mainboard,Gene Pollinator,1,41,2.44,4
+mainboard,Generous Ent,7,41,17.07,26
+mainboard,Geothermal Crevice,1,41,2.44,4
+mainboard,Giant's Boulder,3,41,7.32,10
+mainboard,Gingerbread Cabin,2,41,4.88,2
+mainboard,Gingerbrute,1,41,2.44,4
+mainboard,Gixian Infiltrator,2,41,4.88,6
+mainboard,Glacial Floodplain,1,41,2.44,1
+mainboard,Glimpse the Impossible,1,41,2.44,4
+mainboard,Glint Hawk,1,41,2.44,4
+mainboard,Goblin Anarchomancer,1,41,2.44,4
+mainboard,Goblin Bushwhacker,4,41,9.76,16
+mainboard,Goblin Tomb Raider,4,41,9.76,16
+mainboard,Goldmire Bridge,3,41,7.32,5
+mainboard,Goliath Paladin,1,41,2.44,1
+mainboard,Grab the Prize,5,41,12.2,20
+mainboard,Great Furnace,6,41,14.63,23
+mainboard,Greatsword of Tyr,2,41,4.88,2
+mainboard,Guardians' Pledge,3,41,7.32,6
+mainboard,Guttersnipe,4,41,9.76,14
+mainboard,Hickory Woodlot,1,41,2.44,4
+mainboard,Highway Robbery,5,41,12.2,20
+mainboard,Hyena Umbra,1,41,2.44,1
+mainboard,Ice Tunnel,1,41,2.44,2
+mainboard,Ichor Wellspring,3,41,7.32,12
+mainboard,Idyllic Grange,3,41,7.32,6
+mainboard,Inside Out,1,41,2.44,4
+mainboard,Inventor's Axe,1,41,2.44,3
+mainboard,Island,8,41,19.51,75
+mainboard,Jagged Barrens,1,41,2.44,4
+mainboard,Jaspera Sentinel,6,41,14.63,16
+mainboard,Jewel Thief,1,41,2.44,4
+mainboard,Judge's Familiar,1,41,2.44,2
+mainboard,Kaervek's Torch,1,41,2.44,1
+mainboard,Kessig Flamebreather,4,41,9.76,16
+mainboard,Kitchen Imp,1,41,2.44,4
+mainboard,Kor Skyfisher,4,41,9.76,16
+mainboard,Krark-Clan Shaman,3,41,7.32,8
+mainboard,Land Grant,7,41,17.07,28
+mainboard,Lava Dart,4,41,9.76,16
+mainboard,Lead the Stampede,8,41,19.51,30
+mainboard,Lembas,2,41,4.88,4
+mainboard,"Leonardo, Big Brother",6,41,14.63,19
+mainboard,Lightning Bolt,13,41,31.71,49
+mainboard,Llanowar Elves,1,41,2.44,4
+mainboard,Loran's Escape,1,41,2.44,2
+mainboard,Lose Focus,2,41,4.88,4
+mainboard,Lotleth Giant,4,41,9.76,8
+mainboard,Lotus Petal,1,41,2.44,1
+mainboard,Lunarch Veteran // Luminous Phantom,4,41,9.76,16
+mainboard,Lórien Revealed,4,41,9.76,16
+mainboard,Magitek Infantry,1,41,2.44,4
+mainboard,Magmakin Artillerist,1,41,2.44,3
+mainboard,Makeshift Munitions,4,41,9.76,4
+mainboard,Malevolent Rumble,3,41,7.32,9
+mainboard,Manamorphose,1,41,2.44,4
+mainboard,Marauding Blight-Priest,1,41,2.44,4
+mainboard,Masked Vandal,6,41,14.63,22
+mainboard,Mechanized Ninja Cavalry,1,41,2.44,3
+mainboard,Melded Moxite,1,41,2.44,4
+mainboard,Mental Note,1,41,2.44,4
+mainboard,Mesmeric Fiend,5,41,12.2,16
+mainboard,Mistvault Bridge,6,41,14.63,20
+mainboard,Moon-Circuit Hacker,4,41,9.76,15
+mainboard,Mountain,15,41,36.59,145
+mainboard,Mukotai Ambusher,1,41,2.44,1
+mainboard,Mulldrifter,2,41,4.88,8
+mainboard,Murmuring Mystic,4,41,9.76,9
+mainboard,Myr Enforcer,3,41,7.32,12
+mainboard,Negate,1,41,2.44,1
+mainboard,Nihil Spellbomb,6,41,14.63,11
+mainboard,Ninja of the Deep Hours,3,41,7.32,9
+mainboard,Novice Inspector,7,41,17.07,26
+mainboard,Nyxborn Hydra,10,41,24.39,21
+mainboard,Of One Mind,1,41,2.44,4
+mainboard,Ornithopter,1,41,2.44,2
+mainboard,Overgrown Battlement,4,41,9.76,16
+mainboard,Perilous Landscape,2,41,4.88,2
+mainboard,Pest Mascot,1,41,2.44,4
+mainboard,Photosynthetic Physician,1,41,2.44,1
+mainboard,Plains,8,41,19.51,81
+mainboard,Plunder the Trollshaws,6,41,14.63,18
+mainboard,Preordain,4,41,9.76,15
+mainboard,Priest of Titania,2,41,4.88,8
+mainboard,Primordial Pachyderm,1,41,2.44,3
+mainboard,Prismatic Strands,4,41,9.76,15
+mainboard,Prophetic Prism,1,41,2.44,2
+mainboard,Pulse of Murasa,3,41,7.32,4
+mainboard,Pursue the Past,3,41,7.32,12
+mainboard,Quirion Ranger,7,41,17.07,23
+mainboard,Raffine's Informant,3,41,7.32,12
+mainboard,Ragged Short Spear,1,41,2.44,2
+mainboard,Rakdos Carnarium,1,41,2.44,1
+mainboard,Rally at the Hornburg,4,41,9.76,16
+mainboard,Rally the Peasants,1,41,2.44,3
+mainboard,Ram Through,1,41,2.44,2
+mainboard,Ramosian Rally,4,41,9.76,7
+mainboard,Razortide Bridge,3,41,7.32,12
+mainboard,Razortrap Gorge,1,41,2.44,2
+mainboard,Reckless Impulse,4,41,9.76,9
+mainboard,Reckoner's Bargain,1,41,2.44,4
+mainboard,Refurbished Familiar,8,41,19.51,32
+mainboard,Ride's End,1,41,2.44,2
+mainboard,Rift Sower,1,41,2.44,3
+mainboard,Rustvale Bridge,2,41,4.88,8
+mainboard,Sagu Wildling // Roost Seek,6,41,14.63,21
+mainboard,Salt Road Packbeast,1,41,2.44,4
+mainboard,Sandstone Needle,1,41,2.44,4
+mainboard,Sandstorm Eidolon,1,41,2.44,2
+mainboard,Saruli Caretaker,5,41,12.2,20
+mainboard,Search Party Captain,1,41,2.44,3
+mainboard,Seat of the Synod,6,41,14.63,21
+mainboard,Seething Landscape,2,41,4.88,2
+mainboard,Seething Song,1,41,2.44,4
+mainboard,Seize the Storm,1,41,2.44,2
+mainboard,Sewer-veillance Cam,3,41,7.32,9
+mainboard,Shattered Landscape,1,41,2.44,1
+mainboard,Sheltering Landscape,1,41,2.44,1
+mainboard,Silverbluff Bridge,2,41,4.88,6
+mainboard,Sinister Hideout,2,41,4.88,2
+mainboard,Skred,1,41,2.44,3
+mainboard,Slagwoods Bridge,2,41,4.88,8
+mainboard,Sleep of the Dead,1,41,2.44,3
+mainboard,Slippery Karst,1,41,2.44,1
+mainboard,Snap,1,41,2.44,2
+mainboard,Sneaky Snacker,8,41,19.51,30
+mainboard,Snow-Covered Island,1,41,2.44,5
+mainboard,Snow-Covered Mountain,2,41,4.88,15
+mainboard,Snow-Covered Plains,1,41,2.44,2
+mainboard,Snuff Out,3,41,7.32,10
+mainboard,Soul Warden,1,41,2.44,4
+mainboard,Soul's Attendant,1,41,2.44,4
+mainboard,Spellstutter Sprite,2,41,4.88,7
+mainboard,"Spider-Man, Web-Slinger",4,41,9.76,4
+mainboard,Springleaf Drum,2,41,4.88,7
+mainboard,Squadron Hawk,1,41,2.44,4
+mainboard,Stoic Rebuttal,1,41,2.44,2
+mainboard,Stormshriek Feral // Flush Out,2,41,4.88,2
+mainboard,Suffocating Fumes,3,41,7.32,3
+mainboard,Sulfur Vent,1,41,2.44,2
+mainboard,Swamp,11,41,26.83,19
+mainboard,Temur Battle Rage,1,41,2.44,1
+mainboard,Thorn of the Black Rose,3,41,7.32,6
+mainboard,Thornscape Familiar,1,41,2.44,4
+mainboard,Thought Scour,1,41,2.44,4
+mainboard,Thoughtcast,6,41,14.63,22
+mainboard,Thraben Charm,6,41,14.63,18
+mainboard,Thraben Inspector,8,41,19.51,29
+mainboard,Thrilling Discovery,1,41,2.44,4
+mainboard,Timberwatch Elf,2,41,4.88,8
+mainboard,Tireless Tribe,1,41,2.44,4
+mainboard,Tolarian Terror,1,41,2.44,4
+mainboard,Toxin Analysis,2,41,4.88,4
+mainboard,Troll of Khazad-dûm,1,41,2.44,1
+mainboard,Twinned Vision,1,41,2.44,4
+mainboard,Twisted Landscape,2,41,4.88,7
+mainboard,Unfathomable Truths,1,41,2.44,4
+mainboard,Unflinching Hortimancer,1,41,2.44,4
+mainboard,Union of the Third Path,1,41,2.44,1
+mainboard,Urza's Mine,2,41,4.88,8
+mainboard,Urza's Power Plant,2,41,4.88,8
+mainboard,Urza's Tower,2,41,4.88,8
+mainboard,Utopia Sprawl,1,41,2.44,4
+mainboard,Utrom Monitor,4,41,9.76,15
+mainboard,Vampire's Kiss,1,41,2.44,4
+mainboard,Vapor Snag,1,41,2.44,2
+mainboard,Vault of Whispers,8,41,19.51,22
+mainboard,Vedalken Certarch,1,41,2.44,4
+mainboard,Viridian Longbow,1,41,2.44,1
+mainboard,Volatile Fjord,1,41,2.44,1
+mainboard,Voldaren Epicure,8,41,19.51,30
+mainboard,Wall of Roots,4,41,9.76,13
+mainboard,Wellwisher,1,41,2.44,2
+mainboard,Whitemane Lion,1,41,2.44,1
+mainboard,Wild Growth,1,41,2.44,3
+mainboard,Wind-Scarred Crag,3,41,7.32,7
+mainboard,Winding Way,7,41,17.07,26
+mainboard,Woodland Chasm,1,41,2.44,1
+mainboard,Wrenn's Resolve,3,41,7.32,10
+mainboard,Writhing Chrysalis,5,41,12.2,20
+sideboard,Abandon Attachments,1,41,2.44,1
+sideboard,Accursed Marauder,4,41,9.76,11
+sideboard,Ancient Grudge,2,41,4.88,4
+sideboard,Angelsong,1,41,2.44,1
+sideboard,Annul,7,41,17.07,23
+sideboard,Anoint with Affliction,1,41,2.44,1
+sideboard,Arms of Hadar,6,41,14.63,10
+sideboard,Artful Dodge,1,41,2.44,1
+sideboard,Avenging Hunter,4,41,9.76,8
+sideboard,Benevolent Unicorn,1,41,2.44,1
+sideboard,Blue Elemental Blast,11,41,26.83,38
+sideboard,Breath Weapon,7,41,17.07,13
+sideboard,Campfire,4,41,9.76,6
+sideboard,Cast into the Fire,8,41,19.51,22
+sideboard,Cleansing Wildfire,1,41,2.44,3
+sideboard,Coalition Honor Guard,1,41,2.44,2
+sideboard,Crypt Incursion,1,41,2.44,1
+sideboard,Cut Down,1,41,2.44,1
+sideboard,Dark Withering,1,41,2.44,2
+sideboard,Deglamer,1,41,2.44,3
+sideboard,Destroy Evil,1,41,2.44,1
+sideboard,Dispel,2,41,4.88,3
+sideboard,Dreg Mangler,1,41,2.44,2
+sideboard,Duress,4,41,9.76,13
+sideboard,Dust to Dust,8,41,19.51,24
+sideboard,Electrickery,2,41,4.88,3
+sideboard,End the Festivities,7,41,17.07,13
+sideboard,Envelop,3,41,7.32,5
+sideboard,Extract a Confession,8,41,19.51,15
+sideboard,Faerie Macabre,10,41,24.39,25
+sideboard,Feed the Clan,1,41,2.44,2
+sideboard,Fiery Cannonade,1,41,2.44,2
+sideboard,Firebending Lesson,1,41,2.44,1
+sideboard,Flaring Pain,8,41,19.51,8
+sideboard,Gleeful Sabotage,1,41,2.44,4
+sideboard,God-Pharaoh's Faithful,1,41,2.44,3
+sideboard,Granger Guildmage,1,41,2.44,2
+sideboard,Gruul Turf,1,41,2.44,1
+sideboard,Gut Shot,1,41,2.44,2
+sideboard,Hallow,1,41,2.44,2
+sideboard,Holy Light,4,41,9.76,6
+sideboard,Hunter's Blowgun,1,41,2.44,1
+sideboard,Hydroblast,9,41,21.95,25
+sideboard,It'll Quench Ya!,1,41,2.44,1
+sideboard,Journey to Nowhere,2,41,4.88,4
+sideboard,Kaervek's Torch,1,41,2.44,1
+sideboard,Krark-Clan Shaman,2,41,4.88,2
+sideboard,Lone Missionary,1,41,2.44,1
+sideboard,Loran's Escape,1,41,2.44,2
+sideboard,Mana Tithe,1,41,2.44,1
+sideboard,Martyr of Sands,5,41,12.2,13
+sideboard,Masked Vandal,3,41,7.32,5
+sideboard,Mesmeric Fiend,3,41,7.32,3
+sideboard,Metallic Rebuke,2,41,4.88,5
+sideboard,Moment's Peace,1,41,2.44,1
+sideboard,Mukotai Ambusher,1,41,2.44,2
+sideboard,Nausea,1,41,2.44,2
+sideboard,Negate,1,41,2.44,3
+sideboard,Nihil Spellbomb,6,41,14.63,9
+sideboard,Nyxborn Hydra,1,41,2.44,1
+sideboard,Okiba-Gang Shinobi,1,41,2.44,1
+sideboard,Origin of Metalbending,1,41,2.44,1
+sideboard,Palace Sentinels,1,41,2.44,1
+sideboard,Peach Garden Oath,1,41,2.44,1
+sideboard,Prismatic Strands,2,41,4.88,4
+sideboard,Pulse of Murasa,1,41,2.44,1
+sideboard,Pyroblast,12,41,29.27,34
+sideboard,Red Elemental Blast,11,41,26.83,33
+sideboard,Relic of Progenitus,12,41,29.27,30
+sideboard,Return to Dust,1,41,2.44,1
+sideboard,Revoke Existence,1,41,2.44,3
+sideboard,Rooftop Percher,1,41,2.44,1
+sideboard,Scattershot Archer,6,41,14.63,11
+sideboard,Searing Blaze,3,41,7.32,5
+sideboard,Shenanigans,1,41,2.44,1
+sideboard,Siege Smash,1,41,2.44,2
+sideboard,Smash to Smithereens,8,41,19.51,17
+sideboard,Soul-Guide Lantern,4,41,9.76,9
+sideboard,Spell Pierce,1,41,2.44,2
+sideboard,Spinewoods Paladin,1,41,2.44,1
+sideboard,Standard Bearer,6,41,14.63,15
+sideboard,Steel Sabotage,2,41,4.88,6
+sideboard,Stream of Thought,2,41,4.88,2
+sideboard,Swamp,4,41,9.76,4
+sideboard,Thraben Charm,6,41,14.63,13
+sideboard,Torch the Tower,1,41,2.44,1
+sideboard,Tormod's Crypt,1,41,2.44,3
+sideboard,Troublemaker Ouphe,1,41,2.44,1
+sideboard,Ultimate Alliance,2,41,4.88,3
+sideboard,Undergrowth Leopard,3,41,7.32,3
+sideboard,Unexpected Fangs,1,41,2.44,1
+sideboard,Vandalblast,7,41,17.07,12
+sideboard,Vitu-Ghazi Inspector,5,41,12.2,11
+sideboard,Voracious Varmint,1,41,2.44,1
+sideboard,Weather the Storm,4,41,9.76,9
+either,Abandon Attachments,2,41,4.88,3
+either,Accursed Marauder,4,41,9.76,11
+either,Alms of the Vein,1,41,2.44,4
+either,Ancient Den,5,41,12.2,16
+either,Ancient Grudge,2,41,4.88,4
+either,Ancient Stirrings,1,41,2.44,4
+either,Angelsong,1,41,2.44,1
+either,Annul,7,41,17.07,23
+either,Anoint with Affliction,2,41,4.88,4
+either,Arbor Elf,1,41,2.44,4
+either,Archaeomancer,2,41,4.88,6
+either,Ardent Recruit,1,41,2.44,4
+either,Arms of Hadar,6,41,14.63,13
+either,Artful Dodge,1,41,2.44,2
+either,Asgardian Citadel,1,41,2.44,2
+either,Augur of Bolas,2,41,4.88,6
+either,Aurora Eidolon,1,41,2.44,4
+either,Avenging Hunter,5,41,12.2,12
+either,Bajor,1,41,2.44,1
+either,Baleful Strix,6,41,14.63,23
+either,Balustrade Spy,4,41,9.76,16
+either,Bannerhide Krushok,1,41,2.44,2
+either,Barrels of Blasting Jelly,2,41,4.88,8
+either,Battle Screech,4,41,9.76,16
+either,Bender's Waterskin,1,41,2.44,2
+either,Benevolent Unicorn,1,41,2.44,1
+either,Big Score,1,41,2.44,2
+either,Birchlore Rangers,1,41,2.44,4
+either,Bitter Reunion,1,41,2.44,1
+either,Blood Fountain,5,41,12.2,7
+either,Blue Elemental Blast,11,41,26.83,38
+either,Boarding Party,1,41,2.44,4
+either,Bojuka Bog,8,41,19.51,12
+either,Bonder's Ornament,3,41,7.32,5
+either,Boros Garrison,1,41,2.44,2
+either,Boulderbranch Golem,1,41,2.44,1
+either,Brainstorm,2,41,4.88,7
+either,Bramble Wurm,2,41,4.88,8
+either,Breath Weapon,7,41,17.07,14
+either,Brinebarrow Intruder,1,41,2.44,4
+either,Burning-Tree Emissary,4,41,9.76,16
+either,Campfire,7,41,17.07,12
+either,Carrion Feeder,1,41,2.44,4
+either,Cast Down,7,41,17.07,25
+either,Cast into the Fire,8,41,19.51,22
+either,Chain Lightning,3,41,7.32,4
+either,Cleansing Wildfire,4,41,9.76,15
+either,Clockwork Percussionist,4,41,9.76,16
+either,Clowning Around,1,41,2.44,4
+either,Coalition Honor Guard,1,41,2.44,2
+either,Cogwork Wrestler,1,41,2.44,4
+either,Conduit Pylons,2,41,4.88,3
+either,Contaminated Aquifer,3,41,7.32,10
+either,Contaminated Landscape,1,41,2.44,1
+either,Counterspell,9,41,21.95,36
+either,Crimson Fleet Commodore,1,41,2.44,1
+either,Crop Rotation,2,41,4.88,6
+either,Crossover Collaboration,1,41,2.44,3
+either,Cryoshatter,1,41,2.44,4
+either,Crypt Incursion,1,41,2.44,1
+either,Cryptic Serpent,1,41,2.44,4
+either,Cut Down,2,41,4.88,6
+either,Dark Withering,1,41,2.44,2
+either,Deglamer,1,41,2.44,3
+either,Delver of Secrets // Insectile Aberration,1,41,2.44,2
+either,Deprive,1,41,2.44,1
+either,Desperate Ritual,1,41,2.44,4
+either,Destroy Evil,1,41,2.44,1
+either,Dimension X,1,41,2.44,1
+either,Dimir Aqueduct,3,41,7.32,3
+either,Dispatch,5,41,12.2,19
+either,Dispel,4,41,9.76,7
+either,Dread Return,4,41,9.76,8
+either,Dreg Mangler,1,41,2.44,2
+either,Drossforge Bridge,3,41,7.32,12
+either,Duress,4,41,9.76,13
+either,Dust to Dust,8,41,19.51,24
+either,Eldrazi Repurposer,1,41,2.44,4
+either,Electrickery,3,41,7.32,4
+either,Elite Interceptor // Rejoinder,3,41,7.32,6
+either,Elven Farsight,1,41,2.44,1
+either,Elvish Mystic,1,41,2.44,1
+either,End the Festivities,7,41,17.07,17
+either,Envelop,3,41,7.32,5
+either,Ephemerate,2,41,4.88,7
+either,Escape Tunnel,1,41,2.44,4
+either,Essence Warden,1,41,2.44,4
+either,Eviscerator's Insight,2,41,4.88,4
+either,Expedition Map,2,41,4.88,8
+either,Experimental Synthesizer,3,41,7.32,10
+either,Extract a Confession,9,41,21.95,19
+either,Faerie Macabre,10,41,24.39,25
+either,Faerie Miscreant,1,41,2.44,4
+either,Faerie Seer,2,41,4.88,7
+either,Faithless Looting,7,41,17.07,24
+either,Fanatical Offering,3,41,7.32,10
+either,Feed the Clan,1,41,2.44,2
+either,Fields of Strife,2,41,4.88,3
+either,Fiery Cannonade,1,41,2.44,4
+either,Fiery Temper,5,41,12.2,20
+either,Firebending Lesson,1,41,2.44,1
+either,Fireblast,6,41,14.63,16
+either,First Day of Class,1,41,2.44,2
+either,Flaring Pain,8,41,19.51,8
+either,Fling,1,41,2.44,1
+either,Foil,1,41,2.44,2
+either,Forest,13,41,31.71,58
+either,Fyndhorn Elves,1,41,2.44,4
+either,Galvanic Blast,6,41,14.63,24
+either,Gatecreeper Vine,4,41,9.76,11
+either,Gearseeker Serpent,2,41,4.88,5
+either,Gene Pollinator,1,41,2.44,4
+either,Generous Ent,7,41,17.07,26
+either,Geothermal Crevice,1,41,2.44,4
+either,Giant's Boulder,3,41,7.32,10
+either,Gingerbread Cabin,2,41,4.88,2
+either,Gingerbrute,1,41,2.44,4
+either,Gixian Infiltrator,2,41,4.88,6
+either,Glacial Floodplain,1,41,2.44,1
+either,Gleeful Sabotage,1,41,2.44,4
+either,Glimpse the Impossible,1,41,2.44,4
+either,Glint Hawk,1,41,2.44,4
+either,Goblin Anarchomancer,1,41,2.44,4
+either,Goblin Bushwhacker,4,41,9.76,16
+either,Goblin Tomb Raider,4,41,9.76,16
+either,God-Pharaoh's Faithful,1,41,2.44,3
+either,Goldmire Bridge,3,41,7.32,5
+either,Goliath Paladin,1,41,2.44,1
+either,Grab the Prize,5,41,12.2,20
+either,Granger Guildmage,1,41,2.44,2
+either,Great Furnace,6,41,14.63,23
+either,Greatsword of Tyr,2,41,4.88,2
+either,Gruul Turf,1,41,2.44,1
+either,Guardians' Pledge,3,41,7.32,6
+either,Gut Shot,1,41,2.44,2
+either,Guttersnipe,4,41,9.76,14
+either,Hallow,1,41,2.44,2
+either,Hickory Woodlot,1,41,2.44,4
+either,Highway Robbery,5,41,12.2,20
+either,Holy Light,4,41,9.76,6
+either,Hunter's Blowgun,1,41,2.44,1
+either,Hydroblast,9,41,21.95,25
+either,Hyena Umbra,1,41,2.44,1
+either,Ice Tunnel,1,41,2.44,2
+either,Ichor Wellspring,3,41,7.32,12
+either,Idyllic Grange,3,41,7.32,6
+either,Inside Out,1,41,2.44,4
+either,Inventor's Axe,1,41,2.44,3
+either,Island,8,41,19.51,75
+either,It'll Quench Ya!,1,41,2.44,1
+either,Jagged Barrens,1,41,2.44,4
+either,Jaspera Sentinel,6,41,14.63,16
+either,Jewel Thief,1,41,2.44,4
+either,Journey to Nowhere,2,41,4.88,4
+either,Judge's Familiar,1,41,2.44,2
+either,Kaervek's Torch,2,41,4.88,2
+either,Kessig Flamebreather,4,41,9.76,16
+either,Kitchen Imp,1,41,2.44,4
+either,Kor Skyfisher,4,41,9.76,16
+either,Krark-Clan Shaman,3,41,7.32,10
+either,Land Grant,7,41,17.07,28
+either,Lava Dart,4,41,9.76,16
+either,Lead the Stampede,8,41,19.51,30
+either,Lembas,2,41,4.88,4
+either,"Leonardo, Big Brother",6,41,14.63,19
+either,Lightning Bolt,13,41,31.71,49
+either,Llanowar Elves,1,41,2.44,4
+either,Lone Missionary,1,41,2.44,1
+either,Loran's Escape,1,41,2.44,4
+either,Lose Focus,2,41,4.88,4
+either,Lotleth Giant,4,41,9.76,8
+either,Lotus Petal,1,41,2.44,1
+either,Lunarch Veteran // Luminous Phantom,4,41,9.76,16
+either,Lórien Revealed,4,41,9.76,16
+either,Magitek Infantry,1,41,2.44,4
+either,Magmakin Artillerist,1,41,2.44,3
+either,Makeshift Munitions,4,41,9.76,4
+either,Malevolent Rumble,3,41,7.32,9
+either,Mana Tithe,1,41,2.44,1
+either,Manamorphose,1,41,2.44,4
+either,Marauding Blight-Priest,1,41,2.44,4
+either,Martyr of Sands,5,41,12.2,13
+either,Masked Vandal,7,41,17.07,27
+either,Mechanized Ninja Cavalry,1,41,2.44,3
+either,Melded Moxite,1,41,2.44,4
+either,Mental Note,1,41,2.44,4
+either,Mesmeric Fiend,5,41,12.2,19
+either,Metallic Rebuke,2,41,4.88,5
+either,Mistvault Bridge,6,41,14.63,20
+either,Moment's Peace,1,41,2.44,1
+either,Moon-Circuit Hacker,4,41,9.76,15
+either,Mountain,15,41,36.59,145
+either,Mukotai Ambusher,2,41,4.88,3
+either,Mulldrifter,2,41,4.88,8
+either,Murmuring Mystic,4,41,9.76,9
+either,Myr Enforcer,3,41,7.32,12
+either,Nausea,1,41,2.44,2
+either,Negate,2,41,4.88,4
+either,Nihil Spellbomb,8,41,19.51,20
+either,Ninja of the Deep Hours,3,41,7.32,9
+either,Novice Inspector,7,41,17.07,26
+either,Nyxborn Hydra,10,41,24.39,22
+either,Of One Mind,1,41,2.44,4
+either,Okiba-Gang Shinobi,1,41,2.44,1
+either,Origin of Metalbending,1,41,2.44,1
+either,Ornithopter,1,41,2.44,2
+either,Overgrown Battlement,4,41,9.76,16
+either,Palace Sentinels,1,41,2.44,1
+either,Peach Garden Oath,1,41,2.44,1
+either,Perilous Landscape,2,41,4.88,2
+either,Pest Mascot,1,41,2.44,4
+either,Photosynthetic Physician,1,41,2.44,1
+either,Plains,8,41,19.51,81
+either,Plunder the Trollshaws,6,41,14.63,18
+either,Preordain,4,41,9.76,15
+either,Priest of Titania,2,41,4.88,8
+either,Primordial Pachyderm,1,41,2.44,3
+either,Prismatic Strands,6,41,14.63,19
+either,Prophetic Prism,1,41,2.44,2
+either,Pulse of Murasa,4,41,9.76,5
+either,Pursue the Past,3,41,7.32,12
+either,Pyroblast,12,41,29.27,34
+either,Quirion Ranger,7,41,17.07,23
+either,Raffine's Informant,3,41,7.32,12
+either,Ragged Short Spear,1,41,2.44,2
+either,Rakdos Carnarium,1,41,2.44,1
+either,Rally at the Hornburg,4,41,9.76,16
+either,Rally the Peasants,1,41,2.44,3
+either,Ram Through,1,41,2.44,2
+either,Ramosian Rally,4,41,9.76,7
+either,Razortide Bridge,3,41,7.32,12
+either,Razortrap Gorge,1,41,2.44,2
+either,Reckless Impulse,4,41,9.76,9
+either,Reckoner's Bargain,1,41,2.44,4
+either,Red Elemental Blast,11,41,26.83,33
+either,Refurbished Familiar,8,41,19.51,32
+either,Relic of Progenitus,12,41,29.27,30
+either,Return to Dust,1,41,2.44,1
+either,Revoke Existence,1,41,2.44,3
+either,Ride's End,1,41,2.44,2
+either,Rift Sower,1,41,2.44,3
+either,Rooftop Percher,1,41,2.44,1
+either,Rustvale Bridge,2,41,4.88,8
+either,Sagu Wildling // Roost Seek,6,41,14.63,21
+either,Salt Road Packbeast,1,41,2.44,4
+either,Sandstone Needle,1,41,2.44,4
+either,Sandstorm Eidolon,1,41,2.44,2
+either,Saruli Caretaker,5,41,12.2,20
+either,Scattershot Archer,6,41,14.63,11
+either,Search Party Captain,1,41,2.44,3
+either,Searing Blaze,3,41,7.32,5
+either,Seat of the Synod,6,41,14.63,21
+either,Seething Landscape,2,41,4.88,2
+either,Seething Song,1,41,2.44,4
+either,Seize the Storm,1,41,2.44,2
+either,Sewer-veillance Cam,3,41,7.32,9
+either,Shattered Landscape,1,41,2.44,1
+either,Sheltering Landscape,1,41,2.44,1
+either,Shenanigans,1,41,2.44,1
+either,Siege Smash,1,41,2.44,2
+either,Silverbluff Bridge,2,41,4.88,6
+either,Sinister Hideout,2,41,4.88,2
+either,Skred,1,41,2.44,3
+either,Slagwoods Bridge,2,41,4.88,8
+either,Sleep of the Dead,1,41,2.44,3
+either,Slippery Karst,1,41,2.44,1
+either,Smash to Smithereens,8,41,19.51,17
+either,Snap,1,41,2.44,2
+either,Sneaky Snacker,8,41,19.51,30
+either,Snow-Covered Island,1,41,2.44,5
+either,Snow-Covered Mountain,2,41,4.88,15
+either,Snow-Covered Plains,1,41,2.44,2
+either,Snuff Out,3,41,7.32,10
+either,Soul Warden,1,41,2.44,4
+either,Soul's Attendant,1,41,2.44,4
+either,Soul-Guide Lantern,4,41,9.76,9
+either,Spell Pierce,1,41,2.44,2
+either,Spellstutter Sprite,2,41,4.88,7
+either,"Spider-Man, Web-Slinger",4,41,9.76,4
+either,Spinewoods Paladin,1,41,2.44,1
+either,Springleaf Drum,2,41,4.88,7
+either,Squadron Hawk,1,41,2.44,4
+either,Standard Bearer,6,41,14.63,15
+either,Steel Sabotage,2,41,4.88,6
+either,Stoic Rebuttal,1,41,2.44,2
+either,Stormshriek Feral // Flush Out,2,41,4.88,2
+either,Stream of Thought,2,41,4.88,2
+either,Suffocating Fumes,3,41,7.32,3
+either,Sulfur Vent,1,41,2.44,2
+either,Swamp,11,41,26.83,23
+either,Temur Battle Rage,1,41,2.44,1
+either,Thorn of the Black Rose,3,41,7.32,6
+either,Thornscape Familiar,1,41,2.44,4
+either,Thought Scour,1,41,2.44,4
+either,Thoughtcast,6,41,14.63,22
+either,Thraben Charm,10,41,24.39,31
+either,Thraben Inspector,8,41,19.51,29
+either,Thrilling Discovery,1,41,2.44,4
+either,Timberwatch Elf,2,41,4.88,8
+either,Tireless Tribe,1,41,2.44,4
+either,Tolarian Terror,1,41,2.44,4
+either,Torch the Tower,1,41,2.44,1
+either,Tormod's Crypt,1,41,2.44,3
+either,Toxin Analysis,2,41,4.88,4
+either,Troll of Khazad-dûm,1,41,2.44,1
+either,Troublemaker Ouphe,1,41,2.44,1
+either,Twinned Vision,1,41,2.44,4
+either,Twisted Landscape,2,41,4.88,7
+either,Ultimate Alliance,2,41,4.88,3
+either,Undergrowth Leopard,3,41,7.32,3
+either,Unexpected Fangs,1,41,2.44,1
+either,Unfathomable Truths,1,41,2.44,4
+either,Unflinching Hortimancer,1,41,2.44,4
+either,Union of the Third Path,1,41,2.44,1
+either,Urza's Mine,2,41,4.88,8
+either,Urza's Power Plant,2,41,4.88,8
+either,Urza's Tower,2,41,4.88,8
+either,Utopia Sprawl,1,41,2.44,4
+either,Utrom Monitor,4,41,9.76,15
+either,Vampire's Kiss,1,41,2.44,4
+either,Vandalblast,7,41,17.07,12
+either,Vapor Snag,1,41,2.44,2
+either,Vault of Whispers,8,41,19.51,22
+either,Vedalken Certarch,1,41,2.44,4
+either,Viridian Longbow,1,41,2.44,1
+either,Vitu-Ghazi Inspector,5,41,12.2,11
+either,Volatile Fjord,1,41,2.44,1
+either,Voldaren Epicure,8,41,19.51,30
+either,Voracious Varmint,1,41,2.44,1
+either,Wall of Roots,4,41,9.76,13
+either,Weather the Storm,4,41,9.76,9
+either,Wellwisher,1,41,2.44,2
+either,Whitemane Lion,1,41,2.44,1
+either,Wild Growth,1,41,2.44,3
+either,Wind-Scarred Crag,3,41,7.32,7
+either,Winding Way,7,41,17.07,26
+either,Woodland Chasm,1,41,2.44,1
+either,Wrenn's Resolve,3,41,7.32,10
+either,Writhing Chrysalis,5,41,12.2,20

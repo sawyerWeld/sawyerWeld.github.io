@@ -19,7 +19,7 @@ round,paired,w,l,d,points,all_rounds,points_lost,player,deck_id
 1,True,1,0,0,3,True,0,Travis Duncan,D09
 1,True,1,0,0,3,True,0,Zack Withers,D32
 1,True,1,0,0,3,True,0,Andrew Rabin,D19
-1,True,0,1,0,0,True,3,Scott Lashley,
+1,True,0,1,0,0,True,3,Scott Lashley,D41
 1,True,0,0,1,1,True,2,Brandon Amico,D01
 1,True,1,0,0,3,True,0,Jared Hooper,D13
 1,True,0,1,0,0,True,3,Michael Keohane,D15
@@ -60,7 +60,7 @@ round,paired,w,l,d,points,all_rounds,points_lost,player,deck_id
 2,True,1,1,0,3,True,3,Travis Duncan,D09
 2,True,1,1,0,3,True,3,Zack Withers,D32
 2,True,1,1,0,3,True,3,Andrew Rabin,D19
-2,True,1,1,0,3,True,3,Scott Lashley,
+2,True,1,1,0,3,True,3,Scott Lashley,D41
 2,True,0,1,1,1,True,5,Brandon Amico,D01
 2,True,1,1,0,3,True,3,Jared Hooper,D13
 2,True,0,2,0,0,True,6,Michael Keohane,D15
@@ -101,7 +101,7 @@ round,paired,w,l,d,points,all_rounds,points_lost,player,deck_id
 3,True,2,1,0,6,True,3,Travis Duncan,D09
 3,True,2,1,0,6,True,3,Zack Withers,D32
 3,True,2,1,0,6,True,3,Andrew Rabin,D19
-3,True,1,2,0,3,True,6,Scott Lashley,
+3,True,1,2,0,3,True,6,Scott Lashley,D41
 3,True,1,1,1,4,True,5,Brandon Amico,D01
 3,True,2,1,0,6,True,3,Jared Hooper,D13
 3,True,1,2,0,3,True,6,Michael Keohane,D15
@@ -142,7 +142,7 @@ round,paired,w,l,d,points,all_rounds,points_lost,player,deck_id
 4,True,2,2,0,6,True,6,Travis Duncan,D09
 4,True,3,1,0,9,True,3,Zack Withers,D32
 4,True,2,2,0,6,True,6,Andrew Rabin,D19
-4,True,2,2,0,6,True,6,Scott Lashley,
+4,True,2,2,0,6,True,6,Scott Lashley,D41
 4,True,2,1,1,7,True,5,Brandon Amico,D01
 4,True,2,1,1,7,True,5,Jared Hooper,D13
 4,True,1,3,0,3,True,9,Michael Keohane,D15
@@ -183,7 +183,7 @@ round,paired,w,l,d,points,all_rounds,points_lost,player,deck_id
 5,True,3,2,0,9,True,6,Travis Duncan,D09
 5,True,3,2,0,9,True,6,Zack Withers,D32
 5,True,3,2,0,9,True,6,Andrew Rabin,D19
-5,True,2,3,0,6,True,9,Scott Lashley,
+5,True,2,3,0,6,True,9,Scott Lashley,D41
 5,True,2,2,1,7,True,8,Brandon Amico,D01
 5,True,2,2,1,7,True,8,Jared Hooper,D13
 5,True,1,3,1,4,True,11,Michael Keohane,D15
@@ -224,7 +224,7 @@ round,paired,w,l,d,points,all_rounds,points_lost,player,deck_id
 6,True,3,3,0,9,True,9,Travis Duncan,D09
 6,True,3,3,0,9,True,9,Zack Withers,D32
 6,True,3,3,0,9,True,9,Andrew Rabin,D19
-6,True,3,3,0,9,True,9,Scott Lashley,
+6,True,3,3,0,9,True,9,Scott Lashley,D41
 6,True,2,3,1,7,True,11,Brandon Amico,D01
 6,True,2,3,1,7,True,11,Jared Hooper,D13
 6,True,2,3,1,7,True,11,Michael Keohane,D15
