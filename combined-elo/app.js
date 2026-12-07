@@ -1,3 +1,4 @@
+function specialLabel(t) { return t.eventId === '12115056' ? 'Gamers’ Haunt $1K' : t.eventTitle.includes('Win-a-Box') ? 'Win-a-Box' : ''; }
 'use strict';
 const $ = id => document.getElementById(id);
 const NS = 'http://www.w3.org/2000/svg';
@@ -40,7 +41,7 @@ function inspect(p, index) {
   const entries = mode === 'round'
     ? matchIndex.get(`${p.player}|${t.eventId}|${t.round}`) || []
     : eventIndex.get(`${p.player}|${t.eventId}`) || [];
-  const eventName = t.eventTitle.includes('Win-a-Box') ? 'Win-a-Box' : 'FNM';
+  const eventName = specialLabel(t) || 'FNM';
   const step = t.round === 0 ? 'Event start' : mode === 'event' ? '' : t.round === 6 && eventName === 'Win-a-Box' ? 'Quarterfinal' : `Round ${t.round}`;
   const record = data.results.find(r => r.player === p.player && r.eventId === t.eventId);
   const eventStart = data.timeline.findIndex(slot => slot.eventId === t.eventId && slot.round === 0);
@@ -100,7 +101,7 @@ function renderChart() {
     if(!groups.has(groupKey))groups.set(groupKey,{date:t.eventDate,positions:new Set(),special:false});
     const group=groups.get(groupKey);
     group.positions.add(position(idx));
-    group.special ||= t.eventTitle.includes('Win-a-Box');
+    group.special ||= specialLabel(t);
   }
   const bands=[...groups.values()].map(g=>({...g,positions:[...g.positions].sort((a,b)=>a-b)})).sort((a,b)=>a.positions[0]-b.positions[0]);
   for(const band of bands){
@@ -109,7 +110,7 @@ function renderChart() {
     const padding=mode==='event'?plotW/Math.max(1,slots.length-1)*.35:0;
     const start=x(first)-padding,end=x(last)+padding;
     svg.append(s('rect',{x:start,y:margin.top-6,width:end-start,height:plotH+6,fill:'#eef3f8'}));
-    svg.append(s('text',{x:(start+end)/2,y:24,'text-anchor':'middle',class:'axis-label'},'Win-a-Box'));
+    svg.append(s('text',{x:(start+end)/2,y:24,'text-anchor':'middle',class:'axis-label'},band.special));
   }
   const increment = max-min > 200 ? 50 : 25;
   for (let value=Math.ceil(min/increment)*increment;value<=max;value+=increment) {
@@ -231,7 +232,7 @@ async function refreshData(initial=false){
   const button=$('refresh-data');button.disabled=true;button.textContent='Refreshing…';
   const preset=data?[5,10,15].find(n=>selected.size===n&&visiblePlayers().slice(0,n).every(p=>selected.has(p.player))):null;
   try{
-    const {loadStats}=await import('./data-source.mjs?v=df4abeac134f');
+    const {loadStats}=await import('./data-source.mjs?v=0bbd3bd599a2');
     const result=await loadStats();
     applyData(result.data);
     if(!initial){
