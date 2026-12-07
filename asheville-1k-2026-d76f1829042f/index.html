@@ -924,7 +924,6 @@ details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
     );
   const fmt = (n) => n.toLocaleString("en-US");
   const pct = (n, total) => ((100 * n) / total).toFixed(1) + "%";
-  const record = (s) => s.replaceAll("-", "–");
   const { players, matches, finishes, survival, paired, cut, swissRounds, cardTypes } = eventData;
   const person = (seed) => players[seed - 1];
   const full = survival[0];
@@ -997,8 +996,8 @@ details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
     }),
   );
   const roundName = (n) => (n <= swissRounds ? `Round ${n}` : ["Quarterfinal", "Semifinal", "Final"][n - swissRounds - 1]);
-  const standingRecord = (seed, n) => {
-    const results = matchLog.get(seed).filter((m) => m.round <= n);
+  const matchRecord = (seed, throughRound = matches.length) => {
+    const results = matchLog.get(seed).filter((m) => m.round <= throughRound);
     return ["W", "L", "D"].map((outcome) => results.filter((m) => m.outcome === outcome).length).join("–");
   };
 
@@ -1284,7 +1283,7 @@ details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
       .sort((a, b) => a.seed - b.seed);
     openDetail(
       g,
-      `<p class="small">${s.round ? `After round ${s.round}` : "Starting field"}, ${rows.length} of ${fmt(s.seeds.length)} (${pct(rows.length, s.seeds.length)})</p><div class="table-wrap"><table><thead><tr><th>Player</th><th>Record then</th><th>Swiss seed</th></tr></thead><tbody>${rows.map((p) => `<tr><td>${playerBtn(p)}</td><td>${standingRecord(p.seed, s.round)}</td><td>${p.seed}</td></tr>`).join("")}</tbody></table></div>`,
+      `<p class="small">${s.round ? `After round ${s.round}` : "Starting field"}, ${rows.length} of ${fmt(s.seeds.length)} (${pct(rows.length, s.seeds.length)})</p><div class="table-wrap"><table><thead><tr><th>Player</th><th>Record then</th><th>Swiss seed</th></tr></thead><tbody>${rows.map((p) => `<tr><td>${playerBtn(p)}</td><td>${matchRecord(p.seed, s.round)}</td><td>${p.seed}</td></tr>`).join("")}</tbody></table></div>`,
     );
   }
   function showPlayer(p) {
@@ -1301,7 +1300,7 @@ details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
       .join("");
     openDetail(
       p.name,
-      `<p>${deckLabel(p.group)} <span class="small">Finish #${p.place} · Swiss ${record(p.record)}</span></p>${p.deck ? `<p><button class="plain-button" data-open-deck="${p.seed}">View decklist</button></p>` : ""}
+      `<p>${deckLabel(p.group)} <span class="small">Finish #${p.place} · Overall ${matchRecord(p.seed)}</span></p>${p.deck ? `<p><button class="plain-button" data-open-deck="${p.seed}">View decklist</button></p>` : ""}
   <div class="table-wrap"><table><thead><tr><th>Round</th><th class="left">Opponent</th><th>Result</th><th>Record</th></tr></thead><tbody>${rows}</tbody></table></div>`,
     );
   }
@@ -1354,7 +1353,7 @@ details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
     const people = seed ? [person(seed)] : byGroup.get(g).filter((p) => p.deck);
     const p = people[0];
     $("#list-meta").innerHTML = seed
-      ? `<strong>${deckLabel(p.group)}</strong><span>Swiss ${record(p.record)}</span><button class="text-button" data-player="${seed}">Match history</button>`
+      ? `<strong>${deckLabel(p.group)}</strong><span>Overall ${matchRecord(p.seed)}</span><button class="text-button" data-player="${seed}">Match history</button>`
       : `<strong>${deckLabel(g)}</strong><span class="small">Mean copies across ${people.length} ${people.length === 1 ? "list" : "lists"}.</span>`;
     if (seed && p.note) {
       const note = document.createElement("p");
