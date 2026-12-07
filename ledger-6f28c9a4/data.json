@@ -1,28 +1,33 @@
 {
-  "updated_at": "2026-12-07T08:26:35Z",
+  "updated_at": "2026-12-07T22:57:47Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-06T08:26:35Z",
-      "end_utc_exclusive": "2026-12-07T08:26:35Z",
-      "page_views": 21,
-      "visits": 16,
+      "start_utc": "2026-12-06T22:57:47Z",
+      "end_utc_exclusive": "2026-12-07T22:57:47Z",
+      "page_views": 42,
+      "visits": 36,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/pauper/",
-          "page_views": 7,
+          "path": "/asheville-1k-2026-d76f1829042f/",
+          "page_views": 21,
           "sample_interval": 1
         },
         {
           "path": "/top8graphic/",
-          "page_views": 3,
+          "page_views": 8,
+          "sample_interval": 1
+        },
+        {
+          "path": "/combined-elo/",
+          "page_views": 4,
           "sample_interval": 1
         },
         {
           "path": "/",
-          "page_views": 3,
+          "page_views": 2,
           "sample_interval": 1
         },
         {
@@ -31,18 +36,8 @@
           "sample_interval": 1
         },
         {
-          "path": "/paupergeddon2026/paupergeddon-slope.html",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/season-standings/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/ukpaupernationals2026/",
-          "page_views": 1,
+          "path": "/pauper/",
+          "page_views": 2,
           "sample_interval": 1
         },
         {
@@ -51,12 +46,12 @@
           "sample_interval": 1
         },
         {
-          "path": "/paupergeddon2026/",
+          "path": "/combo-workbench/",
           "page_views": 1,
           "sample_interval": 1
         },
         {
-          "path": "/paupergeddon2026/paupergeddon-explorer.html",
+          "path": "/commongroundcup4/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -64,21 +59,31 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-30T08:26:35Z",
-      "end_utc_exclusive": "2026-12-07T08:26:35Z",
-      "page_views": 71,
-      "visits": 44,
+      "start_utc": "2026-11-30T22:57:47Z",
+      "end_utc_exclusive": "2026-12-07T22:57:47Z",
+      "page_views": 105,
+      "visits": 74,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/card-foil/",
-          "page_views": 13,
+          "path": "/asheville-1k-2026-d76f1829042f/",
+          "page_views": 21,
           "sample_interval": 1
         },
         {
           "path": "/pauper/",
           "page_views": 13,
+          "sample_interval": 1
+        },
+        {
+          "path": "/card-foil/",
+          "page_views": 12,
+          "sample_interval": 1
+        },
+        {
+          "path": "/top8graphic/",
+          "page_views": 10,
           "sample_interval": 1
         },
         {
@@ -92,6 +97,11 @@
           "sample_interval": 1
         },
         {
+          "path": "/Tronclock/",
+          "page_views": 6,
+          "sample_interval": 1
+        },
+        {
           "path": "/paupergeddon2026/",
           "page_views": 6,
           "sample_interval": 1
@@ -102,18 +112,13 @@
           "sample_interval": 1
         },
         {
-          "path": "/Tronclock/",
-          "page_views": 5,
-          "sample_interval": 1
-        },
-        {
           "path": "/paupergenesis2026/",
           "page_views": 5,
           "sample_interval": 1
         },
         {
-          "path": "/top8graphic/",
-          "page_views": 3,
+          "path": "/combined-elo/",
+          "page_views": 4,
           "sample_interval": 1
         },
         {
@@ -145,15 +150,25 @@
           "path": "/ukpaupernationals2026/",
           "page_views": 1,
           "sample_interval": 1
+        },
+        {
+          "path": "/combo-workbench/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
+          "path": "/commongroundcup4/",
+          "page_views": 1,
+          "sample_interval": 1
         }
       ]
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-07T08:26:35Z",
-      "end_utc_exclusive": "2026-12-07T08:26:35Z",
-      "page_views": 200,
-      "visits": 110,
+      "start_utc": "2026-11-07T22:57:47Z",
+      "end_utc_exclusive": "2026-12-07T22:57:47Z",
+      "page_views": 210,
+      "visits": 120,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
@@ -189,6 +204,11 @@
         },
         {
           "path": "/paupergenesis2026/survivorship/",
+          "page_views": 10,
+          "sample_interval": 10
+        },
+        {
+          "path": "/asheville-1k-2026-d76f1829042f/",
           "page_views": 10,
           "sample_interval": 10
         },
