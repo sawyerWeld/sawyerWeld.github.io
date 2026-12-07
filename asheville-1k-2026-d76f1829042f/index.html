@@ -761,6 +761,11 @@ dialog::backdrop {
 .filters input { font: inherit; color: var(--ink); border: 1px solid #aebcc8; background: white; border-radius: 4px; padding: 8px; min-height: 40px; max-width: 100%; }
 details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
 @media (max-width: 520px) { .filters input { min-height: 44px; } }
+
+.top8-poster, .top8-poster img { display: block; width: 100%; height: auto; }
+.poster-links { display: flex; flex-wrap: wrap; gap: 0 16px; font-size: .88rem; }
+.poster-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.poster-credit { margin: 8px 0 0; font-size: .82rem; }
 </style>
 </head>
 <body>
@@ -787,6 +792,16 @@ details .small, details .build-note { margin: 10px 0; line-height: 1.5; }
     <div class="survival-layout"><div id="survival" class="graphic"></div><aside><label for="round">After round</label><select id="round"></select><div id="round-info" aria-live="polite"></div><div id="cohorts"></div></aside></div>
     <details><summary>Round counts and individual paths</summary><div class="table-wrap"><table><thead><tr><th scope="col">Round</th><th scope="col">Paired or bye</th><th scope="col">On pace for 13 points</th></tr></thead><tbody><tr><td>1</td><td>41</td><td>41</td></tr><tr><td>2</td><td>41</td><td>33</td></tr><tr><td>3</td><td>41</td><td>22</td></tr><tr><td>4</td><td>40</td><td>15</td></tr><tr><td>5</td><td>36</td><td>10</td></tr><tr><td>6</td><td>28</td><td>8</td></tr></tbody></table></div>
       <p class="small"><a href="data/survivorship.csv">Round counts by archetype</a> · <a href="data/round-records.csv">All player paths</a></p></details>
+  </section>
+  <section aria-labelledby="top8-title" id="top8">
+    <header class="section-head"><h2 id="top8-title">Top 8</h2>
+      <div class="poster-links"><a href="top-8.png" download>Landscape PNG</a><a href="top-8-square.png" download>Square PNG</a></div>
+    </header>
+    <picture class="top8-poster">
+      <source media="(max-width: 640px)" srcset="top-8-square.webp" width="960" height="960">
+      <img src="top-8.webp" width="1440" height="810" loading="lazy" decoding="async" alt="1. Seba Fowler, Rainbow Elves. 2. Raines Webster, Esper Ephemerate. 3–4. Tyler Nowack, Monster Tron. 3–4. Kora Edwards, Dimir Control. 5–8. Julia Macias, Dimir Control. 5–8. Aiden Rust, Esper Affinity. 5–8. Devin Shaw, Dimir Affinity. 5–8. David Lazich, Mono-Red Rally.">
+    </picture>
+    <p class="poster-credit"><a href="https://sawyerwelden.com/top8graphic/">Top 8 graphic generator</a></p>
   </section>
   <section aria-labelledby="lists-title" id="decklists">
     <header class="section-head"><h2 id="lists-title">Decklists</h2></header>
