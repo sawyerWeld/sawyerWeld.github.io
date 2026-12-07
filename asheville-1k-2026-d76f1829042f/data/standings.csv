@@ -1,0 +1,42 @@
+rank,points,record,opponentMatchWinPercentage,gameWinPercentage,opponentGameWinPercentage,player,deck_id,archetype
+1,15,5-1-0,53.15%,66.67%,52.88%,Julia Macias,D39,Dimir Control
+2,14,4-0-2,64.07%,80.00%,64.15%,Seba Fowler,D33,Rainbow Elves
+3,14,4-0-2,61.06%,88.89%,61.43%,Aiden Rust,D40,Esper Affinity
+4,13,4-1-1,63.15%,72.73%,63.57%,Devin Shaw,D37,Dimir Affinity
+5,13,4-1-1,61.06%,66.67%,63.09%,Tyler Nowack,D35,Monster Tron
+6,13,4-1-1,57.35%,75.00%,58.76%,Raines Webster,D34,Esper Ephemerate
+7,13,4-1-1,53.83%,64.29%,56.79%,David Lazich,D38,Mono-Red Rally
+8,13,4-1-1,44.39%,64.29%,46.66%,Kora Edwards,D36,Dimir Control
+9,12,4-2-0,57.35%,71.43%,54.89%,William Courcelle,D05,Mono-Red Madness
+10,12,4-2-0,53.83%,64.10%,54.31%,Reilly Tanner,D28,Abzan Soul Sisters
+11,12,4-2-0,53.59%,62.50%,52.17%,Jason Whisnant,D31,Mono-Red Madness
+12,12,4-2-0,48.46%,56.25%,52.85%,Aaron Hooper,D12,Walls Spy
+13,12,4-2-0,42.16%,60.00%,46.06%,Rory Klink,D16,Jund Wildfire
+14,10,3-2-1,58.70%,52.38%,58.92%,Miles Loftis,D17,Boros Moxite
+15,10,3-2-1,49.94%,52.78%,51.76%,Josh Roberts,D22,White Weenie
+16,10,3-2-1,42.43%,61.54%,47.53%,Sawyer Welden,D30,Walls Spy
+17,9,3-3-0,61.24%,42.86%,57.76%,Chloe Donoghue,D08,Ruby Storm
+18,9,3-3-0,60.37%,53.33%,57.93%,Travis Duncan,D09,Mono-Red Madness
+19,9,3-3-0,57.30%,50.00%,52.62%,Zack Withers,D32,Grixis Affinity
+20,9,3-3-0,54.67%,50.00%,53.76%,Andrew Rabin,D19,Walls Spy
+21,9,3-3-0,44.33%,46.67%,46.59%,Scott Lashley,,Unknown
+22,7,2-3-1,52.67%,42.22%,52.77%,Brandon Amico,D01,White Weenie
+23,7,2-3-1,52.22%,45.24%,52.53%,Jared Hooper,D13,White Weenie
+24,7,2-3-1,44.52%,45.83%,46.19%,Michael Keohane,D15,Boros Tribe
+25,6,2-3-0,57.64%,45.45%,52.33%,Sean Swanson,D26,Walls Spy
+26,6,2-3-0,55.49%,50.00%,54.98%,Eddie Davenport,D10,Dimir Faeries
+27,6,2-2-0,55.47%,44.44%,57.69%,Alex Humbert,D14,Gruul Monsters
+28,6,2-3-0,54.17%,50.00%,50.92%,Addison Ray,D21,Mono-Blue Terror
+29,6,2-3-0,47.71%,50.00%,48.34%,Zain Nagib,D18,Mono-Red Madness
+30,6,2-3-0,42.16%,38.46%,45.00%,Anthony Sparks,D24,Mono-Red Rally
+31,6,2-4-0,41.93%,42.86%,42.01%,Luke Sineath,D23,Elves
+32,6,2-4-0,38.04%,33.33%,42.45%,Neil Storey,D25,Jund Wildfire
+33,5,1-3-2,51.74%,42.86%,49.75%,Scott Curley,D06,Jeskai Ephemerate
+34,4,1-3-1,56.67%,36.36%,55.47%,Harrison Unthank,D29,Boros Bully
+35,3,1-3-0,54.08%,40.00%,51.57%,Kenneth Delia,D07,Dimir Affinity Ninjas
+36,3,1-5-0,49.44%,33.00%,56.46%,Noah Bowman,D03,Mono-Red Rally
+37,3,1-3-0,48.89%,41.67%,45.34%,Austin Swatzell,D27,Monster Tron
+38,3,1-4-0,48.76%,33.00%,47.63%,Robin Barone,D02,White Weenie
+39,2,0-3-2,40.09%,33.00%,46.65%,Sam Hogan,D11,Esper Affinity
+40,0,0-4-0,44.72%,33.00%,51.39%,Devin Collins,D04,Rakdos Madness
+41,0,0-3-0,38.78%,33.00%,41.11%,Wyatt Ramsey,D20,Mono-Red Rally

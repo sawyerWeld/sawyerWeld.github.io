@@ -1,0 +1,96 @@
+archetype_a,archetype_b,mirror,matches,w,l,d,half_draw_win_pct,decisive_win_pct
+Abzan Soul Sisters,Dimir Affinity Ninjas,False,1,1,0,0,100.0,100.0
+Abzan Soul Sisters,Dimir Control,False,1,0,1,0,0.0,0.0
+Abzan Soul Sisters,Gruul Monsters,False,1,1,0,0,100.0,100.0
+Abzan Soul Sisters,Mono-Blue Terror,False,1,1,0,0,100.0,100.0
+Abzan Soul Sisters,Mono-Red Madness,False,2,1,1,0,50.0,50.0
+Boros Bully,Dimir Control,False,1,0,0,1,50.0,
+Boros Bully,Esper Ephemerate,False,1,0,1,0,0.0,0.0
+Boros Bully,Jund Wildfire,False,1,1,0,0,100.0,100.0
+Boros Bully,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Boros Bully,White Weenie,False,1,0,1,0,0.0,0.0
+Boros Moxite,Dimir Control,False,2,1,1,0,50.0,50.0
+Boros Moxite,Dimir Faeries,False,1,1,0,0,100.0,100.0
+Boros Moxite,Esper Affinity,False,1,0,1,0,0.0,0.0
+Boros Moxite,Mono-Red Rally,False,1,1,0,0,100.0,100.0
+Boros Moxite,White Weenie,False,1,0,0,1,50.0,
+Boros Tribe,Esper Affinity,False,1,0,0,1,50.0,
+Boros Tribe,Esper Ephemerate,False,1,0,1,0,0.0,0.0
+Boros Tribe,Jund Wildfire,False,1,1,0,0,100.0,100.0
+Boros Tribe,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Boros Tribe,Rakdos Madness,False,1,1,0,0,100.0,100.0
+Boros Tribe,White Weenie,False,1,0,1,0,0.0,0.0
+Dimir Affinity,Esper Ephemerate,False,1,0,1,0,0.0,0.0
+Dimir Affinity,Mono-Red Madness,False,1,1,0,0,100.0,100.0
+Dimir Affinity,Monster Tron,False,2,1,1,0,50.0,50.0
+Dimir Affinity,Rainbow Elves,False,1,0,0,1,50.0,
+Dimir Affinity,Ruby Storm,False,1,1,0,0,100.0,100.0
+Dimir Affinity,Walls Spy,False,1,1,0,0,100.0,100.0
+Dimir Affinity Ninjas,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Dimir Affinity Ninjas,Mono-Red Rally,False,1,1,0,0,100.0,100.0
+Dimir Affinity Ninjas,Unknown,False,1,0,1,0,0.0,0.0
+Dimir Control,Dimir Control,True,1,,,0,,
+Dimir Control,Elves,False,1,1,0,0,100.0,100.0
+Dimir Control,Esper Ephemerate,False,1,0,1,0,0.0,0.0
+Dimir Control,Mono-Red Madness,False,3,3,0,0,100.0,100.0
+Dimir Control,Ruby Storm,False,1,0,1,0,0.0,0.0
+Dimir Control,Walls Spy,False,1,1,0,0,100.0,100.0
+Dimir Control,White Weenie,False,2,2,0,0,100.0,100.0
+Dimir Faeries,Esper Affinity,False,1,1,0,0,100.0,100.0
+Dimir Faeries,Mono-Red Rally,False,1,0,1,0,0.0,0.0
+Dimir Faeries,Rainbow Elves,False,1,0,1,0,0.0,0.0
+Dimir Faeries,White Weenie,False,1,1,0,0,100.0,100.0
+Elves,Jund Wildfire,False,1,0,1,0,0.0,0.0
+Elves,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Elves,Mono-Red Rally,False,2,1,1,0,50.0,50.0
+Elves,Rakdos Madness,False,1,1,0,0,100.0,100.0
+Esper Affinity,Esper Ephemerate,False,2,1,1,0,50.0,50.0
+Esper Affinity,Jeskai Ephemerate,False,1,0,0,1,50.0,
+Esper Affinity,Mono-Red Rally,False,1,1,0,0,100.0,100.0
+Esper Affinity,Monster Tron,False,1,0,0,1,50.0,
+Esper Affinity,Rainbow Elves,False,1,0,0,1,50.0,
+Esper Affinity,Walls Spy,False,2,1,1,0,50.0,50.0
+Esper Affinity,White Weenie,False,1,0,1,0,0.0,0.0
+Esper Ephemerate,Gruul Monsters,False,1,1,0,0,100.0,100.0
+Esper Ephemerate,Mono-Red Rally,False,1,0,0,1,50.0,
+Esper Ephemerate,Rainbow Elves,False,1,0,1,0,0.0,0.0
+Grixis Affinity,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Grixis Affinity,Mono-Red Rally,False,3,2,1,0,66.67,66.67
+Grixis Affinity,Monster Tron,False,1,0,1,0,0.0,0.0
+Grixis Affinity,Walls Spy,False,1,1,0,0,100.0,100.0
+Gruul Monsters,Monster Tron,False,1,1,0,0,100.0,100.0
+Gruul Monsters,Walls Spy,False,1,1,0,0,100.0,100.0
+Jeskai Ephemerate,Jund Wildfire,False,1,0,1,0,0.0,0.0
+Jeskai Ephemerate,Mono-Red Rally,False,1,0,1,0,0.0,0.0
+Jeskai Ephemerate,Unknown,False,1,0,1,0,0.0,0.0
+Jeskai Ephemerate,Walls Spy,False,1,0,0,1,50.0,
+Jeskai Ephemerate,White Weenie,False,1,1,0,0,100.0,100.0
+Jund Wildfire,Mono-Blue Terror,False,1,0,1,0,0.0,0.0
+Jund Wildfire,Mono-Red Madness,False,1,0,1,0,0.0,0.0
+Jund Wildfire,Mono-Red Rally,False,1,1,0,0,100.0,100.0
+Jund Wildfire,Unknown,False,2,1,1,0,50.0,50.0
+Jund Wildfire,White Weenie,False,2,1,1,0,50.0,50.0
+Mono-Blue Terror,Walls Spy,False,2,0,2,0,0.0,0.0
+Mono-Red Madness,Mono-Red Madness,True,2,,,0,,
+Mono-Red Madness,Mono-Red Rally,False,1,0,1,0,0.0,0.0
+Mono-Red Madness,Monster Tron,False,2,0,2,0,0.0,0.0
+Mono-Red Madness,Rakdos Madness,False,1,1,0,0,100.0,100.0
+Mono-Red Madness,Ruby Storm,False,1,1,0,0,100.0,100.0
+Mono-Red Madness,Unknown,False,1,1,0,0,100.0,100.0
+Mono-Red Madness,Walls Spy,False,1,1,0,0,100.0,100.0
+Mono-Red Rally,Monster Tron,False,1,1,0,0,100.0,100.0
+Mono-Red Rally,Rainbow Elves,False,2,0,2,0,0.0,0.0
+Mono-Red Rally,Ruby Storm,False,2,1,1,0,50.0,50.0
+Mono-Red Rally,Walls Spy,False,2,0,2,0,0.0,0.0
+Mono-Red Rally,White Weenie,False,1,0,1,0,0.0,0.0
+Monster Tron,Rainbow Elves,False,1,0,1,0,0.0,0.0
+Monster Tron,Walls Spy,False,1,0,1,0,0.0,0.0
+Monster Tron,White Weenie,False,2,2,0,0,100.0,100.0
+Rainbow Elves,Walls Spy,False,1,1,0,0,100.0,100.0
+Rainbow Elves,White Weenie,False,1,1,0,0,100.0,100.0
+Rakdos Madness,Walls Spy,False,1,0,1,0,0.0,0.0
+Ruby Storm,White Weenie,False,1,1,0,0,100.0,100.0
+Unknown,Walls Spy,False,1,0,1,0,0.0,0.0
+Walls Spy,Walls Spy,True,2,,,0,,
+Walls Spy,White Weenie,False,2,1,1,0,50.0,50.0
+White Weenie,White Weenie,True,3,,,1,,

@@ -1,0 +1,20 @@
+deck_id,field,source_value,review_value,reason
+D03,archetype,Mono Red Rally,Mono-Red Rally,Report archetype naming convention
+D05,archetype,Mono Red Madness,Mono-Red Madness,Report archetype naming convention
+D07,player,Kenneth Della,Kenneth Delia,Last-name box reads Delia. The December 2 Gamers’ Haunt roster independently lists Ken Delia. Five Islands remain after the handwritten change. The crossed-out main-deck line is excluded.
+D09,archetype,Mono Red Madness,Mono-Red Madness,Report archetype naming convention
+D13,archetype,White Weenie (Lumo),White Weenie,Report archetype naming convention
+D14,player,Alex [surname cropped],Alex Humbert,Only Alex in the roster and on paper. H surname box and visible middle letters agree with Humbert.
+D18,archetype,Mono Red Madness,Mono-Red Madness,Report archetype naming convention
+D20,archetype,Mono Red Rally,Mono-Red Rally,Report archetype naming convention
+D21,archetype,Mono Blue Terror,Mono-Blue Terror,Report archetype naming convention
+D21,mainboard,Delver of Secrets,Delver of Secrets // Insectile Aberration,Canonical two-face name
+D24,archetype,Mono Red Rally,Mono-Red Rally,Report archetype naming convention
+D31,archetype,Mono Red Madness,Mono-Red Madness,Report archetype naming convention
+D36,archetype,Dimir Strix,Dimir Control,Report archetype naming convention
+D38,archetype,Mono Red Rally,Mono-Red Rally,Report archetype naming convention
+D39,archetype,Dimir Strix,Dimir Control,Report archetype naming convention
+D34,Swiss seed,5,6,Certified round-six standings supersede the seed inferred from bracket position.
+D35,Swiss seed,6,5,Certified round-six standings supersede the seed inferred from bracket position.
+D37,Swiss seed,3,4,Certified round-six standings supersede the seed inferred from bracket position.
+D40,Swiss seed,4,3,Certified round-six standings supersede the seed inferred from bracket position.

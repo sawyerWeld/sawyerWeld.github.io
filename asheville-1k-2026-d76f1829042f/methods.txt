@@ -1,0 +1,9 @@
+Gamers’ Haunt Pauper $1K — Asheville, December 5, 2026
+
+Attendance and results come from the six certified Swiss rounds in Wizards EventLink. All 41 records and point totals reconcile round by round. The paper bracket records seven playoff winners. EventLink also recorded game scores in the four quarterfinals, which were left uncertified.
+
+Forty photographed lists match 40 entrants. All eight playoff lists are present. Scott Lashley’s deck is unknown. Field shares use 41 players. Card prevalence uses the 40 available lists.
+
+The Top 32 and Top 16 columns use final Swiss rank. The Top 8 column uses the actual cut. Survival counts players with a result each round who could still reach the eighth seed’s 13 points. Head-to-head match rates exclude byes. Draws count as half a win in the main rate. The decided-match rate excludes draws. Mirror matches contribute one outcome per pilot.
+
+The main-deck and sideboard counts were checked against the paper registrations. The submission ZIPs include an MTGTop8 and a Deckstats version of each list.
