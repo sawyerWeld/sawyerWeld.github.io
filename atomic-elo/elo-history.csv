@@ -497,3 +497,43 @@ eventDate,eventId,round,table,player,opponent,result,ratingBefore,expectedScore,
 2026-11-27,12028177,3,1,Miles L,Juno S,Win,1198.8,0.545,+14.6,1213.4
 2026-11-27,12028177,3,2,Corey S,Zack W,Loss,1138.8,0.341,-10.9,1127.8
 2026-11-27,12028177,3,2,Zack W,Corey S,Win,1252.9,0.659,+10.9,1263.8
+2026-12-04,12206350,1,1,Brian V,Player-id-e4tpjtntorg6lc3dohdhchqqty,Win,1224.8,0.536,+14.9,1239.6
+2026-12-04,12206350,1,1,Player-id-e4tpjtntorg6lc3dohdhchqqty,Brian V,Loss,1200.0,0.464,-14.9,1185.1
+2026-12-04,12206350,1,2,Sagar M,Zak J,Draw,1200.0,0.661,-5.1,1194.9
+2026-12-04,12206350,1,2,Zak J,Sagar M,Draw,1084.1,0.339,+5.1,1089.2
+2026-12-04,12206350,1,3,Brian F,Nicholas P,Win,1240.0,0.614,+12.3,1252.3
+2026-12-04,12206350,1,3,Nicholas P,Brian F,Loss,1159.1,0.386,-12.3,1146.8
+2026-12-04,12206350,1,4,Jack S,Player-id-evyagfbavfable3wvbwurvlmfy,Win,1208.7,0.512,+15.6,1224.3
+2026-12-04,12206350,1,4,Player-id-evyagfbavfable3wvbwurvlmfy,Jack S,Loss,1200.0,0.488,-15.6,1184.4
+2026-12-04,12206350,1,5,David E,Sam H,Win,1123.6,0.242,+24.2,1147.9
+2026-12-04,12206350,1,5,Sam H,David E,Loss,1321.6,0.758,-24.2,1297.4
+2026-12-04,12206350,2,1,Jack S,Stewart E,Win,1224.3,0.535,+14.9,1239.1
+2026-12-04,12206350,2,1,Stewart E,Jack S,Loss,1200.0,0.465,-14.9,1185.1
+2026-12-04,12206350,2,2,Brian F,Brian V,Loss,1252.3,0.518,-16.6,1235.7
+2026-12-04,12206350,2,2,Brian V,Brian F,Win,1239.6,0.482,+16.6,1256.2
+2026-12-04,12206350,2,3,David E,Zak J,Win,1147.9,0.584,+13.3,1161.2
+2026-12-04,12206350,2,3,Zak J,David E,Loss,1089.2,0.416,-13.3,1075.9
+2026-12-04,12206350,2,4,Nicholas P,Sagar M,Loss,1146.8,0.431,-13.8,1133.0
+2026-12-04,12206350,2,4,Sagar M,Nicholas P,Win,1194.9,0.569,+13.8,1208.7
+2026-12-04,12206350,2,5,Player-id-e4tpjtntorg6lc3dohdhchqqty,Player-id-evyagfbavfable3wvbwurvlmfy,Loss,1185.1,0.501,-16.0,1169.1
+2026-12-04,12206350,2,5,Player-id-evyagfbavfable3wvbwurvlmfy,Player-id-e4tpjtntorg6lc3dohdhchqqty,Win,1184.4,0.499,+16.0,1200.4
+2026-12-04,12206350,3,1,Brian V,Jack S,Win,1256.2,0.525,+15.2,1271.4
+2026-12-04,12206350,3,1,Jack S,Brian V,Loss,1239.1,0.475,-15.2,1223.9
+2026-12-04,12206350,3,2,David E,Sagar M,Win,1161.2,0.432,+18.2,1179.4
+2026-12-04,12206350,3,2,Sagar M,David E,Loss,1208.7,0.568,-18.2,1190.5
+2026-12-04,12206350,3,3,Sam H,Stewart E,Draw,1297.4,0.656,-5.0,1292.4
+2026-12-04,12206350,3,3,Stewart E,Sam H,Draw,1185.1,0.344,+5.0,1190.1
+2026-12-04,12206350,3,4,Brian F,Player-id-evyagfbavfable3wvbwurvlmfy,Win,1235.7,0.551,+14.4,1250.1
+2026-12-04,12206350,3,4,Player-id-evyagfbavfable3wvbwurvlmfy,Brian F,Loss,1200.4,0.449,-14.4,1186.1
+2026-12-04,12206350,3,5,Player-id-e4tpjtntorg6lc3dohdhchqqty,Zak J,Loss,1169.1,0.631,-20.2,1148.9
+2026-12-04,12206350,3,5,Zak J,Player-id-e4tpjtntorg6lc3dohdhchqqty,Win,1075.9,0.369,+20.2,1096.1
+2026-12-04,12206350,4,1,David E,Jack S,Draw,1179.4,0.436,+2.0,1181.4
+2026-12-04,12206350,4,1,Jack S,David E,Draw,1223.9,0.564,-2.0,1221.9
+2026-12-04,12206350,4,2,Brian F,Sam H,Loss,1250.1,0.440,-14.1,1236.1
+2026-12-04,12206350,4,2,Sam H,Brian F,Win,1292.4,0.560,+14.1,1306.4
+2026-12-04,12206350,4,3,Sagar M,Stewart E,Win,1190.5,0.501,+16.0,1206.5
+2026-12-04,12206350,4,3,Stewart E,Sagar M,Loss,1190.1,0.499,-16.0,1174.1
+2026-12-04,12206350,4,4,Player-id-evyagfbavfable3wvbwurvlmfy,Zak J,Loss,1186.1,0.627,-20.1,1166.0
+2026-12-04,12206350,4,4,Zak J,Player-id-evyagfbavfable3wvbwurvlmfy,Win,1096.1,0.373,+20.1,1116.1
+2026-12-04,12206350,4,5,Nicholas P,Player-id-e4tpjtntorg6lc3dohdhchqqty,Win,1133.0,0.477,+16.7,1149.7
+2026-12-04,12206350,4,5,Player-id-e4tpjtntorg6lc3dohdhchqqty,Nicholas P,Loss,1148.9,0.523,-16.7,1132.2
