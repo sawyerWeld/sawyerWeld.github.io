@@ -1,32 +1,42 @@
 {
-  "updated_at": "2026-12-08T20:31:31Z",
+  "updated_at": "2026-12-09T05:52:21Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-07T20:31:31Z",
-      "end_utc_exclusive": "2026-12-08T20:31:31Z",
-      "page_views": 8,
-      "visits": 5,
+      "start_utc": "2026-12-08T05:52:21Z",
+      "end_utc_exclusive": "2026-12-09T05:52:21Z",
+      "page_views": 21,
+      "visits": 6,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/asheville-1k-2026-d76f1829042f/",
+          "path": "/season-standings/",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
+          "path": "/ppl/",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
+          "path": "/ppl/player.html",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
+          "path": "/ppl/metagame.html",
+          "page_views": 3,
+          "sample_interval": 1
+        },
+        {
+          "path": "/combined-elo/",
           "page_views": 2,
           "sample_interval": 1
         },
         {
           "path": "/paupergeddon2026/paupergeddon-slope.html",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/ppl/metagame.html",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/ppl/",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -49,10 +59,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-01T20:31:31Z",
-      "end_utc_exclusive": "2026-12-08T20:31:31Z",
-      "page_views": 108,
-      "visits": 74,
+      "start_utc": "2026-12-02T05:52:21Z",
+      "end_utc_exclusive": "2026-12-09T05:52:21Z",
+      "page_views": 116,
+      "visits": 70,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -67,13 +77,13 @@
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
-          "page_views": 12,
+          "path": "/top8graphic/",
+          "page_views": 10,
           "sample_interval": 1
         },
         {
-          "path": "/top8graphic/",
-          "page_views": 10,
+          "path": "/card-foil/",
+          "page_views": 8,
           "sample_interval": 1
         },
         {
@@ -92,8 +102,13 @@
           "sample_interval": 1
         },
         {
-          "path": "/Tronclock/",
+          "path": "/combined-elo/",
           "page_views": 6,
+          "sample_interval": 1
+        },
+        {
+          "path": "/season-standings/",
+          "page_views": 5,
           "sample_interval": 1
         },
         {
@@ -102,7 +117,17 @@
           "sample_interval": 1
         },
         {
-          "path": "/combined-elo/",
+          "path": "/ppl/",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
+          "path": "/Tronclock/",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
+          "path": "/ppl/player.html",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -112,8 +137,8 @@
           "sample_interval": 1
         },
         {
-          "path": "/paupergenesis2026/survivorship/",
-          "page_views": 2,
+          "path": "/ppl/metagame.html",
+          "page_views": 3,
           "sample_interval": 1
         },
         {
@@ -122,27 +147,17 @@
           "sample_interval": 1
         },
         {
+          "path": "/paupergenesis2026/survivorship/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
           "path": "/spanishpauper2026/",
           "page_views": 1,
           "sample_interval": 1
         },
         {
-          "path": "/ppl/metagame.html",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/season-standings/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
           "path": "/mana-counter/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/ppl/",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -165,10 +180,10 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-08T20:31:31Z",
-      "end_utc_exclusive": "2026-12-08T20:31:31Z",
-      "page_views": 210,
-      "visits": 110,
+      "start_utc": "2026-11-09T05:52:21Z",
+      "end_utc_exclusive": "2026-12-09T05:52:21Z",
+      "page_views": 230,
+      "visits": 120,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
@@ -218,12 +233,22 @@
           "sample_interval": 10
         },
         {
+          "path": "/ppl/",
+          "page_views": 10,
+          "sample_interval": 10
+        },
+        {
           "path": "/",
           "page_views": 10,
           "sample_interval": 10
         },
         {
           "path": "/Tronclock/",
+          "page_views": 10,
+          "sample_interval": 10
+        },
+        {
+          "path": "/ppl/player.html",
           "page_views": 10,
           "sample_interval": 10
         },
