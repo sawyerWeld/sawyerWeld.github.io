@@ -1,37 +1,32 @@
 {
-  "updated_at": "2026-12-10T09:44:41Z",
+  "updated_at": "2026-12-11T03:34:32Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-09T09:44:41Z",
-      "end_utc_exclusive": "2026-12-10T09:44:41Z",
-      "page_views": 10,
-      "visits": 6,
+      "start_utc": "2026-12-10T03:34:32Z",
+      "end_utc_exclusive": "2026-12-11T03:34:32Z",
+      "page_views": 6,
+      "visits": 5,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/mana-counter/",
+          "path": "/ukpaupernationals2026/",
           "page_views": 3,
           "sample_interval": 1
         },
         {
           "path": "/top8graphic/",
-          "page_views": 2,
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
+          "path": "/mana-counter/",
+          "page_views": 1,
           "sample_interval": 1
         },
         {
           "path": "/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/pauper/",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergenesis2026/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -39,10 +34,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-03T09:44:41Z",
-      "end_utc_exclusive": "2026-12-10T09:44:41Z",
-      "page_views": 118,
-      "visits": 68,
+      "start_utc": "2026-12-04T03:34:32Z",
+      "end_utc_exclusive": "2026-12-11T03:34:32Z",
+      "page_views": 121,
+      "visits": 70,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -52,13 +47,13 @@
           "sample_interval": 1
         },
         {
-          "path": "/pauper/",
+          "path": "/top8graphic/",
           "page_views": 13,
           "sample_interval": 1
         },
         {
-          "path": "/top8graphic/",
-          "page_views": 12,
+          "path": "/pauper/",
+          "page_views": 13,
           "sample_interval": 1
         },
         {
@@ -87,22 +82,22 @@
           "sample_interval": 1
         },
         {
+          "path": "/mana-counter/",
+          "page_views": 5,
+          "sample_interval": 1
+        },
+        {
           "path": "/",
           "page_views": 5,
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
-          "page_views": 5,
-          "sample_interval": 1
-        },
-        {
-          "path": "/mana-counter/",
+          "path": "/ppl/",
           "page_views": 4,
           "sample_interval": 1
         },
         {
-          "path": "/ppl/",
+          "path": "/ukpaupernationals2026/",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -112,17 +107,22 @@
           "sample_interval": 1
         },
         {
+          "path": "/card-foil/",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
           "path": "/ppl/player.html",
           "page_views": 4,
           "sample_interval": 1
         },
         {
-          "path": "/paupergenesis2026/",
-          "page_views": 4,
+          "path": "/ppl/metagame.html",
+          "page_views": 3,
           "sample_interval": 1
         },
         {
-          "path": "/ppl/metagame.html",
+          "path": "/paupergenesis2026/",
           "page_views": 3,
           "sample_interval": 1
         },
@@ -142,11 +142,6 @@
           "sample_interval": 1
         },
         {
-          "path": "/ukpaupernationals2026/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
           "path": "/combo-workbench/",
           "page_views": 1,
           "sample_interval": 1
@@ -160,8 +155,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-10T09:44:41Z",
-      "end_utc_exclusive": "2026-12-10T09:44:41Z",
+      "start_utc": "2026-11-11T03:34:32Z",
+      "end_utc_exclusive": "2026-12-11T03:34:32Z",
       "page_views": 260,
       "visits": 150,
       "sample_interval": 10,
