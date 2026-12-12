@@ -361,6 +361,15 @@
       "roundsPlayed": 3,
       "players": 6,
       "provisional": false
+    },
+    {
+      "id": "12295609",
+      "storeId": "15582",
+      "date": "2026-12-11",
+      "title": "Friday Night Magic Pauper at Dragon's Hoard",
+      "roundsPlayed": 3,
+      "players": 10,
+      "provisional": false
     }
   ],
   "standings": [
@@ -368,20 +377,20 @@
       "rank": 1,
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "name": "David N",
-      "points": 76,
-      "eventsPlayed": 9,
+      "points": 82,
+      "eventsPlayed": 10,
       "storeIds": [
         "15582",
         "7679"
       ],
-      "wins": 25,
-      "losses": 2,
+      "wins": 27,
+      "losses": 3,
       "draws": 0,
-      "record": "25-2-0",
+      "record": "27-3-0",
       "trophyCount": 8,
-      "matchWinPercentage": 0.9259259259259259,
-      "opponentMatchWinPercentage": 0.52503663003663,
-      "eventPoints": 75,
+      "matchWinPercentage": 0.9,
+      "opponentMatchWinPercentage": 0.5206229785540131,
+      "eventPoints": 81,
       "countedEventIds": [
         "11337473",
         "11337474",
@@ -391,6 +400,7 @@
         "12010616",
         "12028176",
         "12010619",
+        "12295609",
         "11410496"
       ],
       "storeBonusPoints": 1,
@@ -505,7 +515,7 @@
       "record": "19-10-1",
       "trophyCount": 2,
       "matchWinPercentage": 0.6444444444444445,
-      "opponentMatchWinPercentage": 0.5482519784742007,
+      "opponentMatchWinPercentage": 0.5473877809433365,
       "eventPoints": 58,
       "countedEventIds": [
         "11783557",
@@ -568,7 +578,7 @@
       "record": "17-13-0",
       "trophyCount": 1,
       "matchWinPercentage": 0.5666666666666667,
-      "opponentMatchWinPercentage": 0.5042446581196581,
+      "opponentMatchWinPercentage": 0.5066256105006105,
       "eventPoints": 51,
       "countedEventIds": [
         "11783556",
@@ -823,6 +833,68 @@
     },
     {
       "rank": 9,
+      "playerId": "867d6d68-ab09-48f0-8d43-efc44115c731",
+      "name": "Luke S",
+      "points": 45,
+      "eventsPlayed": 11,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 15,
+      "losses": 18,
+      "draws": 0,
+      "record": "15-18-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.45454545454545453,
+      "opponentMatchWinPercentage": 0.6207195767195767,
+      "eventPoints": 45,
+      "countedEventIds": [
+        "11337473",
+        "11410496",
+        "12010615",
+        "12010616",
+        "12010619",
+        "11337474",
+        "12010611",
+        "12010612",
+        "12010614",
+        "12295609"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-09",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-10",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-11",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 10,
       "playerId": "ee27f91a-c27c-4573-8b71-afe1b46bfbcc",
       "name": "Seba F",
       "points": 45,
@@ -883,7 +955,59 @@
       "qualified": null
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "playerId": "f3012b80-6e28-49f8-8f99-642ac258434a",
+      "name": "Dorian S",
+      "points": 45,
+      "eventsPlayed": 7,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 15,
+      "losses": 6,
+      "draws": 0,
+      "record": "15-6-0",
+      "trophyCount": 3,
+      "matchWinPercentage": 0.7142857142857143,
+      "opponentMatchWinPercentage": 0.5176259190544905,
+      "eventPoints": 45,
+      "countedEventIds": [
+        "12010611",
+        "12010615",
+        "12010617",
+        "11337476",
+        "12010612",
+        "12295609",
+        "12010614"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-10",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-11",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 12,
       "playerId": "dd3b1b74-6fdc-42a5-8e5a-2bde394e6661",
       "name": "Brian V",
       "points": 43,
@@ -943,69 +1067,7 @@
       "qualified": null
     },
     {
-      "rank": 11,
-      "playerId": "867d6d68-ab09-48f0-8d43-efc44115c731",
-      "name": "Luke S",
-      "points": 42,
-      "eventsPlayed": 10,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 14,
-      "losses": 16,
-      "draws": 0,
-      "record": "14-16-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.4666666666666667,
-      "opponentMatchWinPercentage": 0.6258142269253381,
-      "eventPoints": 42,
-      "countedEventIds": [
-        "11337473",
-        "11410496",
-        "12010615",
-        "12010616",
-        "12010619",
-        "11337474",
-        "12010611",
-        "12010612",
-        "12010614",
-        "12010617"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-09",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-10",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-11",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-12",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "playerId": "ad54aa5d-38dc-498b-8052-874bdb6ce4de",
       "name": "Miles L",
       "points": 39,
@@ -1067,7 +1129,7 @@
       "qualified": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "playerId": "fe0b9369-9bf2-431d-aff5-c2158ea60c31",
       "name": "William C",
       "points": 39,
@@ -1123,50 +1185,6 @@
           "month": "2026-12",
           "storeIds": [
             "6696"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 14,
-      "playerId": "f3012b80-6e28-49f8-8f99-642ac258434a",
-      "name": "Dorian S",
-      "points": 39,
-      "eventsPlayed": 6,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 13,
-      "losses": 5,
-      "draws": 0,
-      "record": "13-5-0",
-      "trophyCount": 3,
-      "matchWinPercentage": 0.7222222222222222,
-      "opponentMatchWinPercentage": 0.5021340388007055,
-      "eventPoints": 39,
-      "countedEventIds": [
-        "12010611",
-        "12010615",
-        "12010617",
-        "11337476",
-        "12010612",
-        "12010614"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-10",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-11",
-          "storeIds": [
-            "15582"
           ],
           "points": 0
         }
@@ -1276,6 +1294,66 @@
     },
     {
       "rank": 17,
+      "playerId": "7007a9af-9059-4888-a215-cf85430be1f1",
+      "name": "Brett A",
+      "points": 36,
+      "eventsPlayed": 8,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 12,
+      "losses": 12,
+      "draws": 0,
+      "record": "12-12-0",
+      "trophyCount": 2,
+      "matchWinPercentage": 0.5,
+      "opponentMatchWinPercentage": 0.5529456906729634,
+      "eventPoints": 36,
+      "countedEventIds": [
+        "11410496",
+        "12295609",
+        "11337476",
+        "11337473",
+        "11337474",
+        "12010615",
+        "12010618",
+        "12010612"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-09",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-10",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-11",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 18,
       "playerId": "07cd4a93-055d-4e37-a845-822f5481a067",
       "name": "Eser G",
       "points": 36,
@@ -1289,7 +1367,7 @@
       "record": "12-9-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.5714285714285714,
-      "opponentMatchWinPercentage": 0.5900907029478458,
+      "opponentMatchWinPercentage": 0.5842774685631829,
       "eventPoints": 36,
       "countedEventIds": [
         "11337473",
@@ -1334,7 +1412,7 @@
       "qualified": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "playerId": "052de426-06dc-457e-bb7a-bdf05e0f3b0b",
       "name": "Scott L",
       "points": 36,
@@ -1385,7 +1463,7 @@
       "qualified": null
     },
     {
-      "rank": 19,
+      "rank": 20,
       "playerId": "060340b0-55c1-4db8-a312-29cb7f8df00f",
       "name": "Erik H",
       "points": 35,
@@ -1436,7 +1514,58 @@
       "qualified": null
     },
     {
-      "rank": 20,
+      "rank": 21,
+      "playerId": "58fd6acb-05c6-4177-b878-e27cce372aef",
+      "name": "Julius F",
+      "points": 33,
+      "eventsPlayed": 6,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 11,
+      "losses": 7,
+      "draws": 0,
+      "record": "11-7-0",
+      "trophyCount": 1,
+      "matchWinPercentage": 0.6111111111111112,
+      "opponentMatchWinPercentage": 0.5778983108394873,
+      "eventPoints": 33,
+      "countedEventIds": [
+        "12010612",
+        "12010611",
+        "12010617",
+        "12295609",
+        "11410496",
+        "12010614"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-10",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-11",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 22,
       "playerId": "b2654903-11d0-497e-b3de-90849fbeeb76",
       "name": "Will A",
       "points": 31,
@@ -1487,7 +1616,7 @@
       "qualified": null
     },
     {
-      "rank": 21,
+      "rank": 23,
       "playerId": "921c69a5-6bac-4c3f-b696-e36fce0a9c9e",
       "name": "David L",
       "points": 30,
@@ -1538,7 +1667,7 @@
       "qualified": null
     },
     {
-      "rank": 22,
+      "rank": 24,
       "playerId": "a2f54841-e0ff-4d2d-9c5e-ff3e4e1812fd",
       "name": "Brian F",
       "points": 30,
@@ -1595,7 +1724,7 @@
       "qualified": null
     },
     {
-      "rank": 23,
+      "rank": 25,
       "playerId": "c07b66f8-bd7b-44c9-b4a4-648257675561",
       "name": "Jarrod K",
       "points": 30,
@@ -1609,7 +1738,7 @@
       "record": "10-5-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.6666666666666666,
-      "opponentMatchWinPercentage": 0.542989417989418,
+      "opponentMatchWinPercentage": 0.5446145124716554,
       "eventPoints": 30,
       "countedEventIds": [
         "11337473",
@@ -1645,7 +1774,7 @@
       "qualified": null
     },
     {
-      "rank": 24,
+      "rank": 26,
       "playerId": "4a20e193-d96b-47d7-b08b-424622c321a7",
       "name": "Nate B",
       "points": 30,
@@ -1688,59 +1817,7 @@
       "qualified": null
     },
     {
-      "rank": 25,
-      "playerId": "7007a9af-9059-4888-a215-cf85430be1f1",
-      "name": "Brett A",
-      "points": 27,
-      "eventsPlayed": 7,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 9,
-      "losses": 12,
-      "draws": 0,
-      "record": "9-12-0",
-      "trophyCount": 1,
-      "matchWinPercentage": 0.42857142857142855,
-      "opponentMatchWinPercentage": 0.5273266499582289,
-      "eventPoints": 27,
-      "countedEventIds": [
-        "11410496",
-        "11337476",
-        "11337473",
-        "11337474",
-        "12010615",
-        "12010618",
-        "12010612"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-09",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-10",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-11",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 26,
+      "rank": 27,
       "playerId": "be08d4bb-c3c7-43e3-ae40-4f6d66b8835f",
       "name": "Jack S",
       "points": 27,
@@ -1754,7 +1831,7 @@
       "record": "9-9-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.5,
-      "opponentMatchWinPercentage": 0.5589014192254933,
+      "opponentMatchWinPercentage": 0.5574610900073863,
       "eventPoints": 27,
       "countedEventIds": [
         "11783556",
@@ -1791,9 +1868,9 @@
       "qualified": null
     },
     {
-      "rank": 27,
-      "playerId": "58fd6acb-05c6-4177-b878-e27cce372aef",
-      "name": "Julius F",
+      "rank": 28,
+      "playerId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e",
+      "name": "Olivier L",
       "points": 27,
       "eventsPlayed": 5,
       "storeIds": [
@@ -1805,14 +1882,70 @@
       "record": "9-6-0",
       "trophyCount": 1,
       "matchWinPercentage": 0.6,
-      "opponentMatchWinPercentage": 0.5981254724111867,
+      "opponentMatchWinPercentage": 0.536741908884766,
       "eventPoints": 27,
       "countedEventIds": [
-        "12010612",
-        "12010611",
-        "12010617",
-        "11410496",
-        "12010614"
+        "11337473",
+        "11337474",
+        "12010614",
+        "12010616",
+        "12295609"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-09",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-10",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-11",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 29,
+      "playerId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d",
+      "name": "Josh S",
+      "points": 27,
+      "eventsPlayed": 4,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 9,
+      "losses": 3,
+      "draws": 0,
+      "record": "9-3-0",
+      "trophyCount": 1,
+      "matchWinPercentage": 0.75,
+      "opponentMatchWinPercentage": 0.4963047138047138,
+      "eventPoints": 27,
+      "countedEventIds": [
+        "12010618",
+        "12010614",
+        "12010619",
+        "12295609"
       ],
       "storeBonusPoints": 0,
       "storeBonuses": [
@@ -1829,12 +1962,19 @@
             "15582"
           ],
           "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
         }
       ],
       "qualified": null
     },
     {
-      "rank": 28,
+      "rank": 30,
       "playerId": "d3f416c4-e638-4c2d-9e92-7fd4ecd8de17",
       "name": "Neil S",
       "points": 26,
@@ -1885,7 +2025,7 @@
       "qualified": null
     },
     {
-      "rank": 29,
+      "rank": 31,
       "playerId": "bde3e5e8-4725-49f7-b705-18080a86d68c",
       "name": "Raines W",
       "points": 25,
@@ -1927,71 +2067,22 @@
       "qualified": null
     },
     {
-      "rank": 30,
-      "playerId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e",
-      "name": "Olivier L",
+      "rank": 32,
+      "playerId": "9f2b9aef-9e07-46dd-ad41-48f296b259b8",
+      "name": "Joe R",
       "points": 24,
-      "eventsPlayed": 4,
+      "eventsPlayed": 9,
       "storeIds": [
         "15582"
       ],
       "wins": 8,
-      "losses": 4,
+      "losses": 19,
       "draws": 0,
-      "record": "8-4-0",
-      "trophyCount": 1,
-      "matchWinPercentage": 0.6666666666666666,
-      "opponentMatchWinPercentage": 0.5738047138047138,
-      "eventPoints": 24,
-      "countedEventIds": [
-        "11337473",
-        "11337474",
-        "12010614",
-        "12010616"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-09",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-10",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-11",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 31,
-      "playerId": "9f2b9aef-9e07-46dd-ad41-48f296b259b8",
-      "name": "Joe R",
-      "points": 21,
-      "eventsPlayed": 8,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 7,
-      "losses": 17,
-      "draws": 0,
-      "record": "7-17-0",
+      "record": "8-19-0",
       "trophyCount": 0,
-      "matchWinPercentage": 0.2916666666666667,
-      "opponentMatchWinPercentage": 0.5538739360478491,
-      "eventPoints": 21,
+      "matchWinPercentage": 0.2962962962962963,
+      "opponentMatchWinPercentage": 0.5584121434121434,
+      "eventPoints": 24,
       "countedEventIds": [
         "12010618",
         "11337473",
@@ -1999,6 +2090,7 @@
         "11337476",
         "12010612",
         "11410496",
+        "12295609",
         "12010615",
         "12010619"
       ],
@@ -2036,7 +2128,7 @@
       "qualified": null
     },
     {
-      "rank": 32,
+      "rank": 33,
       "playerId": "0afe2162-133b-4eed-8f9d-f248454cc7c1",
       "name": "Scott C",
       "points": 21,
@@ -2087,7 +2179,7 @@
       "qualified": null
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "868ebded-6f80-4876-8be8-8220c559359c",
       "name": "Connor B",
       "points": 21,
@@ -2121,7 +2213,7 @@
       "qualified": null
     },
     {
-      "rank": 34,
+      "rank": 35,
       "playerId": "3106507a-6a34-45b6-a1e9-7814f3ac1db6",
       "name": "Andrew M",
       "points": 21,
@@ -2135,59 +2227,11 @@
       "record": "7-2-0",
       "trophyCount": 1,
       "matchWinPercentage": 0.7777777777777778,
-      "opponentMatchWinPercentage": 0.5307407407407407,
+      "opponentMatchWinPercentage": 0.5179060445727113,
       "eventPoints": 21,
       "countedEventIds": [
         "12010614",
         "12010617",
-        "12010619"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-10",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-11",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-12",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 35,
-      "playerId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d",
-      "name": "Josh S",
-      "points": 21,
-      "eventsPlayed": 3,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 7,
-      "losses": 2,
-      "draws": 0,
-      "record": "7-2-0",
-      "trophyCount": 1,
-      "matchWinPercentage": 0.7777777777777778,
-      "opponentMatchWinPercentage": 0.5188947677836566,
-      "eventPoints": 21,
-      "countedEventIds": [
-        "12010618",
-        "12010614",
         "12010619"
       ],
       "storeBonusPoints": 0,
@@ -2287,7 +2331,7 @@
       "record": "6-6-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.5,
-      "opponentMatchWinPercentage": 0.4943049543049543,
+      "opponentMatchWinPercentage": 0.49724780270234814,
       "eventPoints": 18,
       "countedEventIds": [
         "11337473",
@@ -2475,7 +2519,7 @@
       "record": "5-7-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.4166666666666667,
-      "opponentMatchWinPercentage": 0.5689947089947089,
+      "opponentMatchWinPercentage": 0.5591866719139447,
       "eventPoints": 15,
       "countedEventIds": [
         "12010616",
@@ -2746,7 +2790,7 @@
       "record": "4-5-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.4444444444444444,
-      "opponentMatchWinPercentage": 0.6163727219282775,
+      "opponentMatchWinPercentage": 0.6161135161135162,
       "eventPoints": 12,
       "countedEventIds": [
         "12010614",
@@ -2842,6 +2886,47 @@
     },
     {
       "rank": 50,
+      "playerId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e",
+      "name": "John D",
+      "points": 12,
+      "eventsPlayed": 3,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 4,
+      "losses": 5,
+      "draws": 0,
+      "record": "4-5-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.4444444444444444,
+      "opponentMatchWinPercentage": 0.5302934102934103,
+      "eventPoints": 12,
+      "countedEventIds": [
+        "12010618",
+        "12010619",
+        "12295609"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-11",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 51,
       "playerId": "7281bb4f-0c91-47ff-9d8e-8136fcbecfdb",
       "name": "Julia M",
       "points": 12,
@@ -2881,7 +2966,7 @@
       "qualified": null
     },
     {
-      "rank": 51,
+      "rank": 52,
       "playerId": "9623f7ab-3b2c-4394-80b0-32982a3e85a9",
       "name": "Wallace H",
       "points": 12,
@@ -2914,7 +2999,7 @@
       "qualified": null
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "c9d19cc4-5f18-45e7-a8f9-c7c0546e083d",
       "name": "Zain N",
       "points": 10,
@@ -2956,7 +3041,7 @@
       "qualified": null
     },
     {
-      "rank": 53,
+      "rank": 54,
       "playerId": "99984262-8340-4f49-bb33-fd9e6acf7b81",
       "name": "Andrew R",
       "points": 10,
@@ -2998,7 +3083,7 @@
       "qualified": null
     },
     {
-      "rank": 54,
+      "rank": 55,
       "playerId": "ce1ef713-4c07-4d78-9cb0-f85e39e071d1",
       "name": "Ken D",
       "points": 10,
@@ -3038,7 +3123,7 @@
       "qualified": null
     },
     {
-      "rank": 55,
+      "rank": 56,
       "playerId": "85f28422-e3d9-4093-ab59-b0ea41a22be6",
       "name": "Mazzen N",
       "points": 10,
@@ -3078,7 +3163,7 @@
       "qualified": null
     },
     {
-      "rank": 56,
+      "rank": 57,
       "playerId": "ee8d33b3-e5e9-4228-a4e2-baac66e326ed",
       "name": "Jason W",
       "points": 9,
@@ -3119,7 +3204,7 @@
       "qualified": null
     },
     {
-      "rank": 57,
+      "rank": 58,
       "playerId": "c3b4516a-6210-4b5c-a2a5-e9c8e39ce29b",
       "name": "Dustin D",
       "points": 9,
@@ -3159,7 +3244,7 @@
       "qualified": null
     },
     {
-      "rank": 58,
+      "rank": 59,
       "playerId": "61afd584-673a-4ff1-adaa-3cd21cb4f0db",
       "name": "Kira S",
       "points": 9,
@@ -3192,67 +3277,28 @@
       "qualified": null
     },
     {
-      "rank": 59,
-      "playerId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e",
-      "name": "John D",
-      "points": 9,
-      "eventsPlayed": 2,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 3,
-      "losses": 3,
-      "draws": 0,
-      "record": "3-3-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.5,
-      "opponentMatchWinPercentage": 0.46240740740740743,
-      "eventPoints": 9,
-      "countedEventIds": [
-        "12010618",
-        "12010619"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-11",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        },
-        {
-          "month": "2026-12",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
       "rank": 60,
       "playerId": "9b5145e5-425b-4986-8114-578a0e5772f3",
       "name": "Nick P",
       "points": 6,
-      "eventsPlayed": 4,
+      "eventsPlayed": 5,
       "storeIds": [
         "15582"
       ],
       "wins": 2,
-      "losses": 8,
+      "losses": 11,
       "draws": 0,
-      "record": "2-8-0",
+      "record": "2-11-0",
       "trophyCount": 0,
-      "matchWinPercentage": 0.2,
-      "opponentMatchWinPercentage": 0.5738148148148148,
+      "matchWinPercentage": 0.15384615384615385,
+      "opponentMatchWinPercentage": 0.5667399267399268,
       "eventPoints": 6,
       "countedEventIds": [
         "11337473",
         "12010614",
         "12010617",
-        "12010618"
+        "12010618",
+        "12295609"
       ],
       "storeBonusPoints": 0,
       "storeBonuses": [
@@ -3276,6 +3322,13 @@
             "15582"
           ],
           "points": 0
+        },
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
         }
       ],
       "qualified": null
@@ -3295,7 +3348,7 @@
       "record": "2-7-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.2222222222222222,
-      "opponentMatchWinPercentage": 0.5372619047619047,
+      "opponentMatchWinPercentage": 0.5204689754689754,
       "eventPoints": 6,
       "countedEventIds": [
         "12010612",
@@ -3417,7 +3470,7 @@
       "record": "2-1-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.6666666666666666,
-      "opponentMatchWinPercentage": 0.673721340388007,
+      "opponentMatchWinPercentage": 0.6888888888888889,
       "eventPoints": 6,
       "countedEventIds": [
         "11410496"
@@ -3468,6 +3521,38 @@
     },
     {
       "rank": 66,
+      "playerId": "cdcee6fc-6540-4497-bbff-5a435599d98d",
+      "name": "Caleb P",
+      "points": 6,
+      "eventsPlayed": 1,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 2,
+      "losses": 1,
+      "draws": 0,
+      "record": "2-1-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.6666666666666666,
+      "opponentMatchWinPercentage": 0.5357142857142857,
+      "eventPoints": 6,
+      "countedEventIds": [
+        "11337474"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-09",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 67,
       "playerId": "47fa4d31-ce2d-46fd-a33e-e93a85d1406c",
       "name": "Brandon A",
       "points": 6,
@@ -3499,71 +3584,7 @@
       "qualified": null
     },
     {
-      "rank": 67,
-      "playerId": "cdcee6fc-6540-4497-bbff-5a435599d98d",
-      "name": "Caleb P",
-      "points": 6,
-      "eventsPlayed": 1,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 2,
-      "losses": 1,
-      "draws": 0,
-      "record": "2-1-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.6666666666666666,
-      "opponentMatchWinPercentage": 0.5,
-      "eventPoints": 6,
-      "countedEventIds": [
-        "11337474"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-09",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
       "rank": 68,
-      "playerId": "bfa49eaf-12fd-4c1d-9a76-63ec1a81477a",
-      "name": "Owen S",
-      "points": 6,
-      "eventsPlayed": 1,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 2,
-      "losses": 1,
-      "draws": 0,
-      "record": "2-1-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.6666666666666666,
-      "opponentMatchWinPercentage": 0.49833333333333335,
-      "eventPoints": 6,
-      "countedEventIds": [
-        "11337473"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-09",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 69,
       "playerId": "0155aa8d-fd53-417e-b538-54f5c584fee2",
       "name": "Alex T",
       "points": 6,
@@ -3577,7 +3598,7 @@
       "record": "2-1-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.6666666666666666,
-      "opponentMatchWinPercentage": 0.4750793650793651,
+      "opponentMatchWinPercentage": 0.4988888888888889,
       "eventPoints": 6,
       "countedEventIds": [
         "12010612"
@@ -3586,6 +3607,38 @@
       "storeBonuses": [
         {
           "month": "2026-10",
+          "storeIds": [
+            "15582"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 69,
+      "playerId": "bfa49eaf-12fd-4c1d-9a76-63ec1a81477a",
+      "name": "Owen S",
+      "points": 6,
+      "eventsPlayed": 1,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 2,
+      "losses": 1,
+      "draws": 0,
+      "record": "2-1-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.6666666666666666,
+      "opponentMatchWinPercentage": 0.465,
+      "eventPoints": 6,
+      "countedEventIds": [
+        "11337473"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-09",
           "storeIds": [
             "15582"
           ],
@@ -3938,7 +3991,7 @@
       "record": "1-5-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.16666666666666666,
-      "opponentMatchWinPercentage": 0.6407407407407407,
+      "opponentMatchWinPercentage": 0.6355555555555555,
       "eventPoints": 3,
       "countedEventIds": [
         "12206350",
@@ -4075,7 +4128,7 @@
       "record": "1-2-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.3333333333333333,
-      "opponentMatchWinPercentage": 0.6611111111111111,
+      "opponentMatchWinPercentage": 0.6626984126984127,
       "eventPoints": 3,
       "countedEventIds": [
         "12010611"
@@ -4126,38 +4179,6 @@
     },
     {
       "rank": 86,
-      "playerId": "6f09a60d-8404-48e4-b9e1-d7bdbf84c52e",
-      "name": "Dahlia M",
-      "points": 3,
-      "eventsPlayed": 1,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 1,
-      "losses": 2,
-      "draws": 0,
-      "record": "1-2-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.3333333333333333,
-      "opponentMatchWinPercentage": 0.6481481481481481,
-      "eventPoints": 3,
-      "countedEventIds": [
-        "12010619"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-12",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 87,
       "playerId": "746d7f8a-009a-41eb-a515-ca21aafa3bd6",
       "name": "Jordan N",
       "points": 3,
@@ -4189,7 +4210,7 @@
       "qualified": null
     },
     {
-      "rank": 88,
+      "rank": 87,
       "playerId": "62351944-9198-4467-a77d-7c8a2ee3146f",
       "name": "Lucas E",
       "points": 3,
@@ -4214,6 +4235,38 @@
           "month": "2026-09",
           "storeIds": [
             "7679"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 88,
+      "playerId": "6f09a60d-8404-48e4-b9e1-d7bdbf84c52e",
+      "name": "Dahlia M",
+      "points": 3,
+      "eventsPlayed": 1,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "record": "1-2-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.3333333333333333,
+      "opponentMatchWinPercentage": 0.6203703703703703,
+      "eventPoints": 3,
+      "countedEventIds": [
+        "12010619"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
           ],
           "points": 0
         }
@@ -4414,38 +4467,6 @@
     },
     {
       "rank": 95,
-      "playerId": "0243e419-4bd5-4059-9e07-a4c74a7343a9",
-      "name": "Jacob C",
-      "points": 3,
-      "eventsPlayed": 1,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 1,
-      "losses": 2,
-      "draws": 0,
-      "record": "1-2-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.3333333333333333,
-      "opponentMatchWinPercentage": 0.5226984126984127,
-      "eventPoints": 3,
-      "countedEventIds": [
-        "11337473"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-09",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 96,
       "playerId": "89067b90-3791-449b-a6e2-773b7c77db56",
       "name": "Simon H",
       "points": 3,
@@ -4470,6 +4491,38 @@
           "month": "2026-10",
           "storeIds": [
             "7679"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 96,
+      "playerId": "0243e419-4bd5-4059-9e07-a4c74a7343a9",
+      "name": "Jacob C",
+      "points": 3,
+      "eventsPlayed": 1,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 1,
+      "losses": 2,
+      "draws": 0,
+      "record": "1-2-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.3333333333333333,
+      "opponentMatchWinPercentage": 0.5004761904761905,
+      "eventPoints": 3,
+      "countedEventIds": [
+        "11337473"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-09",
+          "storeIds": [
+            "15582"
           ],
           "points": 0
         }
@@ -4587,7 +4640,7 @@
       "record": "1-2-0",
       "trophyCount": 0,
       "matchWinPercentage": 0.3333333333333333,
-      "opponentMatchWinPercentage": 0.415,
+      "opponentMatchWinPercentage": 0.38722222222222225,
       "eventPoints": 3,
       "countedEventIds": [
         "12010618"
@@ -4734,38 +4787,6 @@
     },
     {
       "rank": 105,
-      "playerId": "139079d4-756c-4c9c-bc39-19877f91201a",
-      "name": "Edward J",
-      "points": 0,
-      "eventsPlayed": 1,
-      "storeIds": [
-        "15582"
-      ],
-      "wins": 0,
-      "losses": 3,
-      "draws": 0,
-      "record": "0-3-0",
-      "trophyCount": 0,
-      "matchWinPercentage": 0.0,
-      "opponentMatchWinPercentage": 0.6975308641975309,
-      "eventPoints": 0,
-      "countedEventIds": [
-        "12010619"
-      ],
-      "storeBonusPoints": 0,
-      "storeBonuses": [
-        {
-          "month": "2026-12",
-          "storeIds": [
-            "15582"
-          ],
-          "points": 0
-        }
-      ],
-      "qualified": null
-    },
-    {
-      "rank": 106,
       "playerId": "e141f701-951d-49b0-8c1e-4247a0989861",
       "name": "Vanya K",
       "points": 0,
@@ -4790,6 +4811,38 @@
           "month": "2026-10",
           "storeIds": [
             "7679"
+          ],
+          "points": 0
+        }
+      ],
+      "qualified": null
+    },
+    {
+      "rank": 106,
+      "playerId": "139079d4-756c-4c9c-bc39-19877f91201a",
+      "name": "Edward J",
+      "points": 0,
+      "eventsPlayed": 1,
+      "storeIds": [
+        "15582"
+      ],
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "record": "0-3-0",
+      "trophyCount": 0,
+      "matchWinPercentage": 0.0,
+      "opponentMatchWinPercentage": 0.6888888888888889,
+      "eventPoints": 0,
+      "countedEventIds": [
+        "12010619"
+      ],
+      "storeBonusPoints": 0,
+      "storeBonuses": [
+        {
+          "month": "2026-12",
+          "storeIds": [
+            "15582"
           ],
           "points": 0
         }
@@ -17089,6 +17142,316 @@
       "eventRecord": "0-2-0",
       "provisional": false,
       "points": 0
+    },
+    {
+      "playerId": "7007a9af-9059-4888-a215-cf85430be1f1",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e"
+        },
+        {
+          "round": 2,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d"
+        },
+        {
+          "round": 3,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27"
+        }
+      ],
+      "eventRecord": "3-0-0",
+      "provisional": false,
+      "points": 9
+    },
+    {
+      "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e"
+        },
+        {
+          "round": 2,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "f3012b80-6e28-49f8-8f99-642ac258434a"
+        },
+        {
+          "round": 3,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "7007a9af-9059-4888-a215-cf85430be1f1"
+        }
+      ],
+      "eventRecord": "2-1-0",
+      "provisional": false,
+      "points": 6
+    },
+    {
+      "playerId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "867d6d68-ab09-48f0-8d43-efc44115c731"
+        },
+        {
+          "round": 2,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "7007a9af-9059-4888-a215-cf85430be1f1"
+        },
+        {
+          "round": 3,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "9f2b9aef-9e07-46dd-ad41-48f296b259b8"
+        }
+      ],
+      "eventRecord": "2-1-0",
+      "provisional": false,
+      "points": 6
+    },
+    {
+      "playerId": "f3012b80-6e28-49f8-8f99-642ac258434a",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "9b5145e5-425b-4986-8114-578a0e5772f3"
+        },
+        {
+          "round": 2,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27"
+        },
+        {
+          "round": 3,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "58fd6acb-05c6-4177-b878-e27cce372aef"
+        }
+      ],
+      "eventRecord": "2-1-0",
+      "provisional": false,
+      "points": 6
+    },
+    {
+      "playerId": "58fd6acb-05c6-4177-b878-e27cce372aef",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "9f2b9aef-9e07-46dd-ad41-48f296b259b8"
+        },
+        {
+          "round": 2,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "867d6d68-ab09-48f0-8d43-efc44115c731"
+        },
+        {
+          "round": 3,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "f3012b80-6e28-49f8-8f99-642ac258434a"
+        }
+      ],
+      "eventRecord": "2-1-0",
+      "provisional": false,
+      "points": 6
+    },
+    {
+      "playerId": "867d6d68-ab09-48f0-8d43-efc44115c731",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d"
+        },
+        {
+          "round": 2,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "58fd6acb-05c6-4177-b878-e27cce372aef"
+        },
+        {
+          "round": 3,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e"
+        }
+      ],
+      "eventRecord": "1-2-0",
+      "provisional": false,
+      "points": 3
+    },
+    {
+      "playerId": "9f2b9aef-9e07-46dd-ad41-48f296b259b8",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "58fd6acb-05c6-4177-b878-e27cce372aef"
+        },
+        {
+          "round": 2,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "9b5145e5-425b-4986-8114-578a0e5772f3"
+        },
+        {
+          "round": 3,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d"
+        }
+      ],
+      "eventRecord": "1-2-0",
+      "provisional": false,
+      "points": 3
+    },
+    {
+      "playerId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "7007a9af-9059-4888-a215-cf85430be1f1"
+        },
+        {
+          "round": 2,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e"
+        },
+        {
+          "round": 3,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "9b5145e5-425b-4986-8114-578a0e5772f3"
+        }
+      ],
+      "eventRecord": "1-2-0",
+      "provisional": false,
+      "points": 3
+    },
+    {
+      "playerId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27"
+        },
+        {
+          "round": 2,
+          "result": "win",
+          "points": 3,
+          "intentionalDraw": false,
+          "opponentId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e"
+        },
+        {
+          "round": 3,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "867d6d68-ab09-48f0-8d43-efc44115c731"
+        }
+      ],
+      "eventRecord": "1-2-0",
+      "provisional": false,
+      "points": 3
+    },
+    {
+      "playerId": "9b5145e5-425b-4986-8114-578a0e5772f3",
+      "eventId": "12295609",
+      "storeId": "15582",
+      "rounds": [
+        {
+          "round": 1,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "f3012b80-6e28-49f8-8f99-642ac258434a"
+        },
+        {
+          "round": 2,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "9f2b9aef-9e07-46dd-ad41-48f296b259b8"
+        },
+        {
+          "round": 3,
+          "result": "loss",
+          "points": 0,
+          "intentionalDraw": false,
+          "opponentId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e"
+        }
+      ],
+      "eventRecord": "0-3-0",
+      "provisional": false,
+      "points": 0
     }
   ],
   "trophies": [
@@ -17397,6 +17760,13 @@
       "playerId": "2cf6eb46-928f-42bd-9867-33840d561fcb",
       "eventId": "12206349",
       "storeId": "7679",
+      "eventRecord": "3-0-0",
+      "provisional": false
+    },
+    {
+      "playerId": "7007a9af-9059-4888-a215-cf85430be1f1",
+      "eventId": "12295609",
+      "storeId": "15582",
       "eventRecord": "3-0-0",
       "provisional": false
     }
