@@ -1,31 +1,36 @@
 {
-  "updated_at": "2026-12-16T01:17:58Z",
+  "updated_at": "2026-12-16T12:29:22Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-15T01:17:58Z",
-      "end_utc_exclusive": "2026-12-16T01:17:58Z",
-      "page_views": 2,
-      "visits": 2,
+      "start_utc": "2026-12-15T12:29:22Z",
+      "end_utc_exclusive": "2026-12-16T12:29:22Z",
+      "page_views": 4,
+      "visits": 4,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/",
-          "page_views": 2,
+          "page_views": 4,
           "sample_interval": 1
         }
       ]
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-09T01:17:58Z",
-      "end_utc_exclusive": "2026-12-16T01:17:58Z",
-      "page_views": 25,
-      "visits": 19,
+      "start_utc": "2026-12-09T12:29:22Z",
+      "end_utc_exclusive": "2026-12-16T12:29:22Z",
+      "page_views": 28,
+      "visits": 22,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
+        {
+          "path": "/",
+          "page_views": 8,
+          "sample_interval": 1
+        },
         {
           "path": "/top8graphic/",
           "page_views": 5,
@@ -33,11 +38,6 @@
         },
         {
           "path": "/mana-counter/",
-          "page_views": 4,
-          "sample_interval": 1
-        },
-        {
-          "path": "/",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -53,7 +53,7 @@
         },
         {
           "path": "/card-foil/",
-          "page_views": 3,
+          "page_views": 2,
           "sample_interval": 1
         },
         {
@@ -70,8 +70,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-16T01:17:58Z",
-      "end_utc_exclusive": "2026-12-16T01:17:58Z",
+      "start_utc": "2026-11-16T12:29:22Z",
+      "end_utc_exclusive": "2026-12-16T12:29:22Z",
       "page_views": 160,
       "visits": 130,
       "sample_interval": 10,
