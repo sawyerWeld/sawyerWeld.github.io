@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-16T21:48:27Z",
+  "updated_at": "2026-12-17T02:30:03Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-15T21:48:27Z",
-      "end_utc_exclusive": "2026-12-16T21:48:27Z",
-      "page_views": 20,
-      "visits": 13,
+      "start_utc": "2026-12-16T02:30:03Z",
+      "end_utc_exclusive": "2026-12-17T02:30:03Z",
+      "page_views": 22,
+      "visits": 15,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/",
-          "page_views": 4,
+          "path": "/card-foil/",
+          "page_views": 6,
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
+          "path": "/",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -59,36 +59,26 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-09T21:48:27Z",
-      "end_utc_exclusive": "2026-12-16T21:48:27Z",
-      "page_views": 44,
-      "visits": 31,
+      "start_utc": "2026-12-10T02:30:03Z",
+      "end_utc_exclusive": "2026-12-17T02:30:03Z",
+      "page_views": 37,
+      "visits": 28,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/",
+          "path": "/card-foil/",
           "page_views": 8,
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
-          "page_views": 6,
+          "path": "/",
+          "page_views": 7,
           "sample_interval": 1
         },
         {
           "path": "/top8graphic/",
-          "page_views": 5,
-          "sample_interval": 1
-        },
-        {
-          "path": "/mana-counter/",
-          "page_views": 4,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergenesis2026/",
-          "page_views": 4,
+          "page_views": 3,
           "sample_interval": 1
         },
         {
@@ -102,12 +92,12 @@
           "sample_interval": 1
         },
         {
-          "path": "/ppl/metagame.html",
-          "page_views": 2,
+          "path": "/paupergenesis2026/",
+          "page_views": 3,
           "sample_interval": 1
         },
         {
-          "path": "/pauper/",
+          "path": "/ppl/metagame.html",
           "page_views": 2,
           "sample_interval": 1
         },
@@ -127,6 +117,11 @@
           "sample_interval": 1
         },
         {
+          "path": "/mana-counter/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
           "path": "/ppl/",
           "page_views": 1,
           "sample_interval": 1
@@ -140,67 +135,17 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-16T21:48:27Z",
-      "end_utc_exclusive": "2026-12-16T21:48:27Z",
+      "start_utc": "2026-11-17T02:30:03Z",
+      "end_utc_exclusive": "2026-12-17T02:30:03Z",
       "page_views": 160,
       "visits": 130,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/",
-          "page_views": 30,
-          "sample_interval": 10
-        },
-        {
           "path": "/paupergenesis2026/",
-          "page_views": 30,
-          "sample_interval": 10
-        },
-        {
-          "path": "/card-foil/",
-          "page_views": 20,
-          "sample_interval": 10
-        },
-        {
-          "path": "/asheville-1k-2026-d76f1829042f/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/ppl/metagame.html",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/season-standings/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/ppl/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/Tronclock/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/pauper/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/ppl/player.html",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/paupergeddon2026/",
-          "page_views": 10,
-          "sample_interval": 10
+          "page_views": 100,
+          "sample_interval": 100
         }
       ]
     }
