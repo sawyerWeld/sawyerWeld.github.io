@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T00:42:43Z",
+  "updated_at": "2026-12-18T06:42:35Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-17T00:42:43Z",
-      "end_utc_exclusive": "2026-12-18T00:42:43Z",
+      "start_utc": "2026-12-17T06:42:35Z",
+      "end_utc_exclusive": "2026-12-18T06:42:35Z",
       "page_views": 4,
       "visits": 4,
       "sample_interval": 1,
@@ -29,16 +29,16 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-11T00:42:43Z",
-      "end_utc_exclusive": "2026-12-18T00:42:43Z",
-      "page_views": 34,
-      "visits": 26,
+      "start_utc": "2026-12-11T06:42:35Z",
+      "end_utc_exclusive": "2026-12-18T06:42:35Z",
+      "page_views": 35,
+      "visits": 27,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/card-foil/",
-          "page_views": 8,
+          "page_views": 9,
           "sample_interval": 1
         },
         {
@@ -105,8 +105,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-18T00:42:43Z",
-      "end_utc_exclusive": "2026-12-18T00:42:43Z",
+      "start_utc": "2026-11-18T06:42:35Z",
+      "end_utc_exclusive": "2026-12-18T06:42:35Z",
       "page_views": 170,
       "visits": 140,
       "sample_interval": 10,
