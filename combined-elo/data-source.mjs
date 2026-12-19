@@ -1,3 +1,13 @@
+// New feeds carry the record from rounds 1–3; accept legacy feeds during rollout.
+const eligibleForTrophy = (result) => {
+  if (result.isFnm === false) return false;
+  if (result.trophyRecord === undefined) return result.wins >= 3 && result.losses === 0;
+  if (typeof result.trophyRecord !== 'string' || !/^[0-3]-[0-3]-[0-3]$/.test(result.trophyRecord)
+      || result.trophyRecord.split('-').reduce((total, n) => total + Number(n), 0) > 3)
+    throw Error('Invalid first-three-round record');
+  return result.trophyRecord === '3-0-0';
+};
+
 function validateUnpairedLosses(data, names, results) {
   const losses = data.unpairedLosses === undefined ? [] : data.unpairedLosses;
   if (!Array.isArray(losses)) throw Error('Invalid unpaired losses');
@@ -32,7 +42,7 @@ export function validateData(data){
   const results=new Set();
   for(const r of data.results){
     const key=JSON.stringify([r.eventId,r.player]);
-    if(results.has(key)||!names.has(r.player)||['wins','losses','draws'].some(k=>!Number.isInteger(r[k])||r[k]<0)||r.trophy!==(r.isFnm&&r.wins>=3&&r.losses===0))throw Error('Invalid event result');
+    if(results.has(key)||!names.has(r.player)||['wins','losses','draws'].some(k=>!Number.isInteger(r[k])||r[k]<0)||r.trophy!==(r.isFnm && eligibleForTrophy(r)))throw Error('Invalid event result');
     results.add(key);
   }
   if(new Set(data.timeline.map(t=>t.eventId)).size!==data.meta.events)throw Error('Event count mismatch');
