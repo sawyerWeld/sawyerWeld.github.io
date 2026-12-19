@@ -38,7 +38,7 @@
     "trophy": {
       "minimumWins": 3,
       "maximumLosses": 0,
-      "scope": "whole-event"
+      "scope": "first-three-rounds"
     },
     "scoring": "league",
     "eventSelection": "highest-points",
@@ -478,7 +478,7 @@
       "losses": 4,
       "draws": 1,
       "record": "22-4-1",
-      "trophyCount": 4,
+      "trophyCount": 5,
       "matchWinPercentage": 0.8271604938271605,
       "opponentMatchWinPercentage": 0.4879098009270423,
       "eventPoints": 67,
@@ -714,7 +714,7 @@
       "losses": 8,
       "draws": 3,
       "record": "16-8-3",
-      "trophyCount": 0,
+      "trophyCount": 1,
       "matchWinPercentage": 0.6296296296296297,
       "opponentMatchWinPercentage": 0.5034378584378585,
       "eventPoints": 51,
@@ -821,7 +821,7 @@
       "losses": 4,
       "draws": 0,
       "record": "17-4-0",
-      "trophyCount": 1,
+      "trophyCount": 4,
       "matchWinPercentage": 0.8095238095238095,
       "opponentMatchWinPercentage": 0.4892126781600466,
       "eventPoints": 51,
@@ -989,7 +989,7 @@
       "losses": 17,
       "draws": 1,
       "record": "15-17-1",
-      "trophyCount": 1,
+      "trophyCount": 0,
       "matchWinPercentage": 0.46464646464646464,
       "opponentMatchWinPercentage": 0.5423712076336997,
       "eventPoints": 46,
@@ -1778,7 +1778,7 @@
       "losses": 9,
       "draws": 2,
       "record": "10-9-2",
-      "trophyCount": 1,
+      "trophyCount": 0,
       "matchWinPercentage": 0.5079365079365079,
       "opponentMatchWinPercentage": 0.5423333735408039,
       "eventPoints": 32,
@@ -1881,7 +1881,7 @@
       "losses": 8,
       "draws": 0,
       "record": "10-8-0",
-      "trophyCount": 0,
+      "trophyCount": 1,
       "matchWinPercentage": 0.5555555555555556,
       "opponentMatchWinPercentage": 0.561756987868099,
       "eventPoints": 30,
@@ -2243,7 +2243,7 @@
       "losses": 3,
       "draws": 1,
       "record": "8-3-1",
-      "trophyCount": 2,
+      "trophyCount": 1,
       "matchWinPercentage": 0.6944444444444444,
       "opponentMatchWinPercentage": 0.5642979515038339,
       "eventPoints": 25,
@@ -2393,7 +2393,7 @@
       "losses": 5,
       "draws": 0,
       "record": "7-5-0",
-      "trophyCount": 0,
+      "trophyCount": 1,
       "matchWinPercentage": 0.5833333333333334,
       "opponentMatchWinPercentage": 0.5662798505949846,
       "eventPoints": 21,
@@ -2623,7 +2623,7 @@
       "losses": 3,
       "draws": 0,
       "record": "6-3-0",
-      "trophyCount": 0,
+      "trophyCount": 1,
       "matchWinPercentage": 0.6666666666666666,
       "opponentMatchWinPercentage": 0.5110507188284966,
       "eventPoints": 18,
@@ -2707,7 +2707,7 @@
       "losses": 9,
       "draws": 1,
       "record": "5-9-1",
-      "trophyCount": 0,
+      "trophyCount": 1,
       "matchWinPercentage": 0.35555555555555557,
       "opponentMatchWinPercentage": 0.4530989257655924,
       "eventPoints": 16,
@@ -19156,350 +19156,448 @@
       "eventId": "11337473",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "8f7a8f4b-293e-4338-ba58-edb2f34f452e",
       "eventId": "11337473",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "bab003a5-9e2a-4a49-8c41-83fe94018828",
       "eventId": "11549063",
       "storeId": "7679",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "40f05c67-5a2f-488f-a109-80af1676a8db",
+      "eventId": "11549063",
+      "storeId": "7679",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "11337474",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
-      "playerId": "40f05c67-5a2f-488f-a109-80af1676a8db",
+      "playerId": "bab003a5-9e2a-4a49-8c41-83fe94018828",
       "eventId": "11549064",
       "storeId": "7679",
-      "eventRecord": "3-0-1",
-      "provisional": false
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "868ebded-6f80-4876-8be8-8220c559359c",
       "eventId": "11783553",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "bab003a5-9e2a-4a49-8c41-83fe94018828",
       "eventId": "11783554",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12010611",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "f3012b80-6e28-49f8-8f99-642ac258434a",
       "eventId": "12010611",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "bde3e5e8-4725-49f7-b705-18080a86d68c",
       "eventId": "11936647",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "a993f688-c149-48db-ab72-ce5ce742e619",
+      "eventId": "11936647",
+      "storeId": "6696",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "ee27f91a-c27c-4573-8b71-afe1b46bfbcc",
       "eventId": "11783555",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "dd3b1b74-6fdc-42a5-8e5a-2bde394e6661",
       "eventId": "11783555",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12010612",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "58fd6acb-05c6-4177-b878-e27cce372aef",
       "eventId": "12010612",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
-    },
-    {
-      "playerId": "bde3e5e8-4725-49f7-b705-18080a86d68c",
-      "eventId": "11936648",
-      "storeId": "6696",
-      "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "caa992dc-3387-4780-a220-ac7cbb81e408",
       "eventId": "11936648",
       "storeId": "6696",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "7007a9af-9059-4888-a215-cf85430be1f1",
       "eventId": "11410496",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "010b7367-47d5-4bb8-ac1e-502c23ff78ce",
       "eventId": "11783556",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "d88d08ca-6f23-4200-876e-5961e4b1b07d",
       "eventId": "11783556",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "4a20e193-d96b-47d7-b08b-424622c321a7",
       "eventId": "11936649",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "052de426-06dc-457e-bb7a-bdf05e0f3b0b",
+      "eventId": "11936649",
+      "storeId": "6696",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "2cf6eb46-928f-42bd-9867-33840d561fcb",
       "eventId": "11783557",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12010614",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "3106507a-6a34-45b6-a1e9-7814f3ac1db6",
       "eventId": "12010614",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "7281bb4f-0c91-47ff-9d8e-8136fcbecfdb",
       "eventId": "11936650",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "bab003a5-9e2a-4a49-8c41-83fe94018828",
       "eventId": "11936650",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "6e0c22d3-3088-453a-9e5b-dc639f8573bb",
+      "eventId": "11936650",
+      "storeId": "6696",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "f3012b80-6e28-49f8-8f99-642ac258434a",
       "eventId": "12010615",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "f599a7f9-b705-48df-8711-f29de09a2be6",
       "eventId": "11936651",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
-      "playerId": "052de426-06dc-457e-bb7a-bdf05e0f3b0b",
+      "playerId": "caa992dc-3387-4780-a220-ac7cbb81e408",
       "eventId": "11936651",
       "storeId": "6696",
-      "eventRecord": "3-0-1",
-      "provisional": false
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12010616",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "bab003a5-9e2a-4a49-8c41-83fe94018828",
       "eventId": "12028175",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "ad91163a-657e-4114-ae18-5dd7e21c39c1",
       "eventId": "12028175",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
-      "playerId": "d3f416c4-e638-4c2d-9e92-7fd4ecd8de17",
+      "playerId": "caa992dc-3387-4780-a220-ac7cbb81e408",
       "eventId": "11936652",
       "storeId": "6696",
-      "eventRecord": "3-0-1",
-      "provisional": false
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "f3012b80-6e28-49f8-8f99-642ac258434a",
       "eventId": "12010617",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12028176",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "a2f54841-e0ff-4d2d-9c5e-ff3e4e1812fd",
       "eventId": "12028176",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "0afe2162-133b-4eed-8f9d-f248454cc7c1",
       "eventId": "11936653",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "000f5611-0885-41c1-ad2f-5b506b715c7a",
+      "eventId": "11936653",
+      "storeId": "6696",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "7aab8277-d4ec-45c3-88ec-0b1e5b9b7f1d",
       "eventId": "12010618",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "ad54aa5d-38dc-498b-8052-874bdb6ce4de",
       "eventId": "12028177",
       "storeId": "7679",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "cb1ea98c-a0c6-4d93-a244-35f84a1c3ae0",
       "eventId": "11936654",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "921c69a5-6bac-4c3f-b696-e36fce0a9c9e",
+      "eventId": "11936654",
+      "storeId": "6696",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12010619",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "f0be3118-c6a7-4208-ae0c-0c06ad85d07b",
       "eventId": "12206350",
       "storeId": "7679",
       "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "dd3b1b74-6fdc-42a5-8e5a-2bde394e6661",
       "eventId": "12206350",
       "storeId": "7679",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "b2654903-11d0-497e-b3de-90849fbeeb76",
       "eventId": "11936655",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "caa992dc-3387-4780-a220-ac7cbb81e408",
+      "eventId": "11936655",
+      "storeId": "6696",
+      "eventRecord": "3-1-0",
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "2cf6eb46-928f-42bd-9867-33840d561fcb",
       "eventId": "12206349",
       "storeId": "7679",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "7007a9af-9059-4888-a215-cf85430be1f1",
       "eventId": "12295609",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "85f28422-e3d9-4093-ab59-b0ea41a22be6",
       "eventId": "11936656",
       "storeId": "6696",
       "eventRecord": "4-0-0",
-      "provisional": false
-    },
-    {
-      "playerId": "fe0b9369-9bf2-431d-aff5-c2158ea60c31",
-      "eventId": "11936656",
-      "storeId": "6696",
-      "eventRecord": "3-0-1",
-      "provisional": false
+      "provisional": false,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "e516b8b1-ea44-4d37-90ba-5c8331ddfb27",
       "eventId": "12295610",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "799c87bb-0eb2-4aa3-a15c-cf7aee57136e",
       "eventId": "12295610",
       "storeId": "15582",
       "eventRecord": "3-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     },
     {
       "playerId": "2cf6eb46-928f-42bd-9867-33840d561fcb",
       "eventId": "12463343",
       "storeId": "7679",
       "eventRecord": "4-0-0",
-      "provisional": true
+      "provisional": true,
+      "trophyRecord": "3-0-0"
+    },
+    {
+      "playerId": "d6eae2a6-59bf-448b-b43e-824d3e235b67",
+      "eventId": "12463343",
+      "storeId": "7679",
+      "eventRecord": "3-1-0",
+      "provisional": true,
+      "trophyRecord": "3-0-0"
     }
   ]
 }
