@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T07:59:52Z",
+  "updated_at": "2026-12-19T14:16:32Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-18T07:59:52Z",
-      "end_utc_exclusive": "2026-12-19T07:59:52Z",
-      "page_views": 20,
-      "visits": 15,
+      "start_utc": "2026-12-18T14:16:32Z",
+      "end_utc_exclusive": "2026-12-19T14:16:32Z",
+      "page_views": 21,
+      "visits": 16,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -31,13 +31,13 @@
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
+          "path": "/",
           "page_views": 2,
           "sample_interval": 1
         },
         {
-          "path": "/",
-          "page_views": 1,
+          "path": "/card-foil/",
+          "page_views": 2,
           "sample_interval": 1
         },
         {
@@ -54,10 +54,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-12T07:59:52Z",
-      "end_utc_exclusive": "2026-12-19T07:59:52Z",
-      "page_views": 53,
-      "visits": 40,
+      "start_utc": "2026-12-12T14:16:32Z",
+      "end_utc_exclusive": "2026-12-19T14:16:32Z",
+      "page_views": 52,
+      "visits": 39,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -67,22 +67,17 @@
           "sample_interval": 1
         },
         {
+          "path": "/",
+          "page_views": 8,
+          "sample_interval": 1
+        },
+        {
           "path": "/ppl/player.html",
           "page_views": 8,
           "sample_interval": 1
         },
         {
-          "path": "/",
-          "page_views": 7,
-          "sample_interval": 1
-        },
-        {
           "path": "/atomic-elo/",
-          "page_views": 4,
-          "sample_interval": 1
-        },
-        {
-          "path": "/Tronclock/",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -117,6 +112,11 @@
           "sample_interval": 1
         },
         {
+          "path": "/Tronclock/",
+          "page_views": 2,
+          "sample_interval": 1
+        },
+        {
           "path": "/ppl/store.html",
           "page_views": 2,
           "sample_interval": 1
@@ -140,8 +140,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-19T07:59:52Z",
-      "end_utc_exclusive": "2026-12-19T07:59:52Z",
+      "start_utc": "2026-11-19T14:16:32Z",
+      "end_utc_exclusive": "2026-12-19T14:16:32Z",
       "page_views": 190,
       "visits": 160,
       "sample_interval": 10,
