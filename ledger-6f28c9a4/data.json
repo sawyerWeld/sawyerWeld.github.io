@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T22:51:24Z",
+  "updated_at": "2026-12-19T02:16:16Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-17T22:51:24Z",
-      "end_utc_exclusive": "2026-12-18T22:51:24Z",
-      "page_views": 7,
-      "visits": 7,
+      "start_utc": "2026-12-18T02:16:16Z",
+      "end_utc_exclusive": "2026-12-19T02:16:16Z",
+      "page_views": 6,
+      "visits": 6,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -16,8 +16,8 @@
           "sample_interval": 1
         },
         {
-          "path": "/mana-counter/",
-          "page_views": 2,
+          "path": "/",
+          "page_views": 1,
           "sample_interval": 1
         },
         {
@@ -34,8 +34,8 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-11T22:51:24Z",
-      "end_utc_exclusive": "2026-12-18T22:51:24Z",
+      "start_utc": "2026-12-12T02:16:16Z",
+      "end_utc_exclusive": "2026-12-19T02:16:16Z",
       "page_views": 38,
       "visits": 30,
       "sample_interval": 1,
@@ -43,12 +43,12 @@
       "pages": [
         {
           "path": "/card-foil/",
-          "page_views": 10,
+          "page_views": 9,
           "sample_interval": 1
         },
         {
           "path": "/",
-          "page_views": 6,
+          "page_views": 7,
           "sample_interval": 1
         },
         {
@@ -110,15 +110,20 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-18T22:51:24Z",
-      "end_utc_exclusive": "2026-12-18T22:51:24Z",
-      "page_views": 170,
-      "visits": 140,
+      "start_utc": "2026-11-19T02:16:16Z",
+      "end_utc_exclusive": "2026-12-19T02:16:16Z",
+      "page_views": 210,
+      "visits": 160,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/",
+          "path": "/card-foil/",
+          "page_views": 30,
+          "sample_interval": 10
+        },
+        {
+          "path": "/pauper/",
           "page_views": 30,
           "sample_interval": 10
         },
@@ -128,22 +133,22 @@
           "sample_interval": 10
         },
         {
-          "path": "/card-foil/",
+          "path": "/top8graphic/",
+          "page_views": 20,
+          "sample_interval": 10
+        },
+        {
+          "path": "/",
+          "page_views": 20,
+          "sample_interval": 10
+        },
+        {
+          "path": "/Tronclock/",
           "page_views": 20,
           "sample_interval": 10
         },
         {
           "path": "/asheville-1k-2026-d76f1829042f/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/ppl/metagame.html",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/season-standings/",
           "page_views": 10,
           "sample_interval": 10
         },
@@ -158,22 +163,17 @@
           "sample_interval": 10
         },
         {
-          "path": "/Tronclock/",
+          "path": "/ukpaupernationals2026/",
           "page_views": 10,
           "sample_interval": 10
         },
         {
-          "path": "/pauper/",
+          "path": "/combined-elo/",
           "page_views": 10,
           "sample_interval": 10
         },
         {
-          "path": "/ppl/player.html",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/paupergeddon2026/",
+          "path": "/commongroundcup4/",
           "page_views": 10,
           "sample_interval": 10
         }
