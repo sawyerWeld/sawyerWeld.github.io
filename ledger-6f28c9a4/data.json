@@ -1,23 +1,18 @@
 {
-  "updated_at": "2026-12-20T18:31:56Z",
+  "updated_at": "2026-12-20T22:30:14Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-19T18:31:56Z",
-      "end_utc_exclusive": "2026-12-20T18:31:56Z",
-      "page_views": 16,
-      "visits": 13,
+      "start_utc": "2026-12-19T22:30:14Z",
+      "end_utc_exclusive": "2026-12-20T22:30:14Z",
+      "page_views": 12,
+      "visits": 9,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/card-foil/",
-          "page_views": 7,
-          "sample_interval": 1
-        },
-        {
           "path": "/Tronclock/",
-          "page_views": 3,
+          "page_views": 4,
           "sample_interval": 1
         },
         {
@@ -27,6 +22,16 @@
         },
         {
           "path": "/paupergeddon2026/paupergeddon-slope.html",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
+          "path": "/top8graphic/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
+          "path": "/card-foil/",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -49,10 +54,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-13T18:31:56Z",
-      "end_utc_exclusive": "2026-12-20T18:31:56Z",
-      "page_views": 68,
-      "visits": 53,
+      "start_utc": "2026-12-13T22:30:14Z",
+      "end_utc_exclusive": "2026-12-20T22:30:14Z",
+      "page_views": 69,
+      "visits": 54,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -73,7 +78,7 @@
         },
         {
           "path": "/Tronclock/",
-          "page_views": 5,
+          "page_views": 6,
           "sample_interval": 1
         },
         {
@@ -150,10 +155,10 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-20T18:31:56Z",
-      "end_utc_exclusive": "2026-12-20T18:31:56Z",
-      "page_views": 190,
-      "visits": 160,
+      "start_utc": "2026-11-20T22:30:14Z",
+      "end_utc_exclusive": "2026-12-20T22:30:14Z",
+      "page_views": 200,
+      "visits": 170,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
@@ -164,7 +169,7 @@
         },
         {
           "path": "/Tronclock/",
-          "page_views": 20,
+          "page_views": 30,
           "sample_interval": 10
         },
         {
