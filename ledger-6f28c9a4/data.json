@@ -1,32 +1,22 @@
 {
-  "updated_at": "2026-12-21T02:15:29Z",
+  "updated_at": "2026-12-21T09:02:54Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-20T02:15:29Z",
-      "end_utc_exclusive": "2026-12-21T02:15:29Z",
-      "page_views": 8,
-      "visits": 7,
+      "start_utc": "2026-12-20T09:02:54Z",
+      "end_utc_exclusive": "2026-12-21T09:02:54Z",
+      "page_views": 4,
+      "visits": 4,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/Tronclock/",
-          "page_views": 4,
-          "sample_interval": 1
-        },
-        {
-          "path": "/",
-          "page_views": 2,
+          "page_views": 3,
           "sample_interval": 1
         },
         {
           "path": "/top8graphic/",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
-          "path": "/pauper/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -34,8 +24,8 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-14T02:15:29Z",
-      "end_utc_exclusive": "2026-12-21T02:15:29Z",
+      "start_utc": "2026-12-14T09:02:54Z",
+      "end_utc_exclusive": "2026-12-21T09:02:54Z",
       "page_views": 69,
       "visits": 54,
       "sample_interval": 1,
@@ -135,8 +125,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-21T02:15:29Z",
-      "end_utc_exclusive": "2026-12-21T02:15:29Z",
+      "start_utc": "2026-11-21T09:02:54Z",
+      "end_utc_exclusive": "2026-12-21T09:02:54Z",
       "page_views": 200,
       "visits": 170,
       "sample_interval": 10,
