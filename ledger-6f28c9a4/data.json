@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22T09:03:05Z",
+  "updated_at": "2026-12-22T16:54:01Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-21T09:03:05Z",
-      "end_utc_exclusive": "2026-12-22T09:03:05Z",
+      "start_utc": "2026-12-21T16:54:01Z",
+      "end_utc_exclusive": "2026-12-22T16:54:01Z",
       "page_views": 2,
-      "visits": 2,
+      "visits": 1,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/mana-counter/",
+          "path": "/pauper/",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -24,9 +24,9 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-15T09:03:05Z",
-      "end_utc_exclusive": "2026-12-22T09:03:05Z",
-      "page_views": 69,
+      "start_utc": "2026-12-15T16:54:01Z",
+      "end_utc_exclusive": "2026-12-22T16:54:01Z",
+      "page_views": 70,
       "visits": 54,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
@@ -77,12 +77,12 @@
           "sample_interval": 1
         },
         {
-          "path": "/ppl/metagame.html",
-          "page_views": 2,
+          "path": "/pauper/",
+          "page_views": 3,
           "sample_interval": 1
         },
         {
-          "path": "/pauper/",
+          "path": "/ppl/metagame.html",
           "page_views": 2,
           "sample_interval": 1
         },
@@ -125,8 +125,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-22T09:03:05Z",
-      "end_utc_exclusive": "2026-12-22T09:03:05Z",
+      "start_utc": "2026-11-22T16:54:01Z",
+      "end_utc_exclusive": "2026-12-22T16:54:01Z",
       "page_views": 200,
       "visits": 170,
       "sample_interval": 10,
