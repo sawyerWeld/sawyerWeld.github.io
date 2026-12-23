@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T02:30:31Z",
+  "updated_at": "2026-12-23T10:18:04Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-22T02:30:31Z",
-      "end_utc_exclusive": "2026-12-23T02:30:31Z",
-      "page_views": 0,
-      "visits": 0,
-      "sample_interval": null,
+      "start_utc": "2026-12-22T10:18:04Z",
+      "end_utc_exclusive": "2026-12-23T10:18:04Z",
+      "page_views": 3,
+      "visits": 2,
+      "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
@@ -29,21 +29,16 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-16T02:30:31Z",
-      "end_utc_exclusive": "2026-12-23T02:30:31Z",
-      "page_views": 72,
-      "visits": 56,
+      "start_utc": "2026-12-16T10:18:04Z",
+      "end_utc_exclusive": "2026-12-23T10:18:04Z",
+      "page_views": 68,
+      "visits": 52,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/card-foil/",
           "page_views": 18,
-          "sample_interval": 1
-        },
-        {
-          "path": "/",
-          "page_views": 9,
           "sample_interval": 1
         },
         {
@@ -54,6 +49,11 @@
         {
           "path": "/Tronclock/",
           "page_views": 6,
+          "sample_interval": 1
+        },
+        {
+          "path": "/",
+          "page_views": 5,
           "sample_interval": 1
         },
         {
@@ -130,8 +130,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-23T02:30:31Z",
-      "end_utc_exclusive": "2026-12-23T02:30:31Z",
+      "start_utc": "2026-11-23T10:18:04Z",
+      "end_utc_exclusive": "2026-12-23T10:18:04Z",
       "page_views": 200,
       "visits": 170,
       "sample_interval": 10,
