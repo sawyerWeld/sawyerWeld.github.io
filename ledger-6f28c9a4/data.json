@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T22:05:40Z",
+  "updated_at": "2026-12-23T02:30:31Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-21T22:05:40Z",
-      "end_utc_exclusive": "2026-12-22T22:05:40Z",
-      "page_views": 3,
-      "visits": 2,
-      "sample_interval": 1,
+      "start_utc": "2026-12-22T02:30:31Z",
+      "end_utc_exclusive": "2026-12-23T02:30:31Z",
+      "page_views": 0,
+      "visits": 0,
+      "sample_interval": null,
       "pages_may_be_truncated": false,
       "pages": [
         {
@@ -29,10 +29,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-15T22:05:40Z",
-      "end_utc_exclusive": "2026-12-22T22:05:40Z",
-      "page_views": 74,
-      "visits": 57,
+      "start_utc": "2026-12-16T02:30:31Z",
+      "end_utc_exclusive": "2026-12-23T02:30:31Z",
+      "page_views": 72,
+      "visits": 56,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -57,17 +57,12 @@
           "sample_interval": 1
         },
         {
-          "path": "/atomic-elo/",
-          "page_views": 5,
-          "sample_interval": 1
-        },
-        {
           "path": "/paupergenesis2026/",
           "page_views": 5,
           "sample_interval": 1
         },
         {
-          "path": "/combined-elo/",
+          "path": "/atomic-elo/",
           "page_views": 4,
           "sample_interval": 1
         },
@@ -78,6 +73,11 @@
         },
         {
           "path": "/mana-counter/",
+          "page_views": 3,
+          "sample_interval": 1
+        },
+        {
+          "path": "/combined-elo/",
           "page_views": 3,
           "sample_interval": 1
         },
@@ -130,8 +130,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-22T22:05:40Z",
-      "end_utc_exclusive": "2026-12-22T22:05:40Z",
+      "start_utc": "2026-11-23T02:30:31Z",
+      "end_utc_exclusive": "2026-12-23T02:30:31Z",
       "page_views": 200,
       "visits": 170,
       "sample_interval": 10,
