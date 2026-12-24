@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-24T18:51:31Z",
+  "updated_at": "2026-12-24T23:31:47Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-23T18:51:31Z",
-      "end_utc_exclusive": "2026-12-24T18:51:31Z",
-      "page_views": 1,
-      "visits": 1,
+      "start_utc": "2026-12-23T23:31:47Z",
+      "end_utc_exclusive": "2026-12-24T23:31:47Z",
+      "page_views": 3,
+      "visits": 3,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
+        {
+          "path": "/card-foil/",
+          "page_views": 2,
+          "sample_interval": 1
+        },
         {
           "path": "/paupergeddon2026/paupergeddon-explorer.html",
           "page_views": 1,
@@ -19,8 +24,8 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-17T18:51:31Z",
-      "end_utc_exclusive": "2026-12-24T18:51:31Z",
+      "start_utc": "2026-12-17T23:31:47Z",
+      "end_utc_exclusive": "2026-12-24T23:31:47Z",
       "page_views": 50,
       "visits": 41,
       "sample_interval": 1,
@@ -28,7 +33,7 @@
       "pages": [
         {
           "path": "/card-foil/",
-          "page_views": 12,
+          "page_views": 14,
           "sample_interval": 1
         },
         {
@@ -49,11 +54,6 @@
         {
           "path": "/atomic-elo/",
           "page_views": 4,
-          "sample_interval": 1
-        },
-        {
-          "path": "/mana-counter/",
-          "page_views": 3,
           "sample_interval": 1
         },
         {
@@ -92,6 +92,11 @@
           "sample_interval": 1
         },
         {
+          "path": "/mana-counter/",
+          "page_views": 1,
+          "sample_interval": 1
+        },
+        {
           "path": "/paupergeddon2026/",
           "page_views": 1,
           "sample_interval": 1
@@ -100,16 +105,16 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-24T18:51:31Z",
-      "end_utc_exclusive": "2026-12-24T18:51:31Z",
-      "page_views": 210,
-      "visits": 180,
+      "start_utc": "2026-11-24T23:31:47Z",
+      "end_utc_exclusive": "2026-12-24T23:31:47Z",
+      "page_views": 200,
+      "visits": 170,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/",
-          "page_views": 40,
+          "page_views": 30,
           "sample_interval": 10
         },
         {
