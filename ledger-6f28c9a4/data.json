@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T11:37:40Z",
+  "updated_at": "2026-12-24T18:51:31Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-23T11:37:40Z",
-      "end_utc_exclusive": "2026-12-24T11:37:40Z",
+      "start_utc": "2026-12-23T18:51:31Z",
+      "end_utc_exclusive": "2026-12-24T18:51:31Z",
       "page_views": 1,
       "visits": 1,
       "sample_interval": 1,
@@ -19,10 +19,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-17T11:37:40Z",
-      "end_utc_exclusive": "2026-12-24T11:37:40Z",
-      "page_views": 51,
-      "visits": 42,
+      "start_utc": "2026-12-17T18:51:31Z",
+      "end_utc_exclusive": "2026-12-24T18:51:31Z",
+      "page_views": 50,
+      "visits": 41,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -62,12 +62,12 @@
           "sample_interval": 1
         },
         {
-          "path": "/pauper/",
-          "page_views": 3,
+          "path": "/season-standings/",
+          "page_views": 2,
           "sample_interval": 1
         },
         {
-          "path": "/season-standings/",
+          "path": "/pauper/",
           "page_views": 2,
           "sample_interval": 1
         },
@@ -100,8 +100,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-24T11:37:40Z",
-      "end_utc_exclusive": "2026-12-24T11:37:40Z",
+      "start_utc": "2026-11-24T18:51:31Z",
+      "end_utc_exclusive": "2026-12-24T18:51:31Z",
       "page_views": 210,
       "visits": 180,
       "sample_interval": 10,
