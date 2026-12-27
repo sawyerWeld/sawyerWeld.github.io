@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T16:18:18Z",
+  "updated_at": "2026-12-27T20:43:16Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-26T16:18:18Z",
-      "end_utc_exclusive": "2026-12-27T16:18:18Z",
-      "page_views": 4,
-      "visits": 4,
+      "start_utc": "2026-12-26T20:43:16Z",
+      "end_utc_exclusive": "2026-12-27T20:43:16Z",
+      "page_views": 6,
+      "visits": 6,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/Tronclock/",
-          "page_views": 2,
+          "page_views": 4,
           "sample_interval": 1
         },
         {
@@ -24,10 +24,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-20T16:18:18Z",
-      "end_utc_exclusive": "2026-12-27T16:18:18Z",
-      "page_views": 21,
-      "visits": 20,
+      "start_utc": "2026-12-20T20:43:16Z",
+      "end_utc_exclusive": "2026-12-27T20:43:16Z",
+      "page_views": 22,
+      "visits": 21,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -38,17 +38,12 @@
         },
         {
           "path": "/Tronclock/",
-          "page_views": 5,
+          "page_views": 7,
           "sample_interval": 1
         },
         {
           "path": "/",
           "page_views": 3,
-          "sample_interval": 1
-        },
-        {
-          "path": "/top8graphic/",
-          "page_views": 1,
           "sample_interval": 1
         },
         {
@@ -75,8 +70,8 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-27T16:18:18Z",
-      "end_utc_exclusive": "2026-12-27T16:18:18Z",
+      "start_utc": "2026-11-27T20:43:16Z",
+      "end_utc_exclusive": "2026-12-27T20:43:16Z",
       "page_views": 210,
       "visits": 180,
       "sample_interval": 10,
