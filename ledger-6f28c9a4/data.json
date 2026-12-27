@@ -1,22 +1,27 @@
 {
-  "updated_at": "2026-12-26T21:58:04Z",
+  "updated_at": "2026-12-27T01:37:53Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-25T21:58:04Z",
-      "end_utc_exclusive": "2026-12-26T21:58:04Z",
-      "page_views": 2,
-      "visits": 2,
+      "start_utc": "2026-12-26T01:37:53Z",
+      "end_utc_exclusive": "2026-12-27T01:37:53Z",
+      "page_views": 4,
+      "visits": 4,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
+        {
+          "path": "/card-foil/",
+          "page_views": 2,
+          "sample_interval": 1
+        },
         {
           "path": "/",
           "page_views": 1,
           "sample_interval": 1
         },
         {
-          "path": "/card-foil/",
+          "path": "/Tronclock/",
           "page_views": 1,
           "sample_interval": 1
         }
@@ -24,21 +29,21 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-19T21:58:04Z",
-      "end_utc_exclusive": "2026-12-26T21:58:04Z",
-      "page_views": 28,
-      "visits": 24,
+      "start_utc": "2026-12-20T01:37:53Z",
+      "end_utc_exclusive": "2026-12-27T01:37:53Z",
+      "page_views": 25,
+      "visits": 23,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
         {
-          "path": "/card-foil/",
-          "page_views": 8,
+          "path": "/Tronclock/",
+          "page_views": 7,
           "sample_interval": 1
         },
         {
-          "path": "/Tronclock/",
-          "page_views": 6,
+          "path": "/card-foil/",
+          "page_views": 7,
           "sample_interval": 1
         },
         {
@@ -52,16 +57,6 @@
           "sample_interval": 1
         },
         {
-          "path": "/paupergeddon2026/paupergeddon-explorer.html",
-          "page_views": 2,
-          "sample_interval": 1
-        },
-        {
-          "path": "/paupergeddon2026/paupergeddon-slope.html",
-          "page_views": 1,
-          "sample_interval": 1
-        },
-        {
           "path": "/top8graphic/",
           "page_views": 1,
           "sample_interval": 1
@@ -72,7 +67,7 @@
           "sample_interval": 1
         },
         {
-          "path": "/paupergeddon2026/",
+          "path": "/paupergeddon2026/paupergeddon-explorer.html",
           "page_views": 1,
           "sample_interval": 1
         },
@@ -85,16 +80,16 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-26T21:58:04Z",
-      "end_utc_exclusive": "2026-12-26T21:58:04Z",
-      "page_views": 200,
-      "visits": 170,
+      "start_utc": "2026-11-27T01:37:53Z",
+      "end_utc_exclusive": "2026-12-27T01:37:53Z",
+      "page_views": 210,
+      "visits": 180,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
       "pages": [
         {
           "path": "/Tronclock/",
-          "page_views": 50,
+          "page_views": 60,
           "sample_interval": 10
         },
         {
