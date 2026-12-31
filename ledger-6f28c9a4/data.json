@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T22:11:19Z",
+  "updated_at": "2026-12-31T02:48:53Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-29T22:11:19Z",
-      "end_utc_exclusive": "2026-12-30T22:11:19Z",
+      "start_utc": "2026-12-30T02:48:53Z",
+      "end_utc_exclusive": "2026-12-31T02:48:53Z",
       "page_views": 2,
       "visits": 2,
       "sample_interval": 1,
@@ -24,10 +24,10 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-23T22:11:19Z",
-      "end_utc_exclusive": "2026-12-30T22:11:19Z",
-      "page_views": 25,
-      "visits": 25,
+      "start_utc": "2026-12-24T02:48:53Z",
+      "end_utc_exclusive": "2026-12-31T02:48:53Z",
+      "page_views": 24,
+      "visits": 24,
       "sample_interval": 1,
       "pages_may_be_truncated": false,
       "pages": [
@@ -55,18 +55,13 @@
           "path": "/mana-counter/",
           "page_views": 1,
           "sample_interval": 1
-        },
-        {
-          "path": "/paupergeddon2026/paupergeddon-explorer.html",
-          "page_views": 1,
-          "sample_interval": 1
         }
       ]
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-11-30T22:11:19Z",
-      "end_utc_exclusive": "2026-12-30T22:11:19Z",
+      "start_utc": "2026-12-01T02:48:53Z",
+      "end_utc_exclusive": "2026-12-31T02:48:53Z",
       "page_views": 210,
       "visits": 180,
       "sample_interval": 10,
