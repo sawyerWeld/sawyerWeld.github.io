@@ -1,6 +1,6 @@
 import { playerChartPoints } from "./profile-data.mjs";
 import { eventRatingChange } from "../combined/event-rating.mjs";
-import { escapeHtml as esc, formatDate as date } from "./ui.mjs?v=ca7e0c500e46";
+import { escapeHtml as esc, formatDate as date } from "./ui.mjs?v=b02b697cce78";
 import { fmt, delta as signed } from "../combined/format.mjs";
 
 export function renderProfileEventChart(

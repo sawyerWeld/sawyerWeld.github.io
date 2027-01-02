@@ -1,6 +1,6 @@
 import { element as $, escapeHtml as esc, formatDate, loadLeagueData } from './ui.mjs';
 const date = (value) => formatDate(value, true);
-import { deckImages } from './deck-images.mjs?v=ca7e0c500e46';
+import { deckImages } from './deck-images.mjs?v=b02b697cce78';
 import { metagame, rate } from './metagame-stats.mjs?v=parent-1';
 const pct = (v) => (v === null ? '—' : `${(v * 100).toFixed(1)}%`);
 function deckLabel(name) {

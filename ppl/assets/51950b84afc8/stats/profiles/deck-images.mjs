@@ -304,5 +304,11 @@ export const deckImages = {
     "card": "Maelstrom Colossus",
     "artist": "Svetlin Velinov",
     "source": "https://scryfall.com/card/cmr/322/maelstrom-colossus?utm_source=api"
+  },
+  "Persist Elves": {
+    "url": "https://cards.scryfall.io/art_crop/front/1/4/14dee5be-94fd-4b5d-9265-edd1b58c8026.jpg?1783942714",
+    "card": "Safehold Elite",
+    "artist": "Richard Whitters",
+    "source": "https://scryfall.com/card/shm/239/safehold-elite?utm_source=api"
   }
 };

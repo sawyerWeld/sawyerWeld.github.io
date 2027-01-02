@@ -3,7 +3,7 @@ import {
   delta as signed,
   signedClass as tone,
 } from "../combined/format.mjs";
-import { renderProfileEventChart } from "./event-chart.mjs?v=ca7e0c500e46";
+import { renderProfileEventChart } from "./event-chart.mjs?v=b02b697cce78";
 import { indexResults } from "../combined/chart-data.mjs";
 import { eventRatingChange } from "../combined/event-rating.mjs";
 import { renderEloChart } from "../combined/chart.mjs";
@@ -23,7 +23,7 @@ import {
   escapeHtml as esc,
   formatDate,
   loadLeagueData,
-} from "./ui.mjs?v=ca7e0c500e46";
+} from "./ui.mjs?v=b02b697cce78";
 const date = formatDate;
 let data, player, resultIndexes, playerPicker;
 let chartView =

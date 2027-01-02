@@ -1,5 +1,5 @@
 import { renderTrophies } from '../profiles/trophies.mjs';
-import { loadSeason } from './data-source.mjs?v=ca7e0c500e46';
+import { loadSeason } from './data-source.mjs?v=b02b697cce78';
 import { renderEventList } from './event-list.mjs';
 const $ = (id) => document.getElementById(id);
 const esc = (s) =>

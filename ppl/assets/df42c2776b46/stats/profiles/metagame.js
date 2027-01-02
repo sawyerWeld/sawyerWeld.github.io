@@ -1,4 +1,4 @@
-import { element as $, escapeHtml as esc, formatDate, loadLeagueData, loadDeckImages } from './ui.mjs?v=ca7e0c500e46';
+import { element as $, escapeHtml as esc, formatDate, loadLeagueData, loadDeckImages } from './ui.mjs?v=b02b697cce78';
 const date = (value) => formatDate(value, true);
 import { metagame, rate } from './metagame-stats.mjs';
 const pct = (v) => (v === null ? '—' : `${(v * 100).toFixed(1)}%`);
