@@ -1,15 +1,30 @@
 {
-  "updated_at": "2027-01-01T23:48:07Z",
+  "updated_at": "2027-01-02T06:37:55Z",
   "periods": {
     "1": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-31T23:48:07Z",
-      "end_utc_exclusive": "2027-01-01T23:48:07Z",
-      "page_views": 1,
-      "visits": 1,
-      "sample_interval": 1,
+      "start_utc": "2027-01-01T06:37:55Z",
+      "end_utc_exclusive": "2027-01-02T06:37:55Z",
+      "page_views": 58,
+      "visits": 21,
+      "sample_interval": 1.0357142857142858,
       "pages_may_be_truncated": false,
       "pages": [
+        {
+          "path": "/ppl/player.html",
+          "page_views": 44,
+          "sample_interval": 1.0232558139534884
+        },
+        {
+          "path": "/ppl/archetype.html",
+          "page_views": 11,
+          "sample_interval": 1.1
+        },
+        {
+          "path": "/ppl/metagame.html",
+          "page_views": 2,
+          "sample_interval": 1
+        },
         {
           "path": "/paupergenesis2026/",
           "page_views": 1,
@@ -19,26 +34,41 @@
     },
     "7": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-25T23:48:07Z",
-      "end_utc_exclusive": "2027-01-01T23:48:07Z",
-      "page_views": 24,
-      "visits": 21,
-      "sample_interval": 1,
+      "start_utc": "2026-12-26T06:37:55Z",
+      "end_utc_exclusive": "2027-01-02T06:37:55Z",
+      "page_views": 80,
+      "visits": 40,
+      "sample_interval": 1.0256410256410255,
       "pages_may_be_truncated": false,
       "pages": [
+        {
+          "path": "/ppl/player.html",
+          "page_views": 44,
+          "sample_interval": 1.0232558139534884
+        },
+        {
+          "path": "/ppl/archetype.html",
+          "page_views": 11,
+          "sample_interval": 1.1
+        },
         {
           "path": "/card-foil/",
           "page_views": 8,
           "sample_interval": 1
         },
         {
-          "path": "/",
+          "path": "/Tronclock/",
           "page_views": 5,
           "sample_interval": 1
         },
         {
-          "path": "/Tronclock/",
-          "page_views": 5,
+          "path": "/",
+          "page_views": 4,
+          "sample_interval": 1
+        },
+        {
+          "path": "/ppl/metagame.html",
+          "page_views": 2,
           "sample_interval": 1
         },
         {
@@ -75,9 +105,9 @@
     },
     "30": {
       "host": "sawyerwelden.com",
-      "start_utc": "2026-12-02T23:48:07Z",
-      "end_utc_exclusive": "2027-01-01T23:48:07Z",
-      "page_views": 210,
+      "start_utc": "2026-12-03T06:37:55Z",
+      "end_utc_exclusive": "2027-01-02T06:37:55Z",
+      "page_views": 260,
       "visits": 180,
       "sample_interval": 10,
       "pages_may_be_truncated": false,
@@ -93,17 +123,27 @@
           "sample_interval": 10
         },
         {
+          "path": "/ppl/player.html",
+          "page_views": 30,
+          "sample_interval": 10
+        },
+        {
+          "path": "/ppl/archetype.html",
+          "page_views": 20,
+          "sample_interval": 10
+        },
+        {
+          "path": "/ppl/metagame.html",
+          "page_views": 20,
+          "sample_interval": 10
+        },
+        {
           "path": "/paupergenesis2026/survivorship/",
           "page_views": 10,
           "sample_interval": 10
         },
         {
           "path": "/asheville-1k-2026-d76f1829042f/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/ppl/metagame.html",
           "page_views": 10,
           "sample_interval": 10
         },
@@ -134,11 +174,6 @@
         },
         {
           "path": "/pauper/",
-          "page_views": 10,
-          "sample_interval": 10
-        },
-        {
-          "path": "/ppl/player.html",
           "page_views": 10,
           "sample_interval": 10
         },
