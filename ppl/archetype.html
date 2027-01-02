@@ -432,14 +432,14 @@ section {
   background-color: var(--button-hover-color);
 }
 </style>
-    <link rel="stylesheet" href="/ppl/assets/ddd72716f349/stats/integration.css">
-    <link rel="stylesheet" href="/ppl/assets/ddd72716f349/stats/base.css">
-    <link rel="stylesheet" href="/ppl/assets/ddd72716f349/stats/data-page.css">
-    <link rel="stylesheet" href="/ppl/assets/ddd72716f349/stats/profiles/trophies.css">
-    <link rel="stylesheet" href="/ppl/assets/ddd72716f349/stats/archetypes.css">
+    <link rel="stylesheet" href="/ppl/assets/76b05a8ad029/stats/integration.css">
+    <link rel="stylesheet" href="/ppl/assets/76b05a8ad029/stats/base.css">
+    <link rel="stylesheet" href="/ppl/assets/76b05a8ad029/stats/data-page.css">
+    <link rel="stylesheet" href="/ppl/assets/76b05a8ad029/stats/profiles/trophies.css">
+    <link rel="stylesheet" href="/ppl/assets/76b05a8ad029/stats/archetypes.css">
 
-    <script type="module" src="/ppl/assets/ddd72716f349/js/navigation.js"></script>
-    <script type="module" src="/ppl/assets/ddd72716f349/stats/profiles/archetypes.js"></script>
+    <script type="module" src="/ppl/assets/76b05a8ad029/js/navigation.js"></script>
+    <script type="module" src="/ppl/assets/76b05a8ad029/stats/profiles/archetypes.js"></script>
     </head><body class="stats-page">
     <header><nav class="container navbar flex-row" aria-label="League stats">
     <a class="navbar-home" href="/ppl/">Piedmont Pauper League</a>
@@ -452,7 +452,11 @@ section {
     <div class="navbar-container flex-row" id="primary-navigation"><a class="navbar-link" href="/season-standings/">Standings</a><a class="navbar-link" href="/combined-elo/">Elo</a><a class="navbar-link" href="/ppl/player.html">Players</a><a class="navbar-link" href="/ppl/store.html">Stores</a><a class="navbar-link" href="/ppl/metagame.html" aria-current="location">Metagame</a></div></nav></header>
     <main><div class="container">
         <div class="league-page archetype-page">
-  <a id="back-to-metagame" class="back-link" href="/ppl/metagame.html">← Metagame</a>
+  <nav class="archetype-path" aria-label="Breadcrumb">
+    <a id="back-to-metagame" href="/ppl/metagame.html">← Metagame</a>
+    <a id="parent-archetype" hidden></a>
+    <span id="current-archetype" aria-current="page" hidden></span>
+  </nav>
   <header class="archetype-heading">
     <div class="archetype-identity">
       <div id="archetype-art"></div>
@@ -462,6 +466,10 @@ section {
   </header>
   <p id="status" role="status">Loading archetype…</p>
   <div id="profile" hidden>
+    <nav id="archetype-variants" aria-labelledby="variants-heading" hidden>
+      <h2 id="variants-heading">Variants</h2>
+      <ul id="variant-links"></ul>
+    </nav>
     <section aria-labelledby="matchups-heading">
       <div class="section-head">
         <h2 id="matchups-heading">Matchups</h2>
