@@ -72,7 +72,7 @@
       "title": "Friday Night Magic Pauper",
       "roundsPlayed": 4,
       "players": 9,
-      "provisional": true
+      "provisional": false
     }
   ],
   "standings": [
@@ -394,7 +394,7 @@
         }
       ],
       "eventRecord": "4-0-0",
-      "provisional": true,
+      "provisional": false,
       "points": 9
     },
     {
@@ -425,7 +425,7 @@
         }
       ],
       "eventRecord": "2-1-1",
-      "provisional": true,
+      "provisional": false,
       "points": 6
     },
     {
@@ -456,7 +456,7 @@
         }
       ],
       "eventRecord": "2-1-1",
-      "provisional": true,
+      "provisional": false,
       "points": 4
     },
     {
@@ -487,7 +487,7 @@
         }
       ],
       "eventRecord": "2-2-0",
-      "provisional": true,
+      "provisional": false,
       "points": 6
     },
     {
@@ -518,7 +518,7 @@
         }
       ],
       "eventRecord": "2-2-0",
-      "provisional": true,
+      "provisional": false,
       "points": 6
     },
     {
@@ -549,7 +549,7 @@
         }
       ],
       "eventRecord": "2-2-0",
-      "provisional": true,
+      "provisional": false,
       "points": 3
     },
     {
@@ -580,7 +580,7 @@
         }
       ],
       "eventRecord": "1-1-2",
-      "provisional": true,
+      "provisional": false,
       "points": 4
     },
     {
@@ -611,7 +611,7 @@
         }
       ],
       "eventRecord": "1-3-0",
-      "provisional": true,
+      "provisional": false,
       "points": 3
     },
     {
@@ -642,7 +642,7 @@
         }
       ],
       "eventRecord": "1-2-0",
-      "provisional": true,
+      "provisional": false,
       "points": 3
     }
   ],
@@ -652,7 +652,7 @@
       "eventId": "12410120",
       "storeId": "7679",
       "eventRecord": "4-0-0",
-      "provisional": true,
+      "provisional": false,
       "trophyRecord": "3-0-0"
     }
   ]
