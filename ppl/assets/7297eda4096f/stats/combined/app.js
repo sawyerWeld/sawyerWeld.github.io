@@ -146,7 +146,7 @@ async function refreshData(initial = false) {
       )
     : null;
   try {
-    const { loadStats } = await import("./data-source.mjs?v=79e6133f98cc");
+    const { loadStats } = await import("./data-source.mjs?v=ca7e0c500e46");
     const result = await loadStats({ refresh: !initial });
     const previousStore = store;
     applyData(result.data);

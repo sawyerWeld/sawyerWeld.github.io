@@ -1,4 +1,4 @@
-import { loadLeagueFeed } from '../league-feed.mjs?v=79e6133f98cc';
+import { loadLeagueFeed } from '../league-feed.mjs?v=ca7e0c500e46';
 
 function validateUnpairedLosses(data, names, results) {
   const losses = data.unpairedLosses === undefined ? [] : data.unpairedLosses;

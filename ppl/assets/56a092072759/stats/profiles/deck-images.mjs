@@ -298,5 +298,11 @@ export const deckImages = {
     "card": "Tireless Tribe",
     "artist": "Carl Critchlow",
     "source": "https://scryfall.com/card/ody/56/tireless-tribe?utm_source=api"
+  },
+  "Cascade Tron": {
+    "url": "https://cards.scryfall.io/art_crop/front/3/2/322491d2-d082-4d38-8d81-8588c011e725.jpg?1783928754",
+    "card": "Maelstrom Colossus",
+    "artist": "Svetlin Velinov",
+    "source": "https://scryfall.com/card/cmr/322/maelstrom-colossus?utm_source=api"
   }
 };

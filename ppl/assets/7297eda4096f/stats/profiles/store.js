@@ -1,4 +1,4 @@
-import { element as $, escapeHtml as esc, formatDate, loadLeagueData } from './ui.mjs?v=79e6133f98cc';
+import { element as $, escapeHtml as esc, formatDate, loadLeagueData } from './ui.mjs?v=ca7e0c500e46';
 const date = (value) => formatDate(value, true);
 let data;
 function render(id) {

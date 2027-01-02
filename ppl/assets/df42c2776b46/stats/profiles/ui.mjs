@@ -1,5 +1,5 @@
-import { loadLeagueFeed } from '../league-feed.mjs?v=79e6133f98cc';
-import { validateData } from '../combined/data-source.mjs?v=79e6133f98cc';
+import { loadLeagueFeed } from '../league-feed.mjs?v=ca7e0c500e46';
+import { validateData } from '../combined/data-source.mjs?v=ca7e0c500e46';
 
 export const element = (id) => document.getElementById(id);
 

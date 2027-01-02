@@ -1,4 +1,4 @@
-import { deckImages } from './profiles/deck-images.mjs?v=79e6133f98cc';
+import { deckImages } from './profiles/deck-images.mjs?v=ca7e0c500e46';
 
     async function readJSON(fetchResponse, url) {
       const response = await fetchResponse(url, {
